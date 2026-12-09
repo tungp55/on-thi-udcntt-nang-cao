@@ -72,7 +72,7 @@
 - **FV**: giá trị tương lai – tổng tiền nhận được khi gửi định kỳ với lãi suất cố định.
 - **PMT**: số tiền **trả định kỳ** cho khoản vay lãi suất cố định.
 - **NPV**: **giá trị hiện tại ròng** của khoản đầu tư.
-> ⚠️ Trong **ngân hàng đề**, đáp án của PMT và NPV **bị tráo** (PMT ↔ "giá trị hiện tại ròng", NPV ↔ "số tiền trả định kỳ"). Khi thi trắc nghiệm, chọn **theo ngân hàng**; khi làm thực tế, nhớ đúng như trên.
+> <span class="lbl warn">Lưu ý</span> Trong **ngân hàng đề**, đáp án của PMT và NPV **bị tráo** (PMT ↔ "giá trị hiện tại ròng", NPV ↔ "số tiền trả định kỳ"). Khi thi trắc nghiệm, chọn **theo ngân hàng**; khi làm thực tế, nhớ đúng như trên.
 
 **Hàm CSDL**: `DSUM` = **tổng có điều kiện**; cú pháp chung `=DCOUNT(vùng dữ liệu, tên trường cần tính, vùng tiêu chuẩn)` (DMAX, DMIN, DAVERAGE tương tự).
 

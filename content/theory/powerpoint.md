@@ -39,7 +39,7 @@
 - Watermark cho slide: chọn hình → đặt làm **Background** (Format Background → Picture fill).
 - Chèn slide từ file khác: **Home → New Slide → Reuse Slides** (2003: *Insert → Slides from Files*).
 
-> ⚠️ Ngân hàng có câu "Để đặt màu nền cho toàn bộ các Slide chúng ta vào menu?" với đáp án **Transitions** (thực tế là Design → Background). Khi thi chọn theo ngân hàng.
+> <span class="lbl warn">Lưu ý</span> Ngân hàng có câu "Để đặt màu nền cho toàn bộ các Slide chúng ta vào menu?" với đáp án **Transitions** (thực tế là Design → Background). Khi thi chọn theo ngân hàng.
 
 ## 3. Đồ họa, biểu đồ, SmartArt & đa phương tiện
 <!-- topic: p3 -->

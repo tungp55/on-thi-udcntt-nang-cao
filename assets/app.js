@@ -33,21 +33,22 @@
     const nq = D.quiz.pool.length, ne = D.quiz.exams.length, np = D.practice.length;
     render(`
     <section class="hero">
+      <div class="eyebrow">Thông tư 03/2014/TT-BTTTT · Word · Excel · PowerPoint</div>
       <h1>Ôn thi chứng chỉ Ứng dụng CNTT nâng cao</h1>
-      <p>Theo Thông tư 03/2014/TT-BTTTT · 3 mô đun: Xử lý văn bản (Word), Bảng tính (Excel), Trình chiếu (PowerPoint).</p>
-      <div class="kv"><div><b>${nq}</b>câu trắc nghiệm</div><div><b>${ne}</b>đề trắc nghiệm</div><div><b>${np}</b>đề thực hành có hướng dẫn</div><div><b>24</b>bài luyện thêm</div></div>
+      <p>Tài liệu gốc được số hóa, hệ thống kiến thức theo chủ đề, ngân hàng trắc nghiệm có chấm điểm và hướng dẫn giải từng bước cho toàn bộ đề thực hành.</p>
+      <div class="kv"><div><b>${nq}</b>câu trắc nghiệm</div><div><b>${ne}</b>đề trắc nghiệm</div><div><b>${np}</b>đề thực hành có lời giải</div><div><b>24</b>bài luyện thêm</div></div>
     </section>
     <div class="grid">
-      <a class="card" href="#/tai-lieu"><div class="big">📚</div><h3>1. Tài liệu gốc</h3><p>Đề cương, hướng dẫn thực hành, đề thi thử, 15 đề trắc nghiệm, ngân hàng câu hỏi & đáp án – số hóa để đọc trực tiếp.</p></a>
-      <a class="card" href="#/ly-thuyet"><div class="big">🧠</div><h3>2. Lý thuyết & trắc nghiệm</h3><p>Hệ thống kiến thức theo chủ đề (tô đậm ý hay thi) và luyện trắc nghiệm: theo đề, trộn đề, theo chủ đề, câu hay sai.</p></a>
-      <a class="card" href="#/thuc-hanh"><div class="big">🛠️</div><h3>3. Thực hành nâng cao</h3><p>11 đề thi thật (Word + Excel + PowerPoint) kèm ảnh đề, bài mẫu và hướng dẫn từng bước. Ôn theo đề hoặc theo dạng bài.</p></a>
-      <a class="card" href="#/luyen-them"><div class="big">✍️</div><h3>4. Bài luyện thêm</h3><p>10 đề Excel, 10 đề PowerPoint, 4 đề Word cơ bản kèm hướng dẫn giải để luyện tay.</p></a>
+      <a class="card" href="#/tai-lieu"><div class="num">01</div><h3>Tài liệu gốc</h3><p>Đề cương, hướng dẫn thực hành, đề thi thử, 15 đề trắc nghiệm và ngân hàng câu hỏi có đáp án.</p></a>
+      <a class="card" href="#/ly-thuyet"><div class="num">02</div><h3>Lý thuyết & trắc nghiệm</h3><p>Kiến thức theo chủ đề, ý hay thi được đánh dấu. Luyện theo đề, trộn đề, theo chủ đề và câu hay sai.</p></a>
+      <a class="card" href="#/thuc-hanh"><div class="num">03</div><h3>Thực hành nâng cao</h3><p>11 đề thi thật kèm ảnh đề, bài mẫu và hướng dẫn từng bước. Ôn theo đề hoặc theo dạng bài.</p></a>
+      <a class="card" href="#/luyen-them"><div class="num">04</div><h3>Bài luyện thêm</h3><p>10 đề Excel, 10 đề PowerPoint, 4 đề Word cơ bản kèm hướng dẫn giải.</p></a>
     </div>
-    <div class="rich" style="margin-top:22px">
-      <h2>Cấu trúc bài thi & mẹo nhanh</h2>
+    <div class="section-title">Cấu trúc bài thi</div>
+    <div class="rich">
       <ul>
-        <li><strong>Lý thuyết</strong>: trắc nghiệm trên máy, câu hỏi lấy từ ngân hàng ~450 câu (mỗi mô đun 150 câu). Làm hết các đề ở phần 2 và ôn lại mục <em>Câu hay sai</em>.</li>
-        <li><strong>Thực hành 60 phút, 3 câu</strong>: Câu 1 Word, Câu 2 Excel, Câu 3 PowerPoint. Lưu bài vào đúng thư mục và tên file theo đề, ví dụ <code>E:\\ThiCC\\sbd_cau1.docx</code>, <code>sbd_cau2.xlsx</code>, <code>sbd_cau3.pptx</code> (sbd = số báo danh).</li>
+        <li><strong>Lý thuyết</strong>: trắc nghiệm trên máy, câu hỏi lấy từ ngân hàng khoảng 450 câu (mỗi mô đun 150 câu). Làm hết các đề ở phần 02 và ôn lại mục <em>Câu hay sai</em>.</li>
+        <li><strong>Thực hành 60 phút, 3 câu</strong>: Câu 1 Word, Câu 2 Excel, Câu 3 PowerPoint. Lưu bài đúng thư mục và tên file theo đề, ví dụ <code>E:\\ThiCC\\sbd_cau1.docx</code>, <code>sbd_cau2.xlsx</code>, <code>sbd_cau3.pptx</code> (sbd là số báo danh).</li>
         <li>Excel gần như đề nào cũng có: <strong>tách mã bằng LEFT/RIGHT/MID → tra bảng bằng VLOOKUP/HLOOKUP → IF lồng → SUMIF</strong>, kèm kẻ khung, font Times New Roman 13 và <strong>định dạng trang in (A4, Landscape, lề, căn giữa Horizontally)</strong>.</li>
         <li>PowerPoint gần như cố định: <strong>Slide Master (font, căn 2 bên, màu nền) + Header & Footer (số trang, ngày Vietnamese, trừ slide đầu) + Animation/Transition khác nhau + biểu đồ</strong>.</li>
         <li>Word xoay quanh: <strong>WordArt, Drop Cap, cột, Style/Heading, mục lục, Caption, Cross-reference, Bookmark, Hyperlink, Footnote, trộn thư, mật khẩu</strong>.</li>
@@ -66,7 +67,7 @@
     }
     if (sub === 'de') {
       const n = +id, e = D.quiz.exams[n]; if (!e) return notFound();
-      const items = e.qs.map((qid, i) => { const q = Q[qid]; return `<div class="bank-item"><b>Câu ${i + 1}.</b> ${esc(q.q)}<ol type="A">${q.o.map((o, k) => `<li class="${k === q.a ? 'a' : ''}">${esc(o)}${k === q.a ? ' ✔' : ''}</li>`).join('')}</ol><span class="pill ${modOf(q.t)}">${esc(D.quiz.topics[q.t])}</span></div>`; }).join('');
+      const items = e.qs.map((qid, i) => { const q = Q[qid]; return `<div class="bank-item"><b>Câu ${i + 1}.</b> ${esc(q.q)}<ol type="A">${q.o.map((o, k) => `<li class="${k === q.a ? 'a' : ''}">${esc(o)}${k === q.a ? ' ✓' : ''}</li>`).join('')}</ol><span class="pill ${modOf(q.t)}">${esc(D.quiz.topics[q.t])}</span></div>`; }).join('');
       return render(`<div class="crumb"><a href="#/tai-lieu">Tài liệu gốc</a> › Bộ đề trắc nghiệm › ${esc(e.name)}</div>
         <div class="row" style="justify-content:space-between"><h1>${esc(e.name)} – trắc nghiệm (có đáp án)</h1><a class="btn" href="#/ly-thuyet/trac-nghiem?exam=${n}">Làm đề này</a></div>
         <div class="rich">${items}</div>`, 'tai-lieu');
@@ -74,10 +75,10 @@
     if (sub === 'ngan-hang') return bankView();
     const ex = D.quiz.exams.map((e, i) => `<a class="pill" href="#/tai-lieu/de/${i}">${esc(e.name)}</a>`).join('');
     const pr = D.practice.map(p => `<a class="pill" href="#/thuc-hanh/de/${p.id}">${esc(p.name)}</a>`).join('');
-    render(`<h1>1. Tài liệu gốc</h1><p class="sub">Toàn bộ tài liệu trong bộ ôn thi, đọc trực tiếp trên web hoặc tải file gốc.</p>
+    render(`<h1>Tài liệu gốc</h1><p class="sub">Toàn bộ tài liệu trong bộ ôn thi, đọc trực tiếp trên web hoặc tải file gốc.</p>
       <div class="grid">
-        <div class="card"><h3>📋 Đề cương & hướng dẫn</h3><div class="files" style="margin-top:10px">${D.docs.map(d => `<a href="#/tai-lieu/doc/${d.id}"><span class="ext ${extOf(d.file)}">${extOf(d.file).toUpperCase()}</span>${esc(d.title)}</a>`).join('')}</div></div>
-        <div class="card"><h3>📝 Lý thuyết</h3><p style="margin:6px 0 10px">Ngân hàng 450 câu (Word/Excel/PowerPoint mỗi phần 150 câu) và 15 đề trắc nghiệm trực tuyến.</p>
+        <div class="card"><h3>Đề cương & hướng dẫn</h3><div class="files" style="margin-top:10px">${D.docs.map(d => `<a href="#/tai-lieu/doc/${d.id}"><span class="ext ${extOf(d.file)}">${extOf(d.file).toUpperCase()}</span>${esc(d.title)}</a>`).join('')}</div></div>
+        <div class="card"><h3>Lý thuyết</h3><p style="margin:6px 0 10px">Ngân hàng 450 câu (Word/Excel/PowerPoint mỗi phần 150 câu) và 15 đề trắc nghiệm trực tuyến.</p>
           <div class="files"><a href="#/tai-lieu/ngan-hang"><span class="ext docx">WEB</span>Tra cứu ngân hàng câu hỏi + đáp án</a>${D.theoryFiles.map(f => fileLink(f.file, f.title)).join('')}</div></div>
       </div>
       <div class="rich" style="margin-top:18px"><h2>Bộ 15 đề trắc nghiệm (bản số hóa, có đáp án)</h2><div>${ex}</div></div>
@@ -94,7 +95,7 @@
     const draw = () => {
       const s = document.getElementById('bq').value.trim().toLowerCase(), t = document.getElementById('bt').value;
       const list = D.quiz.pool.filter(q => (!t || q.t === t) && (!s || (q.q + ' ' + q.o.join(' ')).toLowerCase().includes(s)));
-      document.getElementById('bl').innerHTML = `<p class="muted">${list.length} câu</p>` + list.slice(0, 300).map(q => `<div class="bank-item"><div>${esc(q.q)}</div><div class="a">✔ ${esc(q.o[q.a])}</div><div class="qmeta">${esc(D.quiz.topics[q.t])}${q.src ? ' · ' + esc(q.src) : ''}</div></div>`).join('') + (list.length > 300 ? '<p class="muted">… lọc thêm để xem các câu còn lại</p>' : '');
+      document.getElementById('bl').innerHTML = `<p class="muted">${list.length} câu</p>` + list.slice(0, 300).map(q => `<div class="bank-item"><div>${esc(q.q)}</div><div class="a">✓ ${esc(q.o[q.a])}</div><div class="qmeta">${esc(D.quiz.topics[q.t])}${q.src ? ' · ' + esc(q.src) : ''}</div></div>`).join('') + (list.length > 300 ? '<p class="muted">… lọc thêm để xem các câu còn lại</p>' : '');
     };
     document.getElementById('bq').oninput = draw; document.getElementById('bt').onchange = draw; draw();
   }
@@ -106,10 +107,10 @@
     if (sub === 'trac-nghiem') return quizSetup(query);
     if (sub === 'lam-bai') return quizRun();
     const wrong = Object.keys(store.get('wrong', {})).length;
-    render(`<h1>2. Lý thuyết & trắc nghiệm</h1><p class="sub">Đọc hệ thống kiến thức trước, sau đó luyện trắc nghiệm để nhớ.</p>
-      <h2>📖 Hệ thống kiến thức</h2>
+    render(`<h1>Lý thuyết & trắc nghiệm</h1><p class="sub">Đọc hệ thống kiến thức trước, sau đó luyện trắc nghiệm để nhớ.</p>
+      <div class="section-title" style="margin-top:0">Hệ thống kiến thức</div>
       <div class="grid">${['word', 'excel', 'powerpoint'].map(m => { const k = KEYMOD[m]; return `<a class="card mod-${k}" href="#/ly-thuyet/kien-thuc/${m}"><h3>${MODNAME[k]}</h3><p>${D.theory[m].map(s => esc(s.title.replace(/^\d+\.\s*/, ''))).join(' · ')}</p></a>`; }).join('')}</div>
-      <h2 style="margin-top:28px">✅ Luyện trắc nghiệm</h2>
+      <div class="section-title">Luyện trắc nghiệm</div>
       <div class="grid">
         <a class="card" href="#/ly-thuyet/trac-nghiem?mode=exam"><h3>Theo đề</h3><p>15 đề × 30 câu như đề thi trực tuyến.</p></a>
         <a class="card" href="#/ly-thuyet/trac-nghiem?mode=mix"><h3>Trộn đề</h3><p>Rút ngẫu nhiên từ ${D.quiz.pool.length} câu, chọn số câu và mô đun.</p></a>
@@ -126,7 +127,7 @@
     const body = secs.map((s, i) => `<section class="rich" id="sec-${i}"><h2>${esc(s.title)}</h2>${s.html}
       ${s.topic ? `<div class="sec-actions row"><a class="btn sm" href="#/ly-thuyet/trac-nghiem?mode=topic&t=${s.topic}&go=1">Luyện ${topicCount[s.topic] || 0} câu chủ đề này</a></div>` : ''}</section>`).join('');
     render(`<div class="crumb"><a href="#/ly-thuyet">Lý thuyết</a> › Hệ thống kiến thức › ${MODNAME[k]}</div>
-      <h1>Hệ thống kiến thức – ${MODNAME[k]}</h1><p class="legend">Chữ <strong>tô vàng đậm</strong> = ý xuất hiện trong ngân hàng câu hỏi / đề thi. Dấu → là chuỗi thao tác bấm lần lượt. ⚠️ = đáp án ngân hàng khác thực tế.</p>
+      <h1>Hệ thống kiến thức – ${MODNAME[k]}</h1><p class="legend">Chữ <strong>đậm có gạch vàng</strong> = ý xuất hiện trong ngân hàng câu hỏi / đề thi. Dấu → là chuỗi thao tác bấm lần lượt. Khung <em>Lưu ý</em> đỏ là chỗ đáp án ngân hàng khác thực tế.</p>
       <div class="layout"><aside class="side">${side}</aside><div>${body}</div></div>`, 'ly-thuyet');
     if (query.s) { const el = document.getElementById('sec-' + query.s); if (el) setTimeout(() => el.scrollIntoView(), 0); }
   }
@@ -141,10 +142,10 @@
     const draw = () => {
       const m = state.mode;
       let panel = '';
-      if (m === 'exam') panel = `<p class="muted">Chọn một đề (30 câu). Ô màu cho biết điểm cao nhất của bạn.</p><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(130px,1fr))">${D.quiz.exams.map((e, i) => { const b = best[e.name]; return `<button class="btn ghost" data-exam="${i}" style="${b != null ? `background:${b >= 24 ? '#dcfce7' : b >= 15 ? '#fef9c3' : '#fee2e2'}` : ''}">${esc(e.name)}${b != null ? `<br><small>${b}/30</small>` : ''}</button>`; }).join('')}</div>`;
-      if (m === 'mix') panel = `<p class="muted">Rút ngẫu nhiên từ toàn bộ câu hỏi.</p><div class="row" style="margin-bottom:12px">${['w', 'x', 'p'].map(k => `<label class="pill ${k}" style="padding:6px 12px;font-size:14px;cursor:pointer"><input type="checkbox" data-mod="${k}" ${state.mods[k] ? 'checked' : ''}> ${MODNAME[k]}</label>`).join('')}</div>
+      if (m === 'exam') panel = `<p class="muted">Chọn một đề (30 câu). Viền màu cho biết điểm cao nhất của bạn.</p><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px">${D.quiz.exams.map((e, i) => { const b = best[e.name]; return `<button class="exam-btn ${b == null ? '' : b >= 24 ? 'good' : b >= 15 ? 'mid' : 'low'}" data-exam="${i}">${esc(e.name)}<small>${b != null ? 'Cao nhất ' + b + '/30' : '30 câu'}</small></button>`; }).join('')}</div>`;
+      if (m === 'mix') panel = `<p class="muted">Rút ngẫu nhiên từ toàn bộ câu hỏi.</p><div class="row" style="margin-bottom:12px">${['w', 'x', 'p'].map(k => `<label class="pill ${k}" style="padding:6px 12px;font-size:14px;cursor:pointer;background:#fff;border-color:var(--line2)"><input type="checkbox" data-mod="${k}" ${state.mods[k] ? 'checked' : ''}> ${MODNAME[k]}</label>`).join('')}</div>
         <div class="row">Số câu: <div class="seg">${[20, 30, 50, 100].map(n => `<button data-n="${n}" class="${state.n === n ? 'on' : ''}">${n}</button>`).join('')}</div></div>`;
-      if (m === 'topic') panel = `<p class="muted">Chọn một hoặc nhiều chủ đề.</p><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:4px 16px">${['w', 'x', 'p'].map(k => `<div class="checks"><div class="hd" style="font-weight:700;margin:6px 8px">${MODNAME[k]}</div>${Object.entries(D.quiz.topics).filter(([t]) => t[0] === k).map(([t, v]) => `<label><input type="checkbox" data-topic="${t}" ${state.topics.has(t) ? 'checked' : ''}> ${esc(v.split(' · ')[1])}<span class="cnt">${topicCount[t] || 0} câu</span></label>`).join('')}</div>`).join('')}</div>
+      if (m === 'topic') panel = `<p class="muted">Chọn một hoặc nhiều chủ đề.</p><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:4px 16px">${['w', 'x', 'p'].map(k => `<div class="checks"><div class="hd" style="font-weight:600;margin:6px 8px">${MODNAME[k]}</div>${Object.entries(D.quiz.topics).filter(([t]) => t[0] === k).map(([t, v]) => `<label><input type="checkbox" data-topic="${t}" ${state.topics.has(t) ? 'checked' : ''}> ${esc(v.split(' · ')[1])}<span class="cnt">${topicCount[t] || 0} câu</span></label>`).join('')}</div>`).join('')}</div>
         <div class="row" style="margin-top:10px">Số câu tối đa: <div class="seg">${[20, 30, 50, 999].map(n => `<button data-n="${n}" class="${state.n === n ? 'on' : ''}">${n === 999 ? 'Tất cả' : n}</button>`).join('')}</div></div>`;
       if (m === 'wrong') { const ids = Object.keys(wrongMap); panel = ids.length ? `<p>Bạn có <b>${ids.length}</b> câu từng làm sai. Làm lại – câu nào trả lời đúng sẽ được gỡ khỏi danh sách.</p><button class="btn ghost sm" id="clearWrong">Xóa danh sách</button>` : '<p class="muted">Chưa có câu sai nào được ghi lại.</p>'; }
       $app.querySelector('#panel').innerHTML = panel;
@@ -199,7 +200,7 @@
       <div class="quizwrap"><div class="qbox">
         <div class="qmeta">Câu ${i + 1}/${QS.ids.length} · <span class="pill ${modOf(q.t)}">${esc(D.quiz.topics[q.t])}</span></div>
         <div class="qtext">${esc(q.q)}</div>${opts}
-        ${reveal ? `<div class="row" style="margin-top:8px"><b class="${chosen === q.a ? 'ans-ok' : 'ans-bad'}" style="color:${chosen === q.a ? 'var(--ok)' : 'var(--bad)'}">${chosen === q.a ? '✔ Chính xác!' : '✘ Chưa đúng – đáp án đúng tô xanh.'}</b>${th >= 0 ? `<a class="btn ghost sm" target="_blank" href="#/ly-thuyet/kien-thuc/${mk}?s=${th}">Xem lý thuyết chủ đề này ↗</a>` : ''}</div>` : ''}
+        ${reveal ? `<div class="row" style="margin-top:8px"><span class="verdict ${chosen === q.a ? 'ok' : 'bad'}">${chosen === q.a ? 'Chính xác.' : 'Chưa đúng. Đáp án đúng được tô xanh.'}</span>${th >= 0 ? `<a class="btn ghost sm" target="_blank" href="#/ly-thuyet/kien-thuc/${mk}?s=${th}">Xem lý thuyết chủ đề này</a>` : ''}</div>` : ''}
         <div class="row" style="margin-top:16px;justify-content:space-between"><button class="btn ghost" id="prev" ${i === 0 ? 'disabled' : ''}>← Câu trước</button><button class="btn ${i === QS.ids.length - 1 ? 'ghost' : ''}" id="next" ${i === QS.ids.length - 1 ? 'disabled' : ''}>Câu sau →</button></div>
       </div>
       <aside class="card"><div class="row" style="justify-content:space-between"><b>${answered}/${QS.ids.length} đã làm</b>${QS.limit ? '<span class="timer" id="timer"></span>' : ''}</div>
@@ -258,13 +259,13 @@
     const byT = {}; ids.forEach(id => { const t = Q[id].t; byT[t] = byT[t] || [0, 0]; byT[t][1]++; if (QS.ans[id] === Q[id].a) byT[t][0]++; });
     const mins = Math.round((QS.t1 - QS.t0) / 60000);
     const rows = Object.entries(byT).sort((a, b) => a[1][0] / a[1][1] - b[1][0] / b[1][1]).map(([t, [o, n]]) => { const mk = MODKEY[t[0]], th = D.theory[mk].findIndex(s => s.topic === t); return `<div class="topic-row"><a href="#/ly-thuyet/kien-thuc/${mk}?s=${th}">${esc(D.quiz.topics[t])}</a><b>${o}/${n}</b><div class="bar"><i style="width:${o / n * 100}%;background:${o / n >= .8 ? 'var(--ok)' : o / n >= .5 ? '#eab308' : 'var(--bad)'}"></i></div></div>`; }).join('');
-    const review = only => ids.map((id, i) => { const q = Q[id], a = QS.ans[id], ok = a === q.a; if (only && ok) return ''; return `<div class="item"><b>Câu ${i + 1}.</b> ${esc(q.q)}<div class="ans-ok">✔ ${esc(q.o[q.a])}</div>${!ok ? `<div class="ans-bad">✘ Bạn chọn: ${a == null ? '<i>bỏ trống</i>' : esc(q.o[a])}</div>` : ''}</div>`; }).join('') || '<p class="muted">Không có câu sai 🎉</p>';
+    const review = only => ids.map((id, i) => { const q = Q[id], a = QS.ans[id], ok = a === q.a; if (only && ok) return ''; return `<div class="item"><b>Câu ${i + 1}.</b> ${esc(q.q)}<div class="ans-ok">✓ ${esc(q.o[q.a])}</div>${!ok ? `<div class="ans-bad">✗ Bạn chọn: ${a == null ? '<i>bỏ trống</i>' : esc(q.o[a])}</div>` : ''}</div>`; }).join('') || '<p class="muted">Không có câu sai.</p>';
     render(`<div class="crumb"><a href="#/ly-thuyet/trac-nghiem">Luyện trắc nghiệm</a> › Kết quả</div>
-      <div class="grid" style="grid-template-columns:minmax(240px,320px) 1fr">
+      <div class="grid" style="grid-template-columns:minmax(240px,320px) 1fr;align-items:start">
         <div class="card" style="text-align:center"><div class="muted">${esc(QS.title)}</div><div class="score">${sc}/${ids.length}</div><div>${pct}% · ${mins} phút</div>
-          <p style="margin:10px 0">${pct >= 80 ? '🎉 Rất tốt!' : pct >= 50 ? '👍 Khá – ôn thêm các chủ đề yếu.' : '📚 Cần ôn lại lý thuyết.'}</p>
+          <p style="margin:10px 0">${pct >= 80 ? 'Rất tốt. Giữ nhịp này.' : pct >= 50 ? 'Khá. Ôn thêm các chủ đề yếu bên cạnh.' : 'Cần ôn lại lý thuyết các chủ đề bên cạnh.'}</p>
           <div class="row" style="justify-content:center"><button class="btn" id="again">Làm lại</button><a class="btn ghost" href="#/ly-thuyet/trac-nghiem">Đề khác</a></div></div>
-        <div class="card"><h3>Kết quả theo chủ đề</h3>${rows}</div></div>
+        <div class="card"><h3 style="margin-top:0">Kết quả theo chủ đề</h3>${rows}</div></div>
       <div class="rich review" style="margin-top:18px"><div class="row" style="justify-content:space-between"><h2 style="border:0;margin:0">Xem lại bài</h2><div class="seg"><button class="on" data-r="1">Chỉ câu sai</button><button data-r="0">Tất cả</button></div></div><div id="rv">${review(true)}</div></div>`, 'ly-thuyet');
     $app.querySelectorAll('[data-r]').forEach(b => b.onclick = () => { $app.querySelectorAll('[data-r]').forEach(x => x.classList.toggle('on', x === b)); document.getElementById('rv').innerHTML = review(b.dataset.r === '1'); });
     $app.querySelector('#again').onclick = () => { QS = Object.assign(QS, { ans: {}, cur: 0, done: false, t0: Date.now() }); quizRun(); };
@@ -280,9 +281,9 @@
     D.practice.forEach(p => p.sections.forEach(s => s.tags.forEach(t => tagCount[t] = (tagCount[t] || 0) + 1)));
     const tagBlock = k => Object.keys(D.tags).filter(t => t[0] === k && tagCount[t]).sort((a, b) => tagCount[b] - tagCount[a]).map(t => `<a class="pill ${k}" href="#/thuc-hanh/dang/${t}">${esc(D.tags[t])} · ${tagCount[t]}</a>`).join('');
     const prog = store.get('steps', {});
-    render(`<h1>3. Thực hành nâng cao</h1><p class="sub">11 đề thi thật. Mỗi đề gồm Câu 1 Word, Câu 2 Excel, Câu 3 PowerPoint – có ảnh đề gốc, bài mẫu và hướng dẫn từng bước.</p>
+    render(`<h1>Thực hành nâng cao</h1><p class="sub">11 đề thi thật. Mỗi đề gồm Câu 1 Word, Câu 2 Excel, Câu 3 PowerPoint – có ảnh đề gốc, bài mẫu và hướng dẫn từng bước.</p>
       <div class="tabs"><a class="on" href="#/thuc-hanh">Ôn theo đề</a><a href="#/thuc-hanh#dang" onclick="document.getElementById('dang').scrollIntoView();return false">Ôn theo dạng bài</a></div>
-      <div class="grid">${D.practice.map(p => { const done = Object.keys(prog).filter(k => k.startsWith(p.id + ':')).reduce((s, k) => s + prog[k].length, 0); return `<a class="card" href="#/thuc-hanh/de/${p.id}"><div class="qmeta">${esc(p.code ? 'Đợt ' + p.code : '')}</div><h3>${esc(p.name)}</h3><p>${esc(p.title)}</p><div style="margin-top:8px">${p.samples.length ? `<span class="pill">${p.samples.length} bài mẫu</span>` : ''}<span class="pill">${p.images.length} ảnh đề</span>${done ? `<span class="pill x">✔ ${done} bước đã làm</span>` : ''}</div></a>`; }).join('')}</div>
+      <div class="grid">${D.practice.map(p => { const done = Object.keys(prog).filter(k => k.startsWith(p.id + ':')).reduce((s, k) => s + prog[k].length, 0); return `<a class="card" href="#/thuc-hanh/de/${p.id}"><div class="qmeta">${esc(p.code ? 'Đợt ' + p.code : '')}</div><h3>${esc(p.name)}</h3><p>${esc(p.title)}</p><div style="margin-top:8px">${p.samples.length ? `<span class="pill">${p.samples.length} bài mẫu</span>` : ''}<span class="pill">${p.images.length} ảnh đề</span>${done ? `<span class="pill x">${done} bước đã làm</span>` : ''}</div></a>`; }).join('')}</div>
       <section id="dang" class="rich" style="margin-top:26px"><h2>Ôn theo dạng bài</h2><p class="muted">Bấm một dạng để xem cùng lúc mọi câu có dạng đó trong 11 đề (số = số câu).</p>
         <h3>Word</h3><div>${tagBlock('w')}</div><h3>Excel</h3><div>${tagBlock('x')}</div><h3>PowerPoint</h3><div>${tagBlock('p')}</div></section>`, 'thuc-hanh');
   }
@@ -365,7 +366,7 @@
     const items = e.items.map(it => { const [s, k] = secByN[it.n] || []; return `<details class="sec" id="d${it.n}"><summary>Đề ${String(it.n).padStart(2, '0')}${s ? ' – ' + esc(s.title.replace(/^Đề\s*\d+\s*[–-]\s*/, '')) : ''}</summary>
       <div style="padding:0 18px"><div class="files row">${fileLink(it.pdf, 'Xem đề (PDF)')}${it.sample ? fileLink(it.sample, 'Bài mẫu (Excel)') : ''}</div></div>
       ${s ? sectionHTML('x' + key, k, Object.assign({}, s, { title: 'Hướng dẫn giải' }), false) : ''}</details>`; }).join('');
-    render(`<h1>4. Bài luyện thêm</h1><p class="sub">Đề trình độ A (cơ bản) để luyện tay trước khi làm đề nâng cao. Mở đề PDF bên cạnh, làm theo hướng dẫn.</p>
+    render(`<h1>Bài luyện thêm</h1><p class="sub">Đề trình độ A (cơ bản) để luyện tay trước khi làm đề nâng cao. Mở đề PDF bên cạnh, làm theo hướng dẫn.</p>
       <div class="tabs">${D.extra.map(x => `<a href="#/luyen-them/${x.key}" class="${x.key === key ? 'on' : ''}">${esc(x.name)}</a>`).join('')}</div>
       ${sectionHTML('x' + key, 'intro', e.intro, false)}${items}`, 'luyen-them');
     activateSteps();

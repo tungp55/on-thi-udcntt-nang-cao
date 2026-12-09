@@ -51,7 +51,7 @@
 - Bỏ chia cột: Columns → Number of columns = **1**. Ngắt cột: Page Layout → Breaks → **Column**.
 - Khoảng cách dòng 1.5: **Paragraph → Line Spacing**; theo pt: Line spacing = **Multiple/Exactly**.
 
-> ⚠️ Ngân hàng có câu: "Khi định dạng cột, văn bản **không được phép** chứa hình ảnh, chữ nghệ thuật, chữ hoa đầu đoạn…" được tính là **đúng** – nhớ để chọn khi thi (thực tế Word vẫn cho phép).
+> <span class="lbl warn">Lưu ý</span> Ngân hàng có câu: "Khi định dạng cột, văn bản **không được phép** chứa hình ảnh, chữ nghệ thuật, chữ hoa đầu đoạn…" được tính là **đúng** – nhớ để chọn khi thi (thực tế Word vẫn cho phép).
 
 ## 3. Bảng biểu (Table)
 <!-- topic: w3 -->
