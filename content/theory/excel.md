@@ -57,8 +57,8 @@
 - **Tham chiếu 3 chiều** (cùng ô qua nhiều sheet): `=SUM(BT1:BT5!B2)`.
 
 **Hàm dò tìm** – mẫu phải thuộc:
-- `VLOOKUP(giá trị dò, bảng dò, **thứ tự cột** lấy dữ liệu, kiểu dò)` – bảng **dọc**.
-- `HLOOKUP(giá trị dò, bảng dò, **thứ tự dòng**, kiểu dò)` – bảng **ngang**.
+- `VLOOKUP(giá trị dò, bảng dò, thứ tự cột lấy dữ liệu, kiểu dò)` – bảng **dọc**.
+- `HLOOKUP(giá trị dò, bảng dò, thứ tự dòng, kiểu dò)` – bảng **ngang**.
 - Kiểu dò **0/FALSE = chính xác**; 1/TRUE = gần đúng (bảng phải sắp xếp tăng).
 - Lỗi hay gặp: số thứ tự cột/dòng (thành phần 3) **lớn hơn** số cột/dòng của bảng → sai. VD `HLOOKUP(A4,A10:D12,5,TRUE)` sai ở **thành phần 3** (bảng chỉ 3 dòng).
 

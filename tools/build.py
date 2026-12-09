@@ -45,7 +45,7 @@ def put(src, sub, name=None):
     return 'files/' + sub + '/' + base
 
 def pandoc_md(md):
-    return subprocess.run(['pandoc', '-f', 'markdown+pipe_tables', '-t', 'html', '--no-highlight'], input=md, capture_output=True, text=True, check=True).stdout
+    return subprocess.run(['pandoc', '-f', 'markdown+pipe_tables+lists_without_preceding_blankline-blank_before_blockquote', '-t', 'html', '--no-highlight'], input=md, capture_output=True, text=True, check=True).stdout
 
 def split_sections(path):
     """split a content .md by '## ' headers -> list of dict(title, tags, topic, html)"""
