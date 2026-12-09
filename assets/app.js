@@ -339,10 +339,84 @@
     const gTitle = s.title.replace(/^[^–-]*[–-]\s*/, '');
     return `<section class="cau" id="${p.id}-${k}">
       <div class="cau-head"><span class="cau-no">${esc(key)}</span>${m ? `<span class="pill ${m[0]}">${m[1]}</span>` : ''}<h2>${esc(ex ? ex.title.replace(/^[^–-]*[–-]\s*/, '') : gTitle)}</h2></div>
-      ${ex ? `<div class="rich exam-box"><div class="box-lbl">Đề bài</div>${ex.html}</div>` : ''}
-      <details class="sec guide" open><summary><span><span class="box-lbl">Hướng dẫn giải</span> ${esc(gTitle)}</span></summary>
-        ${sectionHTML(p.id, k, Object.assign({}, s, { title: '', html: stripReq(s.html) }), withTags)}</details>
+      <div class="split${ex ? '' : ' noexam'}">
+        ${ex ? `<div class="col-exam"><button class="btn ghost sm show-exam" type="button">Xem đề ${esc(key)}</button><div class="rich exam-box"><div class="box-lbl">Đề bài <span class="hint">· bấm vào một yêu cầu để nhảy tới bước giải</span></div>${ex.html}</div></div>` : ''}
+        <div class="col-guide"><div class="locked-note">Lời giải đang ẩn trong chế độ tự luyện.</div><details class="sec guide" open><summary><span><span class="box-lbl">Hướng dẫn giải</span> ${esc(gTitle)}</span></summary>
+        ${sectionHTML(p.id, k, Object.assign({}, s, { title: '', html: stripReq(s.html) }), withTags)}</details></div>
+      </div>
     </section>`;
+  }
+  const STOP = new Set(['theo', 'trên', 'trong', 'được', 'người', 'dụng', 'định', 'dạng', 'công', 'thức', 'tính', 'nhập', 'cho', 'các', 'của', 'đến', 'không', 'nhau', 'khác', 'mỗi']);
+  const SYN = [[/master slide|slide master/, ['slide master']], [/hoạt hình/, ['animation']], [/chuyển slide|hiệu ứng chuyển/, ['transition']],
+    [/đánh số trang|số trang/, ['slide number', 'số trang', 'page number']], [/ngày tạo|vietnamese/, ['vietnamese', 'date']], [/biểu đồ/, ['chart']],
+    [/căn chỉnh 2 bên|căn chỉnh hai bên/, ['justify']], [/màu nền|nền/, ['background']], [/smartart/, ['smartart']], [/footer/, ['footer']],
+    [/mật khẩu/, ['password', 'mật khẩu']], [/mục lục/, ['table of contents', 'mục lục']], [/chữ nghệ thuật|wordart/, ['wordart']],
+    [/đường viền/, ['border']], [/nền mờ/, ['watermark']], [/trộn thư|danh sach|danhsach/, ['mail merge', 'mailings']]];
+  function linkReqs() {
+    const norm = t => t.toLowerCase().replace(/\s+/g, ' ');
+    $app.querySelectorAll('section.cau').forEach(sec => {
+      const box = sec.querySelector('.exam-box'); if (!box) return;
+      const steps = [...sec.querySelectorAll('.col-guide ol.steps > li')];
+      const btn = sec.querySelector('.show-exam');
+      if (btn) btn.onclick = () => { const open = sec.classList.toggle('exam-open'); btn.textContent = (open ? 'Ẩn đề ' : 'Xem đề ') + sec.querySelector('.cau-no').textContent; };
+      const reqs = box.querySelectorAll(':scope > ol > li');
+      reqs.forEach(li => {
+        const kws = [...li.querySelectorAll(':scope > strong, :scope > p > strong, :scope > ul strong')].map(b => norm(b.textContent).replace(/[“”"]/g, '').trim()).filter(k => k.length >= 2);
+        const full = norm(li.textContent);
+        const syn = []; SYN.forEach(([re, w]) => { if (re.test(full)) syn.push(...w); });
+        const toks = [...new Set(kws.join(' ').split(/[^\p{L}\p{N}+$:]+/u).filter(w => w.length >= 4 && !STOP.has(w)))];
+        let best = null, bs = 0;
+        steps.forEach(st => { const t = norm(st.textContent); let sc = 0;
+          kws.forEach(k => { if (t.includes(k)) sc += 3; });
+          toks.forEach(w => { if (t.includes(w)) sc += 1; });
+          syn.forEach(w => { if (t.includes(w)) sc += 2; });
+          if (sc > bs) { bs = sc; best = st; } });
+        if (bs < 2) best = null;
+        if (!best) return;
+        li.classList.add('req-link'); li.title = 'Xem bước giải tương ứng';
+        li.addEventListener('click', e => {
+          e.stopPropagation();
+          if ($app.querySelector('#t-hd.self-on')) return;
+          const d = best.closest('details'); if (d) d.open = true;
+          if (window.innerWidth < 900) { sec.classList.remove('exam-open'); if (btn) btn.textContent = 'Xem đề ' + sec.querySelector('.cau-no').textContent; }
+          best.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          best.classList.remove('flash'); void best.offsetWidth; best.classList.add('flash');
+        });
+      });
+    });
+  }
+  let selfTimer = null;
+  function selfPractice(p) {
+    const bar = document.getElementById('selfbar'), hd = document.getElementById('t-hd');
+    const st = store.get('self', {});
+    const draw = () => {
+      clearInterval(selfTimer);
+      const cur = st[p.id];
+      hd.classList.toggle('self-on', !!(cur && !cur.done));
+      if (!cur) {
+        bar.className = 'selfbar';
+        bar.innerHTML = `<div><b>Tự luyện như thi thật</b><span class="muted"> · Ẩn toàn bộ lời giải, đếm ngược 60 phút. Lời giải mở khi hết giờ hoặc khi bạn bỏ cuộc.</span></div><button class="btn sm" id="selfStart">Bắt đầu 60 phút</button>`;
+        bar.querySelector('#selfStart').onclick = () => { st[p.id] = { t0: Date.now() }; store.set('self', st); draw(); window.scrollTo({ top: bar.getBoundingClientRect().top + scrollY - 70 }); };
+      } else if (!cur.done) {
+        bar.className = 'selfbar on';
+        bar.innerHTML = `<div><b>Đang tự luyện</b><span class="muted"> · Làm bài trên máy theo đề bên dưới, lưu file đúng tên.</span></div><div class="row"><span class="timer" id="selfClock"></span><button class="btn ghost sm" id="selfGive">Bỏ cuộc, xem lời giải</button></div>`;
+        bar.querySelector('#selfGive').onclick = () => { if (!confirm('Dừng tự luyện và mở lời giải?')) return; cur.done = true; cur.end = Date.now(); store.set('self', st); draw(); };
+        const tick = () => {
+          const left = 3600 - Math.floor((Date.now() - cur.t0) / 1000);
+          const el = document.getElementById('selfClock'); if (!el) { clearInterval(selfTimer); return; }
+          if (left <= 0) { cur.done = true; cur.end = cur.t0 + 3600000; store.set('self', st); draw(); return; }
+          el.textContent = String(Math.floor(left / 60)).padStart(2, '0') + ':' + String(left % 60).padStart(2, '0');
+          el.classList.toggle('low', left < 300);
+        };
+        tick(); selfTimer = setInterval(tick, 1000);
+      } else {
+        const mins = Math.max(1, Math.round(((cur.end || Date.now()) - cur.t0) / 60000));
+        bar.className = 'selfbar done';
+        bar.innerHTML = `<div><b>${mins >= 60 ? 'Hết giờ' : 'Đã dừng sau ' + mins + ' phút'}</b><span class="muted"> · Lời giải đã mở. Đối chiếu từng bước và bấm để đánh dấu bước bạn làm đúng.</span></div><button class="btn ghost sm" id="selfReset">Luyện lại từ đầu</button>`;
+        bar.querySelector('#selfReset').onclick = () => { delete st[p.id]; store.set('self', st); draw(); };
+      }
+    };
+    draw();
   }
   function practiceExam(id) {
     const p = D.practice.find(x => x.id === id); if (!p) return notFound();
@@ -351,10 +425,11 @@
     const note = (p.exam || []).find(e => e.title === 'Ghi chú');
     const jump = p.sections.map((s, k) => `<a href="#/thuc-hanh/de/${p.id}" data-jump="${p.id}-${k}">${esc(keyOf(s.title))}${MODLBL[keyOf(s.title)] ? ' · ' + MODLBL[keyOf(s.title)][1] : ''}</a>`).join('');
     render(`<div class="crumb"><a href="#/thuc-hanh">Thực hành nâng cao</a> › ${esc(p.name)}</div>
-      <h1>${esc(p.name)} – ${esc(p.title)}</h1><p class="sub">${p.code ? 'Đợt thi ' + esc(p.code) + ' · ' : ''}60 phút · 3 câu. Đọc đề bài từng câu, tự làm thử, rồi đối chiếu với hướng dẫn bên dưới. Bấm vào một bước để đánh dấu đã xong.</p>
+      <h1>${esc(p.name)} – ${esc(p.title)}</h1><p class="sub">${p.code ? 'Đợt thi ' + esc(p.code) + ' · ' : ''}60 phút · 3 câu. Đề bài và lời giải đặt cạnh nhau. Bấm một yêu cầu trong đề để nhảy tới bước giải; bấm một bước để đánh dấu đã xong.</p>
       <div class="tabs" id="pt"><button data-t="hd" class="on">Đề thi & hướng dẫn</button><button data-t="de">Ảnh đề gốc (${p.images.length})</button><button data-t="mau">Bài mẫu & tải về (${p.samples.length + p.pdfs.length})</button></div>
       <div id="t-hd">
         ${note ? `<div class="exam-note"><div class="box-lbl">Ghi chú của đề</div>${note.html}</div>` : ''}
+        <div id="selfbar" class="selfbar"></div>
         <nav class="jump">${jump}</nav>
         ${p.sections.map((s, k) => cauBlock(p, k, s, true)).join('')}</div>
       <div id="t-de" hidden><p class="muted" style="margin-top:0">Ảnh chụp đề thi gốc, dùng để đối chiếu với bản số hóa.</p>${p.images.length ? gallery(p.images) : '<p class="muted">Không có ảnh.</p>'}${p.pdfs.length ? `<div class="files" style="margin-top:14px">${p.pdfs.map(f => fileLink(f, 'Mở đề thi dạng PDF')).join('')}</div>` : ''}</div>
@@ -362,7 +437,7 @@
       <div class="row" style="justify-content:space-between;margin-top:18px">${prev ? `<a class="btn ghost" href="#/thuc-hanh/de/${prev.id}">← ${esc(prev.name)}</a>` : '<span></span>'}${next ? `<a class="btn ghost" href="#/thuc-hanh/de/${next.id}">${esc(next.name)} →</a>` : ''}</div>`, 'thuc-hanh');
     $app.querySelectorAll('#pt button').forEach(b => b.onclick = () => { $app.querySelectorAll('#pt button').forEach(x => x.classList.toggle('on', x === b)); ['hd', 'de', 'mau'].forEach(t => document.getElementById('t-' + t).hidden = t !== b.dataset.t); });
     $app.querySelectorAll('[data-jump]').forEach(a => a.onclick = e => { e.preventDefault(); const el = document.getElementById(a.dataset.jump); if (el) el.scrollIntoView({ behavior: 'smooth' }); });
-    bindGallery(p.images); activateSteps();
+    bindGallery(p.images); activateSteps(); linkReqs(); selfPractice(p);
   }
 
   function practiceTag(tag) {
@@ -374,7 +449,7 @@
       <h1>Dạng bài: ${esc(name)}</h1><p class="sub">${hits.length} câu trong 11 đề có dạng này. Mở từng câu để xem hướng dẫn – các bước liên quan nằm trong phần "Các bước".</p>
       ${hits.map(({ p, s, k }) => `<details class="sec"><summary>${esc(p.name)} · ${esc(s.title)}</summary><div class="tag-body">${cauBlock(p, k, s, true)}<a href="#/thuc-hanh/de/${p.id}">Mở toàn bộ ${esc(p.name)} (ảnh đề, bài mẫu) →</a></div></details>`).join('')}
       <div class="rich"><h2>Dạng khác cùng phần mềm</h2>${others.map(t => `<a class="pill ${TAGMOD(t)}" href="#/thuc-hanh/dang/${t}">${esc(D.tags[t])}</a>`).join('')}</div>`, 'thuc-hanh');
-    activateSteps();
+    activateSteps(); linkReqs();
     const first = $app.querySelector('details.sec'); if (first) first.open = true;
   }
 
@@ -401,6 +476,7 @@
     const query = Object.fromEntries(new URLSearchParams(qs || ''));
     document.onkeydown = null;
     if (!location.hash.startsWith('#/ly-thuyet/lam-bai')) clearInterval(timerId);
+    clearInterval(selfTimer);
     const top = parts.shift();
     if (!top) home();
     else if (top === 'tai-lieu') taiLieu(parts);
