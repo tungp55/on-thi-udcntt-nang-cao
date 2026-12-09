@@ -281,7 +281,7 @@
     D.practice.forEach(p => p.sections.forEach(s => s.tags.forEach(t => tagCount[t] = (tagCount[t] || 0) + 1)));
     const tagBlock = k => Object.keys(D.tags).filter(t => t[0] === k && tagCount[t]).sort((a, b) => tagCount[b] - tagCount[a]).map(t => `<a class="pill ${k}" href="#/thuc-hanh/dang/${t}">${esc(D.tags[t])} · ${tagCount[t]}</a>`).join('');
     const prog = store.get('steps', {});
-    render(`<h1>Thực hành nâng cao</h1><p class="sub">11 đề thi thật. Mỗi đề gồm Câu 1 Word, Câu 2 Excel, Câu 3 PowerPoint – có ảnh đề gốc, bài mẫu và hướng dẫn từng bước.</p>
+    render(`<h1>Thực hành nâng cao</h1><p class="sub">11 đề thi thật, đã số hóa toàn bộ đề bài. Mỗi đề gồm Câu 1 Word, Câu 2 Excel, Câu 3 PowerPoint; mỗi câu có đề bài trước, hướng dẫn giải từng bước sau, kèm ảnh đề gốc và bài mẫu.</p>
       <div class="tabs"><a class="on" href="#/thuc-hanh">Ôn theo đề</a><a href="#/thuc-hanh#dang" onclick="document.getElementById('dang').scrollIntoView();return false">Ôn theo dạng bài</a></div>
       <div class="grid">${D.practice.map(p => { const done = Object.keys(prog).filter(k => k.startsWith(p.id + ':')).reduce((s, k) => s + prog[k].length, 0); return `<a class="card" href="#/thuc-hanh/de/${p.id}"><div class="qmeta">${esc(p.code ? 'Đợt ' + p.code : '')}</div><h3>${esc(p.name)}</h3><p>${esc(p.title)}</p><div style="margin-top:8px">${p.samples.length ? `<span class="pill">${p.samples.length} bài mẫu</span>` : ''}<span class="pill">${p.images.length} ảnh đề</span>${done ? `<span class="pill x">${done} bước đã làm</span>` : ''}</div></a>`; }).join('')}</div>
       <section id="dang" class="rich" style="margin-top:26px"><h2>Ôn theo dạng bài</h2><p class="muted">Bấm một dạng để xem cùng lúc mọi câu có dạng đó trong 11 đề (số = số câu).</p>
@@ -289,7 +289,7 @@
   }
 
   function sectionHTML(ownerId, idx, s, withTags) {
-    return `<div class="rich" data-own="${ownerId}:${idx}"><h2>${esc(s.title)}</h2>${withTags && s.tags.length ? `<div style="margin:-4px 0 10px">${s.tags.map(t => `<a class="pill ${TAGMOD(t)}" href="#/thuc-hanh/dang/${t}">${esc(D.tags[t] || t)}</a>`).join('')}</div>` : ''}${s.html}</div>`;
+    return `<div class="rich" data-own="${ownerId}:${idx}">${s.title ? `<h2>${esc(s.title)}</h2>` : ''}${withTags && s.tags.length ? `<div style="margin:-4px 0 10px">${s.tags.map(t => `<a class="pill ${TAGMOD(t)}" href="#/thuc-hanh/dang/${t}">${esc(D.tags[t] || t)}</a>`).join('')}</div>` : ''}${s.html}</div>`;
   }
   function activateSteps() {
     const prog = store.get('steps', {});
@@ -330,18 +330,38 @@
     lb.onclick = close; document.addEventListener('keydown', key); lb.hidden = false; show();
   }
 
+  const keyOf = t => (t.split(/\s+[–-]\s+/)[0] || t).trim();
+  const MODLBL = { 'Câu 1': ['w', 'Word'], 'Câu 2': ['x', 'Excel'], 'Câu 3': ['p', 'PowerPoint'] };
+  const stripReq = h => h.replace(/<p><strong>Đề yêu cầu:<\/strong>[\s\S]*?<\/p>\s*/, '');
+  function examFor(p, s) { return (p.exam || []).find(e => keyOf(e.title) === keyOf(s.title)); }
+  function cauBlock(p, k, s, withTags) {
+    const ex = examFor(p, s), key = keyOf(s.title), m = MODLBL[key];
+    const gTitle = s.title.replace(/^[^–-]*[–-]\s*/, '');
+    return `<section class="cau" id="${p.id}-${k}">
+      <div class="cau-head"><span class="cau-no">${esc(key)}</span>${m ? `<span class="pill ${m[0]}">${m[1]}</span>` : ''}<h2>${esc(ex ? ex.title.replace(/^[^–-]*[–-]\s*/, '') : gTitle)}</h2></div>
+      ${ex ? `<div class="rich exam-box"><div class="box-lbl">Đề bài</div>${ex.html}</div>` : ''}
+      <details class="sec guide" open><summary><span><span class="box-lbl">Hướng dẫn giải</span> ${esc(gTitle)}</span></summary>
+        ${sectionHTML(p.id, k, Object.assign({}, s, { title: '', html: stripReq(s.html) }), withTags)}</details>
+    </section>`;
+  }
   function practiceExam(id) {
     const p = D.practice.find(x => x.id === id); if (!p) return notFound();
     const i = D.practice.indexOf(p), prev = D.practice[i - 1], next = D.practice[i + 1];
     const files = [...p.pdfs.map(f => fileLink(f, 'Đề thi (PDF)')), ...p.samples.map(s => fileLink(s.file, s.name))].join('');
+    const note = (p.exam || []).find(e => e.title === 'Ghi chú');
+    const jump = p.sections.map((s, k) => `<a href="#/thuc-hanh/de/${p.id}" data-jump="${p.id}-${k}">${esc(keyOf(s.title))}${MODLBL[keyOf(s.title)] ? ' · ' + MODLBL[keyOf(s.title)][1] : ''}</a>`).join('');
     render(`<div class="crumb"><a href="#/thuc-hanh">Thực hành nâng cao</a> › ${esc(p.name)}</div>
-      <h1>${esc(p.name)} – ${esc(p.title)}</h1><p class="sub">${p.code ? 'Đợt thi ' + esc(p.code) + ' · ' : ''}60 phút · 3 câu. Mẹo: đọc đề ở tab "Đề gốc", rồi làm theo hướng dẫn – bấm vào từng bước để đánh dấu đã xong.</p>
-      <div class="tabs" id="pt"><button data-t="hd" class="on">Hướng dẫn giải</button><button data-t="de">Đề gốc (${p.images.length} ảnh)</button><button data-t="mau">Bài mẫu & tải về (${p.samples.length + p.pdfs.length})</button></div>
-      <div id="t-hd">${p.sections.map((s, k) => sectionHTML(p.id, k, s, true)).join('')}</div>
-      <div id="t-de" hidden>${p.images.length ? gallery(p.images) : '<p class="muted">Không có ảnh.</p>'}${p.pdfs.length ? `<div class="files" style="margin-top:14px">${p.pdfs.map(f => fileLink(f, 'Mở đề thi dạng PDF')).join('')}</div>` : ''}</div>
+      <h1>${esc(p.name)} – ${esc(p.title)}</h1><p class="sub">${p.code ? 'Đợt thi ' + esc(p.code) + ' · ' : ''}60 phút · 3 câu. Đọc đề bài từng câu, tự làm thử, rồi đối chiếu với hướng dẫn bên dưới. Bấm vào một bước để đánh dấu đã xong.</p>
+      <div class="tabs" id="pt"><button data-t="hd" class="on">Đề thi & hướng dẫn</button><button data-t="de">Ảnh đề gốc (${p.images.length})</button><button data-t="mau">Bài mẫu & tải về (${p.samples.length + p.pdfs.length})</button></div>
+      <div id="t-hd">
+        ${note ? `<div class="exam-note"><div class="box-lbl">Ghi chú của đề</div>${note.html}</div>` : ''}
+        <nav class="jump">${jump}</nav>
+        ${p.sections.map((s, k) => cauBlock(p, k, s, true)).join('')}</div>
+      <div id="t-de" hidden><p class="muted" style="margin-top:0">Ảnh chụp đề thi gốc, dùng để đối chiếu với bản số hóa.</p>${p.images.length ? gallery(p.images) : '<p class="muted">Không có ảnh.</p>'}${p.pdfs.length ? `<div class="files" style="margin-top:14px">${p.pdfs.map(f => fileLink(f, 'Mở đề thi dạng PDF')).join('')}</div>` : ''}</div>
       <div id="t-mau" hidden><div class="files">${files || '<p class="muted">Đề này không có bài mẫu.</p>'}</div><p class="muted" style="font-size:14px">Bài mẫu do người soạn tài liệu làm; có chỗ chưa đúng đề – phần hướng dẫn đã ghi chú các lỗi đó.</p></div>
       <div class="row" style="justify-content:space-between;margin-top:18px">${prev ? `<a class="btn ghost" href="#/thuc-hanh/de/${prev.id}">← ${esc(prev.name)}</a>` : '<span></span>'}${next ? `<a class="btn ghost" href="#/thuc-hanh/de/${next.id}">${esc(next.name)} →</a>` : ''}</div>`, 'thuc-hanh');
     $app.querySelectorAll('#pt button').forEach(b => b.onclick = () => { $app.querySelectorAll('#pt button').forEach(x => x.classList.toggle('on', x === b)); ['hd', 'de', 'mau'].forEach(t => document.getElementById('t-' + t).hidden = t !== b.dataset.t); });
+    $app.querySelectorAll('[data-jump]').forEach(a => a.onclick = e => { e.preventDefault(); const el = document.getElementById(a.dataset.jump); if (el) el.scrollIntoView({ behavior: 'smooth' }); });
     bindGallery(p.images); activateSteps();
   }
 
@@ -352,7 +372,7 @@
     const others = Object.keys(D.tags).filter(t => t[0] === tag[0] && t !== tag);
     render(`<div class="crumb"><a href="#/thuc-hanh">Thực hành nâng cao</a> › Theo dạng bài</div>
       <h1>Dạng bài: ${esc(name)}</h1><p class="sub">${hits.length} câu trong 11 đề có dạng này. Mở từng câu để xem hướng dẫn – các bước liên quan nằm trong phần "Các bước".</p>
-      ${hits.map(({ p, s, k }) => `<details class="sec"><summary>${esc(p.name)} · ${esc(s.title)}</summary>${sectionHTML(p.id, k, s, true)}<div style="padding:0 18px 14px"><a href="#/thuc-hanh/de/${p.id}">Mở toàn bộ ${esc(p.name)} (ảnh đề, bài mẫu) →</a></div></details>`).join('')}
+      ${hits.map(({ p, s, k }) => `<details class="sec"><summary>${esc(p.name)} · ${esc(s.title)}</summary><div class="tag-body">${cauBlock(p, k, s, true)}<a href="#/thuc-hanh/de/${p.id}">Mở toàn bộ ${esc(p.name)} (ảnh đề, bài mẫu) →</a></div></details>`).join('')}
       <div class="rich"><h2>Dạng khác cùng phần mềm</h2>${others.map(t => `<a class="pill ${TAGMOD(t)}" href="#/thuc-hanh/dang/${t}">${esc(D.tags[t])}</a>`).join('')}</div>`, 'thuc-hanh');
     activateSteps();
     const first = $app.querySelector('details.sec'); if (first) first.open = true;

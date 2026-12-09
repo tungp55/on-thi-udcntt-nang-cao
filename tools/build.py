@@ -45,7 +45,7 @@ def put(src, sub, name=None):
     return 'files/' + sub + '/' + base
 
 def pandoc_md(md):
-    return subprocess.run(['pandoc', '-f', 'markdown+pipe_tables+lists_without_preceding_blankline-blank_before_blockquote', '-t', 'html', '--no-highlight'], input=md, capture_output=True, text=True, check=True).stdout
+    return subprocess.run(['pandoc', '-f', 'markdown+pipe_tables+lists_without_preceding_blankline-blank_before_blockquote+fenced_divs', '-t', 'html', '--no-highlight'], input=md, capture_output=True, text=True, check=True).stdout
 
 def split_sections(path):
     """split a content .md by '## ' headers -> list of dict(title, tags, topic, html)"""
@@ -174,7 +174,8 @@ for (eid, name, title, code), folder in zip(EXAMS, folders):
     pdfs = [put(f, 'thuc-hanh/' + eid) for f in sorted(glob.glob(fp + '/*.pdf'))]
     samples = [{'name': nfc(os.path.basename(f)), 'file': put(f, 'thuc-hanh/' + eid + '/bai-mau')} for f in sorted(glob.glob(fp + '/Bài mẫu/*'))]
     prac.append({'id': eid, 'name': name, 'title': title, 'code': code, 'folder': nfc(folder), 'images': imgs, 'pdfs': pdfs, 'samples': samples,
-                 'sections': split_sections(os.path.join(SITE, 'content', 'practice', eid + '.md'))})
+                 'sections': split_sections(os.path.join(SITE, 'content', 'practice', eid + '.md')),
+                 'exam': split_sections(os.path.join(SITE, 'content', 'exam', eid + '.md')) if os.path.exists(os.path.join(SITE, 'content', 'exam', eid + '.md')) else []})
 data['practice'] = prac
 data['tags'] = {
  'w-page': 'Định dạng trang, lề, viền trang', 'w-mailmerge': 'Trộn thư (Mail Merge)', 'w-wordart': 'WordArt / chữ nghệ thuật',
