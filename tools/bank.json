@@ -1,0 +1,5852 @@
+[
+{
+"n": "1",
+"code": "IU07.1.1.1",
+"mod": "IU07",
+"q": "Đơn vị đo thiết lập mặc định khi cài đặt ứng dụng MS Word 2010 là?",
+"opts": [
+"Inch",
+"cm",
+"pt",
+"mm"
+],
+"level": "Trungbình"
+},
+{
+"n": "2",
+"code": "IU07.1.1.2",
+"mod": "IU07",
+"q": "Để thiết lập đơn vị do trong MS Word 2010 là cm ta thực hiện trong File -> Options:",
+"opts": [
+"Tab Advanced, chọn đơn vị Centimeters trong mục Show meresuement in Units Of",
+"Tab Proofing, chọn đơn vị Centimeters trong mục Show meresuement in Units Of",
+"Tab Save, chọn đơn vị Centimeters trong mục Show meresuement in Units Of",
+"Tab Display, chọn đơn vị Centimeters trong mục Show meresuement in Units Of"
+],
+"level": "Trungbình"
+},
+{
+"n": "3",
+"code": "IU07.1.1.2",
+"mod": "IU07",
+"q": "Để kiểm tra lỗi chính tả khi gõ văn bản ta lựa chọn như sau:",
+"opts": [
+"File -> Options -> Proofing",
+"File -> Proofing",
+"Format -> Proofing",
+"File -> Language -> Proofing"
+],
+"level": "Dễ"
+},
+{
+"n": "4",
+"code": "IU07.1.1.3",
+"mod": "IU07",
+"q": "Khi soạn thảo văn bản Tiếng Anh, dấu hiện để nhận biết văn bản bị lỗi chính tả là:",
+"opts": [
+"Văn bản bị gạch chân màu đỏ",
+"Văn bản bị gạch chân màu xanh",
+"Văn bản được tô màu đỏ",
+"Văn bản được tô màu xanh"
+],
+"level": "Trungbình"
+},
+{
+"n": "5",
+"code": "IU07.1.1.3",
+"mod": "IU07",
+"q": "Chức năng Autotext giúp các bạn thực hiện:",
+"opts": [
+"Giúp thêm các cụm từ dài được lặp lại nhiều lần một cách nhanh chóng.",
+"Tự động chèn văn bản vào các vị trí xác định.",
+"Chèn các đối tượng có sẵn trong thư viện.",
+"Chèn hình ảnh một cách tự động."
+],
+"level": "Khó"
+},
+{
+"n": "6",
+"code": "IU07.1.1.3",
+"mod": "IU07",
+"q": "Để thiết lập lưu trữ dữ liệu tự động ta thực hiện thao tác này trong Tab chức năng:",
+"opts": [
+"File -> Options -> Save",
+"File -> Options -> Proofing",
+"Home ->Save",
+"File -> Options - > Advanced"
+],
+"level": "Dễ"
+},
+{
+"n": "7",
+"code": "IU07.1.1.3",
+"mod": "IU07",
+"q": "Khi thiết lập lưu trữ dữ liệu tự động, đơn vị thời gian dùng để thiết lập là:",
+"opts": [
+"Phút",
+"Giờ",
+"Giây",
+"Mili giây"
+],
+"level": "Trungbình"
+},
+{
+"n": "8",
+"code": "IU07.1.1.3",
+"mod": "IU07",
+"q": "Khi soạn thảo văn bản, để khai báo thời gian tự lưu văn bản ta chọn",
+"opts": [
+"File -> Option... Trong thẻ Save, đánh dấu chọn mục Save AutoRecover info every",
+"Tools -> Option... Trong thẻ Save, đánh dấu chọn mục Save AutoRecover info every",
+"Format -> Option. Trong thẻ Save, đánh dấu chọn mục Save AutoRecover info every",
+"View -> Option. Trong thẻ Save, đánh dấu chọn mục Save AutoRecover info every"
+],
+"level": "Trungbình"
+},
+{
+"n": "9",
+"code": "IU07.1.2.1",
+"mod": "IU07",
+"q": "Template (mẫu) là gì?",
+"opts": [
+"Là văn bản mẫu sẽ được sử dụng lại nhiều lần",
+"Là văn bản dùng để nhập dữ liệu",
+"Là văn bản dùng để in ấn",
+"Là chức năng định dạng nâng cao của tài liệu"
+],
+"level": "Dễ"
+},
+{
+"n": "10",
+"code": "IU07.1.2.2",
+"mod": "IU07",
+"q": "Để tìm mẫu ta thực hiện:",
+"opts": [
+"Trong mục Search gõ cụm từ tìm kiếm \"*.dotm\"",
+"Trong mục Search gõ cụm từ tìm kiếm \"Template\"",
+"Trong mục Search gõ cụm từ tìm kiếm \"*.docx\"",
+"Trong mục Search gõ cụm từ tìm kiếm \"*.document\""
+],
+"level": "Khó"
+},
+{
+"n": "11",
+"code": "IU07.1.2.2",
+"mod": "IU07",
+"q": "Muốn áp dụng Template ta thực hiện:",
+"opts": [
+"Khi tạo mới tài liệu, nhấn File - >New vào mục My Template chọn mẫu",
+"Vào tab Template chọn mẫu",
+"Vào tab Design, chọn mẫu áp dụng",
+"Vào Home -> Style chọn mẫu áp dụng"
+],
+"level": ""
+},
+{
+"n": "12",
+"code": "IU07.1.2.2",
+"mod": "IU07",
+"q": "Khi mẫu văn bản được sử dụng lại nhiều lần ta có thể tạo một mẫu sẵn bằng:",
+"opts": [
+"Template",
+"Style",
+"Sample",
+"Tất các các đáp án đều đúng"
+],
+"level": "Dễ"
+},
+{
+"n": "13",
+"code": "IU07.1.2.3",
+"mod": "IU07",
+"q": "Template (mẫu) sử dụng khi nào?",
+"opts": [
+"Template sử dụng khi các văn bản có *? r -> w -> • • A đặc điểm giống nhau và sử dụng nhiều lần.",
+"Template sử dụng khi các văn bản cần mã hóa.",
+"Template sử dụng khi các văn bản cần lưu trữ lâu dài.",
+"Template sử dụng khi các văn bản cần in ấn."
+],
+"level": "Dễ"
+},
+{
+"n": "14",
+"code": "",
+"mod": "IU07",
+"q": "Đuôi mở rộng của File mẫu (Word Template) là gì?",
+"opts": [
+"dotx/ dotm",
+"docx/ docm",
+"dt",
+"tmp"
+],
+"level": "Khó"
+},
+{
+"n": "15",
+"code": "",
+"mod": "IU07",
+"q": "Để tạo file Template sau thiết kế tài liệu, khi lưu file ta chọn:",
+"opts": [
+"Trong mục Save as Type chọn: Word Template (dotx)",
+"Trong mục Save as Type chọn: Template",
+"Trong mục Save as Type chọn: Document Template.",
+"Trong mục Save as Type chọn: Word Document"
+],
+"level": "Trungbình"
+},
+{
+"n": "16",
+"code": "",
+"mod": "IU07",
+"q": "Câu nào sau đây phát biểu về Template là sai:",
+"opts": [
+"Template chỉ áp dụng được 1 lần.",
+"Template áp dụng cho các văn bản có cùng một kiểu.",
+"Template có đuôi mở rộng là dotx.",
+"Khi tạo Template, ta soạn thảo như văn bản Word thông thường."
+],
+"level": "Trungbình"
+},
+{
+"n": "17",
+"code": "IU07.2.1.1",
+"mod": "IU07",
+"q": "Khi chèn hình ảnh muốn thiết lập vị trí hình ảnh so với văn bản xung quanh ta thực hiện",
+"opts": [
+"Format ->Wrap Text",
+"Insert - Wrap Text",
+"File - Wrap Text",
+"Edit - Wrap Text"
+],
+"level": "Trungbình"
+},
+{
+"n": "18",
+"code": "",
+"mod": "IU07",
+"q": "Lựa chọn nào sau đây không phải là 1 kiểu của thiết lập Wrap Text:",
+"opts": [
+"Between",
+"Square",
+"Inline with Text",
+"Behind Text"
+],
+"level": "Trungbình"
+},
+{
+"n": "19",
+"code": "",
+"mod": "IU07",
+"q": "Khi muốn đặt ảnh nằm giữa văn bản, ta chọn",
+"opts": [
+"Format ->Wrap Text: Square",
+"Format -> Wrap Text: Between",
+"Format ->Wrap Text: Tight",
+"Format -> Wrap Text: Through"
+],
+"level": "Dễ"
+},
+{
+"n": "20",
+"code": "",
+"mod": "IU07",
+"q": "Để soạn công thức toán học ta thực hiện:",
+"opts": [
+"Insert -> Equation",
+"Home -> Equation",
+"Insert -> Fomular",
+"Home -> Fomular"
+],
+"level": "Trungbình"
+},
+{
+"n": "21",
+"code": "",
+"mod": "IU07",
+"q": "Để thêm danh mục tài liệu tham khảo ta thực hiện",
+"opts": [
+"Reference -> Bibliography",
+"Insert -> Bibliography",
+"Reference -> Citation",
+"Insert -> Citation"
+],
+"level": "Khó"
+},
+{
+"n": "22",
+"code": "",
+"mod": "IU07",
+"q": "Khi tạo danh mục tài liệu tham khảo, các nguồn tài liệu tham khảo được tạo bằng cách sử dụng:",
+"opts": [
+"Reference -> Insert Citation",
+"Reference -> Bibliography",
+"Insert -> Source",
+"Insert -> Citation"
+],
+"level": "Khó"
+},
+{
+"n": "23",
+"code": "IU07.2.1.2",
+"mod": "IU07",
+"q": "Để tìm kiểm và thay thế đoạn văn bản theo định dạng phông chữ ta thực hiện",
+"opts": [
+"Vào File -> Search -> Advanced Search",
+"Home -> Font",
+"Format -> Change Font",
+"Home -> Style"
+],
+"level": "Dễ"
+},
+{
+"n": "24",
+"code": "",
+"mod": "IU07",
+"q": "Khi muốn copy định dạng, ta chọn tính năng:",
+"opts": [
+"Format Painter",
+"Copy",
+"Format",
+"Edit"
+],
+"level": "Trungbình"
+},
+{
+"n": "25",
+"code": "",
+"mod": "IU07",
+"q": "Khi muốn sử dụng tính năng Format Painter cho nhiều đoạn văn bản ở nhiều vị trí khác nhau trong tài liệu ta thực hiện:",
+"opts": [
+"Double click vào nút Format Painter",
+"Click vào nút Format Painter",
+"Nhấn Shift + Format Painter",
+"Nhấn Alt + Format Painter"
+],
+"level": "Dễ"
+},
+{
+"n": "26",
+"code": "",
+"mod": "IU07",
+"q": "Để thực hiện ngắt trang bạn đặt chuột vào vị trí cần ngắt và chọn:",
+"opts": [
+"Insert -> Page Break",
+"Insert -> Blank Page",
+"Insert -> Line Break",
+"Insert -> Line"
+],
+"level": "Dễ"
+},
+{
+"n": "27",
+"code": "IU07.2.1.3",
+"mod": "IU07",
+"q": "Chức năng dán (Paste) các nội dung từ nhiều nguồn văn bản khác nhau, các phần text được copy đó sẽ được dán cùng với các định dạng (format) của tài liệu gốc là tính năng:",
+"opts": [
+"Paste Special",
+"Paste",
+"Paste Format",
+"Format"
+],
+"level": "Trungbình"
+},
+{
+"n": "28",
+"code": "",
+"mod": "IU07",
+"q": "Tính năng dán đặc biệt (Paste special) được đặt trên thanh chức năng nào?",
+"opts": [
+"Quick Access Toolb",
+"Ribbon",
+"File",
+"Toolbar"
+],
+"level": "Dễ"
+},
+{
+"n": "29",
+"code": "",
+"mod": "IU07",
+"q": "Lựa chọn nào sau đây không phải là 1 kiểu của tính năng dán đặc biệt (Paste special):",
+"opts": [
+"XML Format",
+"Formatted Text RTFHTML",
+"Format",
+"Unformatted Unicoc"
+],
+"level": "Dễ"
+},
+{
+"n": "30",
+"code": "IU07.2.1.4",
+"mod": "IU07",
+"q": "Trong MS Word 2010 để chèn một chữ nghệ thuật vào văn bản ta gọi lệnh gì?",
+"opts": [
+"Tại thẻ Insert, nhấp nút WordArt",
+"Tại thẻ Insert, nhấp nút Quickpart",
+"Tại thẻ Insert, nhấp nút Equation",
+"Tại thẻ Insert, nhấp nút ClipArt"
+],
+"level": "Trungbình"
+},
+{
+"n": "31",
+"code": "IU07.2.1.4",
+"mod": "IU07",
+"q": "Watermark là gì",
+"opts": [
+"Watermark là cách đánh dấu bản quyền cho văn bản.",
+"Watermark là tính năng tạo hiệu ứng chuyển động hình ảnh.",
+"Watermark là tên hiệu ứng nền cho văn bản.",
+"Watermark là trạng thái văn bản được làm nổi lên."
+],
+"level": "Dễ"
+},
+{
+"n": "32",
+"code": "IU07.2.1.4",
+"mod": "IU07",
+"q": "Để tạo Watermark ta thực hiện:",
+"opts": [
+"Vào thẻ Page Layout > chọn Watermark.",
+"Vào thẻ Insert > chọn Watermark.",
+"Vào thẻ View > chọn Watermark.",
+"Vào thẻ Review > chọn Watermark."
+],
+"level": "Dễ"
+},
+{
+"n": "33",
+"code": "IU07.2.1.5",
+"mod": "IU07",
+"q": "Chức năng AutoCorrect trong menu Tools có chức năng.",
+"opts": [
+"Giúp bạn tự động thay đổi một từ hoặc một cụm từ này bằng một từ hoặc một cụm từ khác.",
+"Giúp bạn sửa một số lỗi chính tả thường gặp trong khi sử dụng Tiếng Việt.",
+"Giúp bạn gõ văn bản nhanh hơn khi bạn thay đổi các thao tác gõ phức tạp chỉ bằng một hay vài ký tự.",
+"Giúp bạn hiệu chỉnh văn bản nhanh hơn."
+],
+"level": "Dễ"
+},
+{
+"n": "34",
+"code": "IU07.2.1.5",
+"mod": "IU07",
+"q": "Để chèn 1 hộp văn bản (Textbox) vào tài liệu ta thực hiện:",
+"opts": [
+"Insert -> Textbox - > Draw Textbox",
+"Home -> Textbox - > Draw Textbox",
+"Format -> Textbox -> Draw Textbox",
+"View -> Textbox -> Draw Textbox"
+],
+"level": "Trungbình"
+},
+{
+"n": "35",
+"code": "IU07.2.1.5",
+"mod": "IU07",
+"q": "Để định dạng đường viền và màu nền văn bản ta chọn:",
+"opts": [
+"Format/ Shape Style",
+"Home/ Shape Style",
+"File/ Shape Style",
+"View/ Shape Style"
+],
+"level": "Trungbình"
+},
+{
+"n": "36",
+"code": "IU07.2.1.5",
+"mod": "IU07",
+"q": "Để có thể sử dụng Textbox vừa tạo nhiều lần, ta lưu trong Textbox Gallery, thực hiện như sau:",
+"opts": [
+"Chọn Textbox -> Vào Insert -> Textbox -> Save Selection Textbox Gallery",
+"Chọn Format -> Save",
+"Chọn File -> Save",
+"Khi tạo ra Textbox, sẽ được tự động lưu trong Textbox Gallery"
+],
+"level": "Khó"
+},
+{
+"n": "37",
+"code": "IU07.2.2.1",
+"mod": "IU07",
+"q": "Trong Word, để giãn khoảng cách giữa các dòng là 1,5 line chọn:",
+"opts": [
+"Format/ Paragraph/ Line Spacing",
+"Format/ Paragraph/ Multiple",
+"Format/ Paragraph/ At Least",
+"Nhấn Ctrl + 5 tại dòng đó"
+],
+"level": "Dễ"
+},
+{
+"n": "38",
+"code": "IU07.2.2.1",
+"mod": "IU07",
+"q": "Trong Word, để giãn khoảng cách giữa các dòng theo đơn vị pt ta chọn:",
+"opts": [
+"Format/ Paragraph/ Multiple",
+"Bôi đen văn bản và nhấn chữ P",
+"Format/ Paragraph/ At Least",
+"Format/ Paragraph/ Line Spacing"
+],
+"level": "Trungbình"
+},
+{
+"n": "39",
+"code": "IU07.2.2.2",
+"mod": "IU07",
+"q": "Để đánh số thứ tự tự động có dạng: 1.1, 1.1.2, 1.1.3,.... ta chọn kểu đánh số nào?",
+"opts": [
+"MultiLevelList",
+"Numbering",
+"Bullet",
+"LoopList"
+],
+"level": "Dễ"
+},
+{
+"n": "40",
+"code": "IU07.2.2.2",
+"mod": "IU07",
+"q": "Khi sử dụng chức năng đánh số tự động (numbering) có nhiều cấp ta sử dụng thêm nút chức năng nào:",
+"opts": [
+"Decrease Indent/ Increase Indent",
+"Tab",
+"Bofore/ After",
+"Break"
+],
+"level": "Trungbình"
+},
+{
+"n": "41",
+"code": "IU07.2.2.2",
+"mod": "IU07",
+"q": "Có những kiểu danh sách:",
+"opts": [
+"Numbering/ Bullet/ MultiLevel list",
+"Numbering/ Bullet",
+"Numbering/ Bullet/ Define List",
+"Numbering"
+],
+"level": "Dễ"
+},
+{
+"n": "42",
+"code": "IU07.2.2.2",
+"mod": "IU07",
+"q": "Để thay đổi kiểu dấu trong Bullet ta chọn:",
+"opts": [
+"Home -> Bullet -> Define New Bullet",
+"Home -> Numbering -> Define New Bullet",
+"Insert -> Bullet",
+"Insert -> Bullet and Numbering"
+],
+"level": "Dễ"
+},
+{
+"n": "43",
+"code": "IU07.2.2.3",
+"mod": "IU07",
+"q": "Style là:",
+"opts": [
+"Một tập hợp của các định dạng mà bạn có thể dùng đi dùng lại.",
+"Một chức năng để chọn kiểu đồ thị.",
+"Là một Tab để thiết lập thuộc tính cho hình ảnh.",
+"Là kiểu dữ liệu"
+],
+"level": "Trungbình"
+},
+{
+"n": "44",
+"code": "IU07.2.2.3",
+"mod": "IU07",
+"q": "Trong Word 2010 Style hay dùng để tạo các cấp mục lục là:",
+"opts": [
+"Heading 1, Heading 2, Heading 3,...",
+"Do người dùng tạo ra",
+"Style 1, Style 2, Style 3,..",
+"Title 1, Title 2, Title 3,."
+],
+"level": "Trungbình"
+},
+{
+"n": "45",
+"code": "IU07.2.2.3",
+"mod": "IU07",
+"q": "Để áp dụng một Style cho nhiều đoạn văn bản, ta chọn văn bản sau đó:",
+"opts": [
+"Cả hai đáp án đều đúng",
+"Bôi đen đoạn văn bản -> Click chuột phải -> Styles -> Apply Styles",
+"Home -> Styles -> Apply Styles",
+"Cả hai đáp án đều sai"
+],
+"level": "Dễ"
+},
+{
+"n": "46",
+"code": "IU07.2.2.3",
+"mod": "IU07",
+"q": "Trong Word 2010 muốn tạo Style mới do người dùng định nghĩa ta thực hiện:",
+"opts": [
+"Home -> Styles -> Save Selection As New Quick Style",
+"Insert -> Styles and Formatting...",
+"Format -> Styles and Formatting",
+"Tools -> Page Numbers"
+],
+"level": "Dễ"
+},
+{
+"n": "47",
+"code": "IU07.2.2.3",
+"mod": "IU07",
+"q": "Để sao chép định dạng cho nhiều đoạn văn bản khác nhau một cách nhanh chóng ta sử dụng:",
+"opts": [
+"Format Painter",
+"Copy Style",
+"Apply Style",
+"Quick Style"
+],
+"level": "Trungbình"
+},
+{
+"n": "48",
+"code": "IU07.2.2.3",
+"mod": "IU07",
+"q": "Khi muốn xóa bảng mục lục tự động, ta thực hiện:",
+"opts": [
+"Vào Referenrce -> Table Of Content chọn Remove Table Of Content",
+"Vào Referenrce -> Table Of Content chọn Insert Table Of Content",
+"Vào Review -> Table Of Content chọn Remove Table Of Content",
+"Vào Page Layout -> Table Of Content chọn Remove Table Of Content"
+],
+"level": "Dễ"
+},
+{
+"n": "49",
+"code": "IU07.2.3.1",
+"mod": "IU07",
+"q": "Trong MS Word 2010 để chia cột cho đoạn văn bản ta thực hiện như thế nào?",
+"opts": [
+"Tại thẻ Page Layout, nhấp chọn Columns",
+"Tại thẻ Inseert, nhấp chọn Columns",
+"Tại thẻ View, nhấp chọn Line Numbers",
+"Tại thẻ Review, nhấp chọn Line Numbers"
+],
+"level": "Dễ"
+},
+{
+"n": "50",
+"code": "IU07.2.3.1",
+"mod": "IU07",
+"q": "Câu nào sau đây là đúng khi định dạng cột trong đoạn văn bản:",
+"opts": [
+"Khi định dạng cột, văn bản không được phép chứa hình ảnh, chữ nghệ thuật, chữ hoa đầu đoạn...",
+"Chèn hình ảnh sau đó mới tiến hành chi cột báo",
+"Khi chi cột ta không được phép dãn dòng trước đó.",
+"Tính năng chỉ chia cột báo"
+],
+"level": "Dễ"
+},
+{
+"n": "51",
+"code": "IU07.2.3.1",
+"mod": "IU07",
+"q": "Để thay đổi số cột của đoạn văn bản, ta bôi đen văn bản và thực hiện:",
+"opts": [
+"Vào Page Layout - > Column -> Number Of Conlumns",
+"Vào Page Layout - > Column -> Number",
+"Vào page Layout - > Column -> Size",
+"Vào Page Layout -> Column -> Width"
+],
+"level": "Dễ"
+},
+{
+"n": "52",
+"code": "IU07.2.3.1",
+"mod": "IU07",
+"q": "Để xóa định dạng chia cột của đoạn văn bản, ta bôi đen văn bản và thực hiện:",
+"opts": [
+"Vào Page Layout - > Column -> Number Of Conlumns: nhập 1",
+"Vào Page -> Column -> Clear Column",
+"Vào Page -> Column -> Delete Column",
+"Vào Page -> Column -> Number Of Columns: nhập 0"
+],
+"level": "Trungbình"
+},
+{
+"n": "53",
+"code": "IU07.2.3.2",
+"mod": "IU07",
+"q": "Để thay đổi độ rộng của cột",
+"opts": [
+"Width",
+"Height",
+"Size",
+"Space"
+],
+"level": "Dễ"
+},
+{
+"n": "54",
+"code": "IU07.2.3.2",
+"mod": "IU07",
+"q": "Để thêm/ loại bỏ đường ngăn giữa các cột, trong cửa sổ Column ta thiết lập ở:",
+"opts": [
+"Check vào Line Between",
+"Check vào Line",
+"Check vào Line Column",
+"Check vào Line Center"
+],
+"level": "Dễ"
+},
+{
+"n": "55",
+"code": "IU07.2.4.1",
+"mod": "IU07",
+"q": "Trong bảng, tính năng AutoFit cho phép:",
+"opts": [
+"r Thiết lập độ rộng cột một cách tự động ' '",
+"Thiết lập chiều cao hàng một cách tự động",
+"Thiết lập về kiểu dáng tự động",
+"Thiết lập đường viền tự động"
+],
+"level": "Dễ"
+},
+{
+"n": "56",
+"code": "IU07.2.4.1",
+"mod": "IU07",
+"q": "Để thiết lập kiểu dáng bảng, ta chọn bảng rồi thực hiện:",
+"opts": [
+"Design -> Table Styles",
+"Layout -> Table Styles",
+"Layout -> Styles",
+"Design -> Styles"
+],
+"level": "Dễ"
+},
+{
+"n": "57",
+"code": "IU07.2.4.1",
+"mod": "IU07",
+"q": "Để kích thước của hàng dữ liệu trong bảng tự động thay đổi phù hợp với dữ liệu trong bảng ta thực hiện:",
+"opts": [
+"Chọn bảng -> Layout -> AutoFit - > AutoFit Content",
+"Điều khiển bằng tay",
+"Vào menu Layout - > Cell size -> Height/ Width",
+"<Tab> để di chuyển qua ô kế tiếp, <Shift>+<Tab> để đi theo hướng ngược lại"
+],
+"level": "Trungbình"
+},
+{
+"n": "58",
+"code": "IU07.2.4.2",
+"mod": "IU07",
+"q": "Trong MS Word 2010, để gộp các ô đang chọn của một bảng thành một ô thì ta gọi lệnh nào?",
+"opts": [
+"Vào thẻ Layout, nhấp nút Merge Cells",
+"Vào thẻ Layout, nhấp nút Split Table",
+"Vào thẻ Layout, nhấp nút Margin Cells",
+"Vào thẻ Layout, nhấp nút Split Cells"
+],
+"level": "Dễ"
+},
+{
+"n": "59",
+"code": "IU07.2.4.2",
+"mod": "IU07",
+"q": "Trong MS Word 2010, để tách các ô đang chọn của một bảng thành nhiều ô thì ta gọi lệnh nào?",
+"opts": [
+"Vào thẻ Layout, nhấp nút Split Cells",
+"Vào thẻ Layout, nhấp nút Split Table",
+"Vào thẻ Layout, chọn nút Cells",
+"Vào thẻ Layout, nhấp nút Merge Cells"
+],
+"level": "Dễ"
+},
+{
+"n": "60",
+"code": "IU07.2.4.2",
+"mod": "IU07",
+"q": "Khi dịch chuyển con trỏ trong bảng biểu của MS Word, phím nào sau đây có thể dùng để dịch chuyển con trỏ trong bảng?",
+"opts": [
+"r rr A . r -> r r Tất cả các đáp án đều đúng",
+"<Mũi tên> để di chuyển qua ô kế tiếp, <Shift>+<mũi tên> để đi theo hướng ngược lại",
+"<Enter> để di chuyển qua ô kế tiếp, <Shift>+<Enter> để đi theo hướng ngược lại",
+"<Tab> để di chuyển qua ô kế tiếp, <Shift>+<Tab> để đi theo hướng ngược lại"
+],
+"level": "Dễ"
+},
+{
+"n": "61",
+"code": "IU07.2.4.2",
+"mod": "IU07",
+"q": "Để xóa hàng/ cột trong bảng ta thực hiện:",
+"opts": [
+"Bôi đen hàng/ cột - > Click chuột phải chọn Delete Rows/ Delete Column",
+"Bôi đen hàng/ cộ t- > Nhấn nút Delete",
+"Cả 2 đáp án đều đúng",
+"Cả hai đáp án đều sai"
+],
+"level": "Trungbình"
+},
+{
+"n": "62",
+"code": "IU07.2.4.3",
+"mod": "IU07",
+"q": "Khi thay đổi hướng chữ trong Microsoft Word, đoạn văn bản cần đổi hướng chữ:",
+"opts": [
+"Phải đặt văn bản vào một đối tượng như bảng Autoshape...",
+"Đoạn văn bản không quá dài",
+"Tự do, không cần định dạng",
+"Phải đặt văn bản ngắn vào một đối tượng như bảng, Autoshape,...."
+],
+"level": "Dễ"
+},
+{
+"n": "63",
+"code": "IU07.2.4.3",
+"mod": "IU07",
+"q": "Hướng nào sau đây không phải là hướng của văn bản (Text Direction)?",
+"opts": [
+"Ngang từ phải sang trái",
+"Ngang từ trái sang phải",
+"Dọc từ dưới lên trên",
+"Dọc từ trên xuống dưới"
+],
+"level": "Trungbình"
+},
+{
+"n": "64",
+"code": "IU07.2.4.4",
+"mod": "IU07",
+"q": "Trong MS Word 2010, một bảng biểu được dài kéo qua nhiều trang. Anh (Chị) làm cách nào để đặt dòng tiêu đề xuất hiện ở đầu bảng biểu của các trang tiếp theo.",
+"opts": [
+"Bôi đen hàng chứa tiêu đề ->Layout - >Repeat Header Row",
+"Bôi đen hàng chứa tiêu đề ->Table -> Repeat Header Row",
+"Chức năng này được tự động thực hiện",
+"Không thực hiện được"
+],
+"level": "Khó"
+},
+{
+"n": "65",
+"code": "IU07.2.4.5",
+"mod": "IU07",
+"q": "Khi không muốn đoạn văn bản trong bảng bị cắt sang trang khác ta thực hiện:",
+"opts": [
+"Layout -> Table Properties -> chọn Tab Rows và bỏ chọn Allow row to break across pages",
+"Layout -> AutoFit",
+"Sử dụng phím Enter",
+"Sử dụng phím BackSpace"
+],
+"level": "Khó"
+},
+{
+"n": "66",
+"code": "IU07.2.4.6",
+"mod": "IU07",
+"q": "Trong Word 2010 muốn sắp xếp dữ liệu trong bảng, ta dùng lệnh nào sau đây:",
+"opts": [
+"Layout -> Sort",
+"Table -> Sort",
+"Data -> Sort",
+"Format Cell"
+],
+"level": "Dễ"
+},
+{
+"n": "67",
+"code": "IU07.2.4.6",
+"mod": "IU07",
+"q": "Khi sắp xếp dữ liệu trong bảng, chọn kiểu dữ liệu cho các cột là tiêu chí sắp xếp, kiểu dữ liệu nào sau đây không được lựa chọn:",
+"opts": [
+"String",
+"Number",
+"Date",
+"Text"
+],
+"level": "Khó"
+},
+{
+"n": "68",
+"code": "IU07.2.4.7",
+"mod": "IU07",
+"q": "Trong Word 2010, cách chuyển đổi bảng sang dạng Text ta thực hiện",
+"opts": [
+"Layout -> Convert To Text",
+"Layout -> Table To Text",
+"Layout -> Text To Table",
+"Deesign -> Table To Text"
+],
+"level": "Khó"
+},
+{
+"n": "69",
+"code": "IU07.2.4.7",
+"mod": "IU07",
+"q": "Muốn chuyển một khối văn bản thành bảng ta thực hiện:",
+"opts": [
+"Tab Insert chọn Table -> Convert Text to Table",
+"Insert\\Text to Table",
+"Windows\\Split Text to Table",
+"Layout -> Change Table"
+],
+"level": "Khó"
+},
+{
+"n": "70",
+"code": "IU07.2.4.8",
+"mod": "IU07",
+"q": "Để nhúng 1 bảng tính vào văn bản, ta thực hiện:",
+"opts": [
+"Insert -> Table -> Excel Spreadsheet",
+"Insert -> Table -> Excel",
+"File -> Import -> Excel",
+"File -> Export -> Excel"
+],
+"level": "Khó"
+},
+{
+"n": "71",
+"code": "",
+"mod": "IU07",
+"q": "Để tính toán tổng Word, ta sử dụng chức năng:",
+"opts": [
+"Layout -> Formular",
+"Design -> Formular",
+"Design -> Data",
+"Design -> Calculator"
+],
+"level": "Khó"
+},
+{
+"n": "72",
+"code": "",
+"mod": "IU07",
+"q": "Tạo màu nền cho các ô trong bảng, ta bôi đen các ô cần tạo rồi:",
+"opts": [
+"Click chuột phải chọn Border And Shading ->Shading",
+"Table -> AutoFormat",
+"Format->Shading",
+"Table -> Color"
+],
+"level": "Trungbình"
+},
+{
+"n": "73",
+"code": "",
+"mod": "IU07",
+"q": "Để tạo màu nền cho bảng bạn phải chọn:",
+"opts": [
+"Design -> Shading",
+"Table -> AutoFormat",
+"Format -> Shading",
+"Table -> Color"
+],
+"level": "Trungbình"
+},
+{
+"n": "74",
+"code": "IU07.3.1.1",
+"mod": "IU07",
+"q": "Để tạo tiêu đề cho hình ảnh ta click chuột phải vào ảnh và chọn",
+"opts": [
+"Caption",
+"Title",
+"Content",
+"Picture Caption"
+],
+"level": "Khó"
+},
+{
+"n": "75",
+"code": "",
+"mod": "IU07",
+"q": "Tiêu đề (Caption) có thể tạo cho những đối tượng nào?",
+"opts": [
+"Picture, Table",
+"Picture",
+"Equation",
+"Text"
+],
+"level": "Dễ"
+},
+{
+"n": "76",
+"code": "",
+"mod": "IU07",
+"q": "Trong cửa sổ chèn tiêu đề (caption), nhãn (Label) là gì:",
+"opts": [
+"Là nhãn chung mô tả loại cho toàn bộ tiêu đề. Ví dụ: Table, Eigure,...",
+"Là số lượng tiêu đề hiển thị",
+"Là số chương sẽ xuất hiện trong tiêu đề:",
+"Là số thứ tự tiêu đề."
+],
+"level": "Trungbình"
+},
+{
+"n": "77",
+"code": "IU07.3.1.2",
+"mod": "IU07",
+"q": "Trong Word muốn tạo chú thích ở cuối trang cho tài liệu ta thực hiện:",
+"opts": [
+"Reference/ Insert Footnote",
+"Format/ Footnote",
+"Insert/ Reference/ Caption",
+"View/ Footnote"
+],
+"level": "Trungbình"
+},
+{
+"n": "78",
+"code": "IU07.3.1.2",
+"mod": "IU07",
+"q": "Trong Word muốn tạo ghi chú thích ở cuối bài cho tài liệu ta thực hiện:",
+"opts": [
+"Reference/ Insert - >EndNote",
+"Format/ Endpage",
+"Insert/ Reeference/ Caption",
+"View/ Endnote"
+],
+"level": "Dễ"
+},
+{
+"n": "79",
+"code": "IU07.3.1.2",
+"mod": "IU07",
+"q": "Footnote dùng để chú thích các thuật ngữ cho 1 từ, 1 câu. Vậy Footnote được trình bày ở:",
+"opts": [
+"Cuối trang",
+"Cuối từ cần chú thích",
+"Cuối toàn bộ",
+"Cuối văn bản"
+],
+"level": "Khó"
+},
+{
+"n": "80",
+"code": "IU07.3.1.2",
+"mod": "IU07",
+"q": "Để chuyển đổi chân trang (Footnote) thành chân bài (endnote) vào References -> Footnotes -> tại cửa sổ Footnote and Endnote:",
+"opts": [
+"Chọn Convert rồi chọn: Convert All Footnotes to Endnotes",
+"Chọn Convert rồi chọn: Convert All Endnotes to Footnotes",
+"Chọn Change rồi chọn: Convert All Footnotes to Endnotes",
+"Chọn Change rồi chọn: Convert All Endnotes to Footnotes"
+],
+"level": "Trungbình"
+},
+{
+"n": "81",
+"code": "IU07.3.1.2",
+"mod": "IU07",
+"q": "Trong Word phím tắt để tạo chú thích ở cuối trang cho tài liệu là:",
+"opts": [
+"Ctrl + Alt + F",
+"Ctrl + Alt + N",
+"Ctrl + Shift + F",
+"Ctrl + Shift+ N"
+],
+"level": "Khó"
+},
+{
+"n": "82",
+"code": "IU07.3.1.2",
+"mod": "IU07",
+"q": "Trong Word phím tắt để tạo ghi chú thích ở cuối bài cho tài liệu là:",
+"opts": [
+"Ctrl + Alt + D",
+"Ctrl + Alt +E",
+"Ctrl + Shift + D",
+"Ctrl + Shift + E"
+],
+"level": "Khó"
+},
+{
+"n": "83",
+"code": "IU07.3.2.1",
+"mod": "IU07",
+"q": "Để tạo mục lục, ta sử dụng chức năng nào để thiết lập:",
+"opts": [
+"Style",
+"Numbering",
+"Bullet",
+"References"
+],
+"level": "Dễ"
+},
+{
+"n": "84",
+"code": "IU07.3.2.1",
+"mod": "IU07",
+"q": "Style là:",
+"opts": [
+"Một tập hợp của các định dạng mà bạn có thể dùng đi dùng lại",
+"Một chức năng để chọn kiểu đồ thị",
+"Là một Tab để thiết lập thuộc tính cho hình ảnh",
+"Là kiểu dữ liệu"
+],
+"level": "Trungbình"
+},
+{
+"n": "85",
+"code": "IU07.3.2.1",
+"mod": "IU07",
+"q": "Trong Word 2010 Style hay dùng để tạo các cấp mục lục là:",
+"opts": [
+"Heading 1, Heading 2, Heading 3,...",
+"Do người dùng tạo ra",
+"Style 1, Style 2, Style 3,....",
+"Title 1, Title 2, Title 3,."
+],
+"level": "Trungbình"
+},
+{
+"n": "86",
+"code": "IU07.3.2.1",
+"mod": "IU07",
+"q": "Để áp dụng một Style cho nhiều đoạn văn bản, ta chọn văn bản sau đó:",
+"opts": [
+"Cả hai đáp án đều đúng",
+"Bôi đen đoạn văn bản -> Click chuột phải -> Styles -> Apply Styles",
+"Home -> Styles -> Apply Styles",
+"Cả hai đáp án đều sai"
+],
+"level": "Dễ"
+},
+{
+"n": "87",
+"code": "IU07.3.2.1",
+"mod": "IU07",
+"q": "Trong Word 2010 muốn tạo Style mới do người dùng định nghĩa ta thực hiện:",
+"opts": [
+"Home -> Styles -> Save Selection As New Quick Style",
+"Insert -> Stylees and Formatting..",
+"Format -> Styles and Formatting",
+"Tools -> Page Numbers"
+],
+"level": "Khó"
+},
+{
+"n": "88",
+"code": "IU07.3.2.1",
+"mod": "IU07",
+"q": "Để cập nhật mục lục, ta thực hiện:",
+"opts": [
+"Click chuột phải vào mục lục rồi chọn Update",
+"Click chuột phải vào mục lục rồi chọn Refresh",
+"Vào File -> Update",
+"Vào Home -> Update"
+],
+"level": "Trungbình"
+},
+{
+"n": "89",
+"code": "IU07.3.2.2",
+"mod": "IU07",
+"q": "Để tạo mục lục cho hình vẽ ta sử dụng tính năng nào?",
+"opts": [
+"Caption",
+"Style",
+"Picture",
+"Format"
+],
+"level": "Khó"
+},
+{
+"n": "90",
+"code": "IU07.3.2.2",
+"mod": "IU07",
+"q": "Để tạo mục lục tự động cho văn bản mà các đề mục đã được định dạng theo kiểu Heading, ta thực hiện:",
+"opts": [
+"Insert/ Reference/ Index and Tables/ chọn thẻ Table of Contents",
+"Insert/ Hyperlink",
+"Insert/ Reference/ Footnote",
+"Insert/ Reference/ Index and Tables/ chọn thẻ Table of Figures"
+],
+"level": "Trungbình"
+},
+{
+"n": "91",
+"code": "IU07.3.2.2",
+"mod": "IU07",
+"q": "Trong Word sau khi định dạng toàn bộ các đề mục của văn bản bằng Style Heading trên thanh công cụ Formatting, bước tiếp theo ta thực hiện:",
+"opts": [
+"Insert/ Reference/ Index and Tables",
+"Insert/ Reference/ Cross reference",
+"Insert/ Reference/ Caption",
+"Insert/ Reference/ Footnote"
+],
+"level": "Khó"
+},
+{
+"n": "92",
+"code": "IU07.3.2.2",
+"mod": "IU07",
+"q": "Để xóa mục lục tự động ta thực hiện",
+"opts": [
+"Chọn Reference -> Table of Contents - > Remove Table of Contents",
+"Chọn Reference -> Delete Table of Contents",
+"Chọn Reference -> Clear Table of contents",
+"ChọnReference - > Hide Table of Contents"
+],
+"level": "Khó"
+},
+{
+"n": "93",
+"code": "IU07.3.2.3",
+"mod": "IU07",
+"q": "Đối với Word 2010 Style hay dùng để tạo các cấp mục là gì?",
+"opts": [
+"Heading 1, Heading 2, Heading 3,...",
+"Do người dùng tạo ra",
+"Style 1, Style 2, Style 3,....",
+"Title 1, Title 2, Title 3,."
+],
+"level": "Khó"
+},
+{
+"n": "94",
+"code": "IU07.3.3.1",
+"mod": "IU07",
+"q": "Trong Word 2010 để chỉnh sửa một đánh dấu (bookmark) bằng tổ hợp phím ta thực hiện:",
+"opts": [
+"Ctrl + Shift + F5",
+"Shift + Ctrl + A",
+"Shift + Ctrl + D",
+"Ctrl + Shift + F6"
+],
+"level": "Khó"
+},
+{
+"n": "95",
+"code": "IU07.3.3.2",
+"mod": "IU07",
+"q": "Trong Word, Bằng cách nào để tạo Bookmark cho một khối văn bản, một hình ảnh, bảng biểu và những mục cần thiết khác?",
+"opts": [
+"Insert/ Bookmark",
+"View/ Bookmark",
+"Format/ Bookmark",
+"Tools/ Bookmark"
+],
+"level": "Khó"
+},
+{
+"n": "96",
+"code": "IU07.3.3.2",
+"mod": "IU07",
+"q": "Trong Word muốn xóa Bookmark ta thực hiện",
+"opts": [
+"Insert/ Boookmark, trong Bookmark name kích vào Bookmark cần xóa/ kích Delete",
+"Insert/ Boookmark, trong Bookmark name kích vào Bookmark cần xóa/ kích Go to",
+"Insert/ Boookmark, trong Bookmark name kích vào Bookmark cần xóa/ kích Add",
+"Nhấn delete"
+],
+"level": "Khó"
+},
+{
+"n": "97",
+"code": "IU07.3.4.1",
+"mod": "IU07",
+"q": "Trong Word để tạo một hyperlink cho văn bản, ta thực hiện:",
+"opts": [
+"Insert/ Hyperlink",
+"Insert/ Link",
+"Home/ Hyperlink",
+"File/ Hyperlink"
+],
+"level": "Dễ"
+},
+{
+"n": "98",
+"code": "IU07.3.4.2",
+"mod": "IU07",
+"q": "Có những loại liên kết nào:",
+"opts": [
+"Hyperlink, Bookmark, Cross- Reference",
+"Hyperlink, Bookmark,",
+"Bookmark, Cross- Reference",
+"Hyperlink, Cross-Reference"
+],
+"level": "Trungbình"
+},
+{
+"n": "99",
+"code": "IU07.3.4.3",
+"mod": "IU07",
+"q": "Để xóa bỏ liên kết ta thực hiện click chuột phải vào liên kết và chọn:",
+"opts": [
+"Remove Hyperlink",
+"Delete Hyperlink",
+"Delete",
+"Clear Hyperlink"
+],
+"level": "Dễ"
+},
+{
+"n": "100",
+"code": "IU07.3.4.4",
+"mod": "IU07",
+"q": "Liên kết thường được thể hiện qua những đối tượng nào?",
+"opts": [
+"Văn bản, hình ảnh",
+"Âm thanh",
+"Video",
+"SmartArt"
+],
+"level": "Trungbình"
+},
+{
+"n": "101",
+"code": "IU07.3.4.5",
+"mod": "IU07",
+"q": "Để nhúng một dữ liệu vào tài liệu như một đối tượng ta thực hiện:",
+"opts": [
+"Insert/ Object",
+"Insert/ Content",
+"Insert/ Screenshot",
+"Insert/ Bookmark"
+],
+"level": "Khó"
+},
+{
+"n": "102",
+"code": "IU07.4.1.1",
+"mod": "IU07",
+"q": "Phát biểu nào sau đây là đúng về trường (field) trong văn bản là:",
+"opts": [
+"Trường trong văn bản được dùng làm chỗ dành sẵn cho dữ liệu có thể thay đổi trong tài liệu",
+"Là vị trí để hiển thị hình ảnh",
+"Là vị trí để nhập dữ liệu",
+"Là vị chí cập nhật dữ liệu"
+],
+"level": "Khó"
+},
+{
+"n": "103",
+"code": "IU07.4.1.1",
+"mod": "IU07",
+"q": "Để chèn tác giả của văn bản ta có thể thực hiện:",
+"opts": [
+"Vào Insert -> Text, các bạn chọn Quick Parts -> Field chọn Author",
+"Vào Insert -> Text, các bạn chọn Quick Parts -> Field chọn Name",
+"Vào Insert -> Text, các bạn chọn Quick Parts -> Field chọn Publisher",
+"Vào Insert -> Text, các bạn chọn Quick Parts -> Field chọn Content"
+],
+"level": "Trungbình"
+},
+{
+"n": "104",
+"code": "IU07.4.1.2",
+"mod": "IU07",
+"q": "Để thêm trường (field) ta thực hiện:",
+"opts": [
+"Vào Insert->Text, các bạn chọn Quick Parts -> Field",
+"Vào Insert->Text, các bạn chọn Form -> Field",
+"Vào Home -> Text, các bạn chọn Form -> Field",
+"Vào Home -> Text, các bạn chọn Content -> Field"
+],
+"level": "Dễ"
+},
+{
+"n": "105",
+"code": "IU07.4.1.2",
+"mod": "IU07",
+"q": "Để xóa trường (field) ta thực hiện",
+"opts": [
+"Bôi đen đối tượng rồi nhấn Delete",
+"Click chuột phải vào đối tượng rồi chọn Delete",
+"Click chuột phải vào đối tượng rồi chọn Delete Object",
+"Click chuột phải vào đối tượng rồi chọn Clear Object"
+],
+"level": "Khó"
+},
+{
+"n": "106",
+"code": "IU07.4.1.3",
+"mod": "IU07",
+"q": "Loại nào sau đây không phải là 1 loại trường (field):",
+"opts": [
+"Content",
+"Table of Contents",
+"Bibliography",
+"Time& Date"
+],
+"level": "Dễ"
+},
+{
+"n": "107",
+"code": "IU07.4.1.4",
+"mod": "IU07",
+"q": "Để cập nhật trường (field), ta chọn trường rồi click chuột phải rồi chọn:",
+"opts": [
+"Update Field",
+"Update",
+"Reefresh Field",
+"Show Field"
+],
+"level": "Dễ"
+},
+{
+"n": "108",
+"code": "IU07.4.2.1",
+"mod": "IU07",
+"q": "Biểu mẫu (form) là ?",
+"opts": [
+"Là văn bản chứa X *? r ->• A 1 1 • • r các điều khiển giúp người dùng có thể nhập dữ liệu",
+"Là văn bản mẫu",
+"Là văn bản chứa các hình ảnh",
+"Là chức năng tạo mục lục tự động"
+],
+"level": "Trungbình"
+},
+{
+"n": "109",
+"code": "IU07.4.2.2",
+"mod": "IU07",
+"q": "Để hiển thị chức năng tạo Form, ta thực hiện:",
+"opts": [
+"File -> Options -> Customize Ribbon -> Check chọn Developers",
+"Home -> Options - > Customize Ribbon -> Check chọn Developers",
+"Insert -> Form",
+"Home -> Form"
+],
+"level": "Dễ"
+},
+{
+"n": "110",
+"code": "IU07.4.2.2",
+"mod": "IU07",
+"q": "Đối tượng nào sau đây không phải là tên của loại điều khiển trên Form:",
+"opts": [
+"Datagridview",
+"Rich Text Content Control",
+"Plain Text Content Control",
+"Combo Box Content Control"
+],
+"level": "Trungbình"
+},
+{
+"n": "111",
+"code": "IU07.4.2.2",
+"mod": "IU07",
+"q": "Để thay đổi thuộc tính của một đối tượng trong Form ta chọn chế độ nào?",
+"opts": [
+"Design Mode",
+"Control",
+"Show Design",
+"Show"
+],
+"level": "Khó"
+},
+{
+"n": "112",
+"code": "IU07.4.2.3",
+"mod": "IU07",
+"q": "Để đặt chế độ bảo vệ đối với một biểu mẫu ta thực hiện:",
+"opts": [
+"Developer -> Restrict Editing",
+"Home -> Protected",
+"Developer -> Protected",
+"Developer -> Security"
+],
+"level": "Khó"
+},
+{
+"n": "113",
+"code": "IU07.4.3.1",
+"mod": "IU07",
+"q": "Khi thực hiện chức năng phối thư (Mail Merge) ta cần các file dữ liệu:",
+"opts": [
+"File Tài liệu chính và File Danh sách DL",
+"File Tài liệu chính",
+"File Danh sách DL",
+"File Tài liệu chính, File Danh sách DL và File chứa các trường DL"
+],
+"level": "Khó"
+},
+{
+"n": "114",
+"code": "IU07.4.3.1",
+"mod": "IU07",
+"q": "Khi file Danh sách của thao tác trộn thư là file Word thì:",
+"opts": [
+"Phía trên bảng không có bất kỳ ký tự nào và không được trộn ô",
+"Bảng không có tiêu đề",
+"Bảng được phép trộn ô",
+"Bảng không được tô nền"
+],
+"level": "Trungbình"
+},
+{
+"n": "115",
+"code": "IU07.4.3.2",
+"mod": "IU07",
+"q": "Khi thực hiện chức năng phối thư (Mail Meerge), File Danh sách DL nào không cho phép thực hiện tính năng này?",
+"opts": [
+"Powerpoint",
+"Word",
+"Excel",
+"Access"
+],
+"level": "Dễ"
+},
+{
+"n": "116",
+"code": "IU07.4.3.2",
+"mod": "IU07",
+"q": "Chọn câu trả lời đúng nhất: Sau khi thực hiện việc trộn thư (Mail Merge), danh sách dữ liệu có sự thay đổi, tập tin chứa văn bản sau khi trộn:",
+"opts": [
+"Văn bản trộn được cập nhật ngay sau thao tác chỉnh sửa dữ liệu",
+"Văn bản trộn không được cập nhật ngay sau thao tác chỉnh sửa dữ liệu",
+"Văn bản trộn tự động lưu lại với tên khác",
+"Văn bản trộn tự động xóa trắng"
+],
+"level": "Khó"
+},
+{
+"n": "117",
+"code": "IU07.4.3.3",
+"mod": "IU07",
+"q": "Để thực hiện tính năng trộn thư, từ file văn bản gốc ta thực hiện:",
+"opts": [
+"Mailings -> Start Mail Merge",
+"Insert -> Start Mail Merge",
+"Home -> Start Mail Merge",
+"Format -> Start Mail Merge"
+],
+"level": "Dễ"
+},
+{
+"n": "118",
+"code": "IU07.4.3.4",
+"mod": "IU07",
+"q": "Để lọc các bản ghi trong file dữ liệu khi thực hiện trộn thư ta chọn:",
+"opts": [
+"Mailing -> Rulers",
+"Mailing -> Condition",
+"Mailing -> Filter",
+"Mailing -> Define"
+],
+"level": "Khó"
+},
+{
+"n": "119",
+"code": "IU07.4.3.5",
+"mod": "IU07",
+"q": "Trong Word 2010, khi trộn thư và xuất kết quả, Word tạo ra file:",
+"opts": [
+"Letters.docx",
+"Letters.doc",
+"Result.docx",
+"Result.doc"
+],
+"level": "Dễ"
+},
+{
+"n": "120",
+"code": "IU07.5.1.1",
+"mod": "IU07",
+"q": "Chế độ lần vết (Tracking Change) dùng để:",
+"opts": [
+"Lưu lại những thay đổi như thêm, xóa, sửa nội dung tài liệu",
+"Dò tìm lỗi sai",
+"Cập nhật phiên bản",
+"Lưu thông tin tác giả"
+],
+"level": "Khó"
+},
+{
+"n": "121",
+"code": "IU07.5.1.2",
+"mod": "IU07",
+"q": "Để thực hiện chế độ lần vết (Tracking Change) ta thực hiện:",
+"opts": [
+"Vào thẻ Review, chọn Track Changes, Change Tracking Options",
+"Vào thẻ Insert chọn Track Changes, Change Tracking Options",
+"Vào thẻ Home chọn Track Changes, Change Tracking Options",
+"Vào thẻ Format chọn Track Changes, Change Tracking Options"
+],
+"level": "Dễ"
+},
+{
+"n": "122",
+"code": "IU07.5.1.2",
+"mod": "IU07",
+"q": "Khi ở chế độ lần vết (Tracking Change), văn bản bị xóa đi sẽ:",
+"opts": [
+"Bị gạch ngang màu đỏ",
+"Bị gạch chân màu đỏ",
+"Biị gạch chân màu xanh",
+"Bị xóa"
+],
+"level": "Khó"
+},
+{
+"n": "123",
+"code": "IU07.5.1.3",
+"mod": "IU07",
+"q": "Để thêm một ghi chú cho tài liệu, ta thực hiện:",
+"opts": [
+"Review -> New Comment",
+"View -> New Comment",
+"Insert -> Comment",
+"Insert -> NewComment"
+],
+"level": "Dễ"
+},
+{
+"n": "124",
+"code": "IU07.5.1.3",
+"mod": "IU07",
+"q": "Để xem dáng vẻ của phần ghi chú",
+"opts": [
+"View/ Notes page",
+"View/ Slide",
+"View/ Outline",
+"View/ Normal"
+],
+"level": "Dễ"
+},
+{
+"n": "125",
+"code": "IU07.5.1.3",
+"mod": "IU07",
+"q": "Nhận xét (comment) được dùng để làm gì?",
+"opts": [
+"Comment được dùng để chú thích lại cho từng đoạn văn bản",
+"Comment dùng để hiển thị danh mục tài liệu tham khảo",
+"Comment dùng để hiển thị tên tác giả",
+"Comment dùng để hiển thị chữ ký"
+],
+"level": "Dễ"
+},
+{
+"n": "126",
+"code": "IU07.5.1.4",
+"mod": "IU07",
+"q": "Trong Word muốn theo dõi các thay đổi (Tracking Change) của tài liệu ta dùng tổ hợp phím:",
+"opts": [
+"Ctrl + Shift + E",
+"Ctrl + Alt + E",
+"Alt + Shift + E",
+"Alt + E"
+],
+"level": "Khó"
+},
+{
+"n": "127",
+"code": "IU07.5.2.1",
+"mod": "IU07",
+"q": "Trang chủ (Master Page) ..",
+"opts": [
+"Là 1 file văn bản có chứa đường link đến các thành phần, file Word khác - hay còn gọi là Subdocument",
+"Là 1 File văn bản mẫu",
+"Là file văn bản dành cho các trang có chung nội dung thiết kế, và được sử dụng lại nhiều lần",
+"Là file văn bản tổng hợp"
+],
+"level": "Khó"
+},
+{
+"n": "128",
+"code": "IU07.5.2.1",
+"mod": "IU07",
+"q": "Trang chủ (Master Page) liên",
+"opts": [
+"Subdocument",
+"Sub Page",
+"Primary Page",
+"HighPage"
+],
+"level": "Trungbình"
+},
+{
+"n": "129",
+"code": "IU07.5.2.2",
+"mod": "IU07",
+"q": "Để thêm một tài liệu con (Subdocument) cho tài liệu chủ (Master Page) ta thực hiện",
+"opts": [
+"Nhấn Show Document trong phần Master Document của Outlining nhấn Insert",
+"Nhấn Show Document trong phần Master Document của Outlining nhấn New",
+"Nhấn Show Document trong phần Master Document của Outlining nhấn Add",
+"Nhấn Show Document trong phần Master Document của Outlining nhấn Add Link"
+],
+"level": "Khó"
+},
+{
+"n": "130",
+"code": "IU07.5.2.2",
+"mod": "IU07",
+"q": "Để xóa một liên kết đến tài liệu con (Subdocument) từ tài liệu chủ (Master Page) ta thực hiện:",
+"opts": [
+"Nhấn Show Document trong phần Master Document của Outlining nhấn Unlink",
+"Nhấn Show Document trong phần Master Document của Outlining nhấn Clear",
+"Nhấn Show Document trong phần Master Document của Outlining nhấn Delete",
+"Nhấn Show Document trong phần Master Document của Outlining nhấn RemoveLink"
+],
+"level": "Trungbình"
+},
+{
+"n": "131",
+"code": "IU07.5.3.1",
+"mod": "IU07",
+"q": "Thiết lập Password để không thể mở và đọc văn bản ta thực hiện:",
+"opts": [
+"Trong cửa sổ Save chọn Tools: chọn General Option nhập vào mục Password Open",
+"Tools -> Protect -> Password",
+"View -> Password",
+"File - > Password"
+],
+"level": "Khó"
+},
+{
+"n": "132",
+"code": "IU07.5.3.1",
+"mod": "IU07",
+"q": "Thiết lập Password để bảo vệ tập tin không cho mở xem nội dung tư liệu:",
+"opts": [
+"Vào File chọn Protect Document - > chọn Encrypt with Password",
+"Tools -> Protect -> Password",
+"View -> Password",
+"File->Password"
+],
+"level": "Khó"
+},
+{
+"n": "133",
+"code": "IU07.5.3.2",
+"mod": "IU07",
+"q": "Thiết lập Password để không thể chỉnh sửa văn bản ta thực hiện",
+"opts": [
+"Trong cửa sổ Save chọn Tools: chọn General Option nhập vào mục Password to Modify",
+"Tools->Protect- >Password",
+"View->Password",
+"File -> Password"
+],
+"level": "Khó"
+},
+{
+"n": "134",
+"code": "IU07.5.3.2",
+"mod": "IU07",
+"q": "Trong Word 2010, muốn tạo chữ ký điện tử ta thực hiện",
+"opts": [
+"Insert -> Signature Line",
+"Insert -> Signature",
+"Insert -> E- Signature",
+"Insert -> Signature Author"
+],
+"level": "Dễ"
+},
+{
+"n": "135",
+"code": "IU07.6.1.1",
+"mod": "IU07",
+"q": "Phân đoạn (Section) là gì?",
+"opts": [
+"Section là những phần, đoạn được định dạng khác nhau trong cùng một trang hay giữa nhiều trang của cùng một tập tin văn bản.",
+"Là 1 file văn bản có chứa đường link đến các thành phần, file Word khác - hay còn gọi là Subdocument.",
+"Là file văn bản dành cho các trang có chung nội dung thiết kế, và được sử dụng lại nhiều lần.",
+"Là file văn bản tổng hợp."
+],
+"level": "Khó"
+},
+{
+"n": "136",
+"code": "IU07.6.1.1",
+"mod": "IU07",
+"q": "Lựa chọn nào sau đây không dùng để phân đoạn",
+"opts": [
+"MasterPage",
+"Even Page",
+"Odd Page",
+"Next Page"
+],
+"level": "Trungbình"
+},
+{
+"n": "137",
+"code": "IU07.6.1.1",
+"mod": "IU07",
+"q": "Để chia đoạn trong cùng 1 trang, trong phân đoạn (Section) ta chọn:",
+"opts": [
+"Continuous",
+"Next Page",
+"Odd Page",
+"Even Page"
+],
+"level": "Khó"
+},
+{
+"n": "138",
+"code": "IU07.6.1.2",
+"mod": "IU07",
+"q": "Trong MS Word 2010, để đặt lề giấy cho văn bản đang soạn thảo, ta chọn thẻ Page Layout, rồi chọn nút..., rồi chọn một tùy chọn lề?",
+"opts": [
+"Margins",
+"Orientation",
+"Size",
+"Page Setup"
+],
+"level": "Dễ"
+},
+{
+"n": "139",
+"code": "IU07.6.1.2",
+"mod": "IU07",
+"q": "Trong MS Word, bạn làm thế nào để chọn kích thước tờ giấy in?",
+"opts": [
+"Vào Menu File -> Print chọn Page Setup.",
+"Vào menu File -> chọn Page Numbers.",
+"Vào menu Insert -> chọn Page Numbers.",
+"Vào Menu Insert -> chọn Page Setup."
+],
+"level": "Dễ"
+},
+{
+"n": "140",
+"code": "IU07.6.1.2",
+"mod": "IU07",
+"q": "Để thiết lập khổ giấy A4 ta thực hiện:",
+"opts": [
+"Chọn Tab Page Layout -> Page Setup -> Size chọn A4",
+"Chọn Tab Page Layout -> Page Setup -> Orientation chọn A4",
+"Chọn Tab Page Layout -> Page Setup -> Margin chọn A4",
+"Chọn Tab Page Layout -> Page Setup chọn A4"
+],
+"level": "Dễ"
+},
+{
+"n": "141",
+"code": "IU07.6.1.2",
+"mod": "IU07",
+"q": "Trong MS Word 2010, để thay đổi hướng in cho tài liệu ta chọn thẻ Page Layout, rồi chọn nút... rồi chọn một tùy chọn hướng in.",
+"opts": [
+"Page Layout -> Orientation",
+"Margins",
+"Size",
+"Page Setup"
+],
+"level": "Dễ"
+},
+{
+"n": "142",
+"code": "IU07.6.1.3",
+"mod": "IU07",
+"q": "Để kiểm tra vị trí các Section trong tài liệu, ta thực hiện:",
+"opts": [
+"View -> trong phần Document Views, ta chọn Draft",
+"Review -> Trong phần Document Views, ta chọn Draft",
+"File -> trong phần Document Views, ta chọn Draft",
+"Home -> trong phần Document Views, ta chọn Draft"
+],
+"level": "Khó"
+},
+{
+"n": "143",
+"code": "IU07.6.1.3",
+"mod": "IU07",
+"q": "Để xóa các Section trong tài liệu, ta thực hiện:",
+"opts": [
+"View -> trong phần Document Views, ta chọn Draft rồi nhấn Delet",
+"Review -> Trong phần Document Views, ta chọn Draft rồi nhấn Remove",
+"File -> trong phần Document Views, ta chọn Draft rồi nhấn Clear",
+"Home -> trong phần Document Views, ta chọn Draft"
+],
+"level": "Khó"
+},
+{
+"n": "144",
+"code": "IU07.6.1.3",
+"mod": "IU07",
+"q": "Trong MS Word, để in một trang văn bản hiện tại bạn chọn cách nào sau đây?",
+"opts": [
+"Vào File -> chọn Print -> Pages -> gõ số trang cần in vào hộp Pager -> chọn OK.",
+"Vào Home -> chọn Print -> Pages -> gõ số trang cần in vào hộp Pager -> chọn OK.",
+"Vào Insert -> chọn Print -> Pages -> gõ số trang cần in vào hộp Pager -> chọn OK.",
+"Vào Format -> chọn Print -> Pages -> gõ số trang cần in vào hộp Pager -> chọn OK."
+],
+"level": "Trungbình"
+},
+{
+"n": "145",
+"code": "IU07.6.1.3",
+"mod": "IU07",
+"q": "Để hiển thị các tài liệu đang đợi để in ta thực hiện:",
+"opts": [
+"Devices and Printers -> Click chuột phải chọn See what's printing",
+"Control Panel -> Click chuột phải chọn See what's printing",
+"Devices and Printers -> Click chuột phải chọn View Printing",
+"File -> Click chuột phải chọn See what's printing"
+],
+"level": "Dễ"
+},
+{
+"n": "146",
+"code": "IU07.6.1.3",
+"mod": "IU07",
+"q": "Để hủy một tài liệu đang chờ in trong cửa sổ Print ta thực hiện:",
+"opts": [
+"Chọn tài liệu -> Click chuột phải chọn Cancel",
+"Chọn tài liệu -> Click chuột phải chọn Drop",
+"Chọn tài liệu -> nhấn phím Delete",
+"Tất cả các đáp án đều đúng"
+],
+"level": "Dễ"
+},
+{
+"n": "147",
+"code": "IU07.6.1.3",
+"mod": "IU07",
+"q": "Để in văn bản cách nào trong đây là sai?",
+"opts": [
+"Chọn File -> Print Preview",
+"Chọn File -> Print",
+"Nhấn nút Print",
+"Nhấn Ctrl + P"
+],
+"level": "Dễ"
+},
+{
+"n": "148",
+"code": "IU07.6.1.3",
+"mod": "IU07",
+"q": "Làm cách nào để thực hiện lệnh in 3 bản?",
+"opts": [
+"Chọn File -> Print từ menu và gõ số 3 vào hộp Number of copies",
+"Nhấn <Ctrl> + <P> + <3>",
+"Chọn file -> Properties từ menu và gõ số 3 vào hộp Copies to print.",
+"Bấm nút Print trên thanh công cụ và mang tới máy Photocopy chụp ra 2 bản khác nữa."
+],
+"level": "Trungbình"
+},
+{
+"n": "149",
+"code": "IU07.6.1.3",
+"mod": "IU07",
+"q": "Trong Word 2010, có thể thoát chương trình bằng cách:",
+"opts": [
+"Tất cả đều đúng",
+"Sử dụng tổ hợp phím Alt + F4",
+"Click vào biểu tượng Close ở góc trên bên trái",
+"Chọn nút Office -> Close"
+],
+"level": "Dễ"
+},
+{
+"n": "150",
+"code": "IU07.6.1.3",
+"mod": "IU07",
+"q": "Với file văn bản có định dạng *.Docx phiên bản MS Word nào có thể đọc được:",
+"opts": [
+"MS Word 2007 và MS Word 2010",
+"MS Word 1997 và MS Word 2004",
+"Tất cả đều đúng",
+"Tất cả đều sai"
+],
+"level": "Trungbình"
+},
+{
+"n": "1",
+"code": "IU08.1.1.1",
+"mod": "IU08",
+"q": "Để khôi phục hiển thị thanh Formula Bar trong cửa sổ làm việc Microsoft Excel, thực hiện?",
+"opts": [
+"View chọn Formula Bar",
+"View bỏ chọn Headings",
+"View bỏ chọn Gridlines",
+"View chọn Split"
+],
+"level": "Khó"
+},
+{
+"n": "2",
+"code": "IU08.1.1.2",
+"mod": "IU08",
+"q": "Để không hiển thị tiêu đề cột và tiêu đề dòng, thực hiện?",
+"opts": [
+"View bỏ chọn Headings",
+"View bỏ chọn Gridlines",
+"View chọn Hide",
+"View Ruler"
+],
+"level": "Dễ"
+},
+{
+"n": "3",
+"code": "IU08.1.1.3",
+"mod": "IU08",
+"q": "Hãy cho biết tổ hợp phím tắt để định dạng chữ đậm trong Microsoft Excel?",
+"opts": [
+"Ctrl +B",
+"Ctrl +C",
+"Ctrl +U",
+"Ctrl +X"
+],
+"level": "Dễ"
+},
+{
+"n": "4",
+"code": "IU08.1.1.3",
+"mod": "IU08",
+"q": "Tổ hợp phím tắt Alt + Enter dùng để làm gì?",
+"opts": [
+"Bắt đầu dòng mới trong ô",
+"Tạo một Worksheet mới",
+"Đóng Worksheet",
+"Xoá Worksheet"
+],
+"level": "Khó"
+},
+{
+"n": "5",
+"code": "IU08.1.1.4",
+"mod": "IU08",
+"q": "Để nhập nội dung vào Header và Footer của Microsoft Excel, thực hiện?",
+"opts": [
+"Insert Header & Footer",
+"Insert Textbox",
+"Insert WordArt",
+"Page Layout Orientation Landscape"
+],
+"level": "Khó"
+},
+{
+"n": "6",
+"code": "IU08.1.1.4",
+"mod": "IU08",
+"q": "Mục Header và Footer sẽ xuất hiện trong cửa sổ nào sau đây?",
+"opts": [
+"Page Setup",
+"Save as",
+"Excel Options",
+"Open"
+],
+"level": "Trungbình"
+},
+{
+"n": "7",
+"code": "IU08.1.1.4",
+"mod": "IU08",
+"q": "Khi in bảng tính có nhiều (pages) Header và Footer sẽ xuất hiện ở?",
+"opts": [
+"Tất cả các trang",
+"Chỉ các trang lẻ",
+"Chỉ các trang chẵn",
+"Không xuất hiện ở trang nào"
+],
+"level": "Khó"
+},
+{
+"n": "8",
+"code": "IU08.1.1.4",
+"mod": "IU08",
+"q": "Giả sử bảng tín có tổng cộng 10 trang (pages), chọn tuỳ chọn nào để hiển thị tổng số trang của bảng tính trong phần Footer ?",
+"opts": [
+"Number of Pages",
+"Page Number",
+"File Path",
+"File Nam"
+],
+"level": "Khó"
+},
+{
+"n": "9",
+"code": "IU08.1.2.3",
+"mod": "IU08",
+"q": "Trong cửa sổ Save/Save as, để lưu bảng tính Excel (.xlsx) theo định dạng file.csv, thực hiện?",
+"opts": [
+"Trong mục Save as type, chuyển thành CSV (Comma delimited) (*.csv)",
+"Trong mục Save as type, chuyển thành PDF (*.pdf)",
+"Trong mục Save as type, chuyển thành XML Data (*.xml)",
+"Trong mục Save as type, chuyển thành Unicode text (*.txt)"
+],
+"level": "Dễ"
+},
+{
+"n": "10",
+"code": "IU08.1.2.3",
+"mod": "IU08",
+"q": "Trong cửa sổ Save/Save as, để lưu bảng tính Excel (.xlsx) theo định dạng file.PDF, thực hiện?",
+"opts": [
+"Trong mục Save as type, chuyển thành PDF (*.pdf)",
+"Trong mục Save as type, chuyển thành XML Data (*.xml)",
+"Trong mục Save as type, chuyển thành Unicode text (*.txt)",
+"Trong mục Save as type, chuyển thành CSV (Comma delimited) (*.csv)"
+],
+"level": "Khó"
+},
+{
+"n": "11",
+"code": "IU08.1.2.3",
+"mod": "IU08",
+"q": "Phát biểu nào sau đây là đúng nhất ?",
+"opts": [
+"Trong Microsoft Excel, người sử dụng lưu file ở version Excel 97- 2003 Workbook (*.xls) khi mở file ở phần mềm có phiên bản thấp hơn phiên bản hiện tại. Từ Microsoft Excel 2003 trở về",
+"Trong Microsoft Excel, người sử dụng lưu file ở version Excel 97- 2003 Workbook (*.xls) khi mở file ở phần mềm có phiên bản cao hơn phiên bản hiện tại.",
+"Trong Microsoft Excel, người sử dụng lưu file ở version Excel 97- 2003 Workbook (*.xls) khi mở file ở phần mềm Microsoft Word",
+"Trong Microsoft Excel, người sử dụng lưu file ở version Excel 97-2003 Workbook (*.xls) khi mở file bằng phần mềm Microsoft"
+],
+"level": "Trungbình"
+},
+{
+"n": "12",
+"code": "IU08.1.2.3",
+"mod": "IU08",
+"q": "Trong cửa sổ Save/Save as, để lưu bảng tính Excel (.xlsx) như là 01 template, thực hiện?",
+"opts": [
+"Trong mục Save as type, chuyển thành Excel template (*.xltx)",
+"Trong mục Save as type, chuyển thành PDF (*.pdf)",
+"Trong mục Save as type, chuyển thành XML Data (*.xml)",
+"Trong mục Save as type, chuyển thành CSV (Comma delimited) (*.csv)"
+],
+"level": "Dễ"
+},
+{
+"n": "13",
+"code": "IU08.1.2.3",
+"mod": "IU08",
+"q": "Trong cửa sổ Save/Save as, để lưu bảng tính Excel (.xlsx) dưới dạng trang web,thực hiện?",
+"opts": [
+"Trong mục Save as type, chuyển thành Web pages (*.htm,*.Html)",
+"Trong mục Save as type, chuyển thành Single File Web Page (*.mt,*.mhtml)",
+"Trong mục Save as type, chuyển thành XML Data (*.xml)",
+"Trong mục Save as type, chuyển thành PDF (*.pdf)"
+],
+"level": "Khó"
+},
+{
+"n": "14",
+"code": "IU08.1.2.3",
+"mod": "IU08",
+"q": "Để ghi lưu một số bảng tính đang mở dưới một tên khác, bạn vào thực đơn lệnh File, chọn lệnh?",
+"opts": [
+"Save as",
+"Open",
+"Send to",
+"Save"
+],
+"level": "Trungbình"
+},
+{
+"n": "15",
+"code": "IU08.1.3.1",
+"mod": "IU08",
+"q": "Để bảo vệ/protect một worksheet bằng password, ta phải vào?",
+"opts": [
+"Review chọn Protect Sheet",
+"Review chọn Protect Workbook",
+"Review chọn Share Workbook",
+"Data chọn Show All Comments"
+],
+"level": "Khó"
+},
+{
+"n": "16",
+"code": "IU08.1.3.1",
+"mod": "IU08",
+"q": "Để huỷ bỏ bảo vệ/protect một worksheet ta thực hiện?",
+"opts": [
+"Review chọn UnProtect Sheet",
+"Review chọn UnProtect Workbook",
+"Review chọn Share Workbook",
+"Data chọn Show All Comments"
+],
+"level": "Khó"
+},
+{
+"n": "17",
+"code": "IU08.1.3.1",
+"mod": "IU08",
+"q": "Chọn chức năng nào để cho phép người dùng có thể chỉnh sửa được 1 vùng địa chỉ trong worksheet đã được bảo vệ/protect?",
+"opts": [
+"Allow Users to Edit Ranges",
+"Share Workbook",
+"Trach Changes",
+"Show Ink"
+],
+"level": "Khó"
+},
+{
+"n": "18",
+"code": "IU08.1.3.2",
+"mod": "IU08",
+"q": "Để ẩn công thức/formula trong Microsoft Excel, thực hiện?",
+"opts": [
+"Format Cell ^Protection Hidden",
+"Format Cell ^Protection Locked",
+"Format Cell Font Superscrip",
+"Format Cell Font Subscrip"
+],
+"level": "Trungbình"
+},
+{
+"n": "19",
+"code": "IU08.1.3.2",
+"mod": "IU08",
+"q": "Để huỷ chế độ ẩn công thức/formula trong Microsoft Excel, thực hiện?",
+"opts": [
+"Format Cell ^Protection bỏ chọn Hidden",
+"Format Cell ^Protection bỏ chọn Locked",
+"Format Cell Font Subscrip",
+"Format Cell Font Superscrip"
+],
+"level": "Khó"
+},
+{
+"n": "20",
+"code": "IU08.1.3.2",
+"mod": "IU08",
+"q": "Khi 01 ô (cell) được thiết lập chế độ ẩn công thức (Hidden trong Protection tab của cửa sổ Format Cells) thì công thức của ô đó sẽ được ẩn ở đâu?",
+"opts": [
+"Formula Bar",
+"Ẩn hoàn toàn từ bảng tính",
+"Ẩn tại cột chứa ô đó",
+"Ẩn tại hàng chứa ô đó"
+],
+"level": "Khó"
+},
+{
+"n": "21",
+"code": "IU08.2",
+"mod": "IU08",
+"q": "Để tạo một bảng tính (sheet) mới, sử dụng tổ hợp phím nào?",
+"opts": [
+"Shift + F11",
+"Ctrl + N",
+"Ctrl + B",
+"Shift + F10"
+],
+"level": "Trungbình"
+},
+{
+"n": "22",
+"code": "IU08.2",
+"mod": "IU08",
+"q": "Để ẩn/hiện đường lưới ở trang tính, ta sử dụng chức năng?",
+"opts": [
+"Gridlines",
+"Headings",
+"Formula Bar",
+"Freeze Panes"
+],
+"level": "Khó"
+},
+{
+"n": "23",
+"code": "IU08.2",
+"mod": "IU08",
+"q": "Khi sử dụng tính năng kéo thả để copy bảng tính, ta phải giữ phím nào khi kéo thả?",
+"opts": [
+"Ctrl",
+"Shift",
+"Alt",
+"Space"
+],
+"level": "Trungbình"
+},
+{
+"n": "24",
+"code": "IU08.2.1",
+"mod": "IU08",
+"q": "Thuật ngữ nào là mô tả chính xác nhất khi lựa chọn 2 hoặc nhiều ô (cell) trong Microsoft Excel?",
+"opts": [
+"Vùng (Cells)",
+"Dải ô",
+"Dải giá trị ô",
+"Lựa chọn nhiều ô"
+],
+"level": "Khó"
+},
+{
+"n": "25",
+"code": "IU08.2.1",
+"mod": "IU08",
+"q": "Đâu là mô tả chính xác nhất về vùng (Name) trong Microsoft Excel?",
+"opts": [
+"Vùng (Cells) là tên đại diện cho một hoặc nhiều ô. Trong những bảng tính lớn, người dùng không cần ghi nhớ địa chỉ vùng mà chỉ cần nhớ tên vùng để tham chiếu tới.",
+"Vùng (Cells) là tên đại diện cho một hoặc nhiều ô. Trong những bảng tính lớn, người dùng khi sử dụng thì vẫn phải nhớ địa chỉ vùng.",
+"Vùng (Cells) là tên đại diện cho một hoặc nhiều ô.",
+"Vùng (Cells) là tên đại diện nhiều ô. Trong những bảng tính lớn, người dùng phải sử dụng địa chỉ vùng mà không thể sử dụng tên vùng để tham chiếu tới."
+],
+"level": "Dễ"
+},
+{
+"n": "26",
+"code": "IU08.2.1",
+"mod": "IU08",
+"q": "Trong những bảng tính lớn, để di chuyển tới 01 vùng (Name) dữ liệu, người ta có thể sử dụng chắc năng nào?",
+"opts": [
+"Goto",
+"Fint",
+"Fint & Replace",
+"Search"
+],
+"level": "Khó"
+},
+{
+"n": "27",
+"code": "IU08.2.1.1",
+"mod": "IU08",
+"q": "Để tự động định dạng kiểu cách (style) cho vùng các ô (range) sử dụng chức năng nào?",
+"opts": [
+"Cell Styles",
+"Conditional",
+"Format",
+"Format Cells"
+],
+"level": "Trungbình"
+},
+{
+"n": "28",
+"code": "IU08.2.1.1",
+"mod": "IU08",
+"q": "Để định dạng 1 bảng dữ liệu trong bảng tính theo style của MS Excel, sử dụng chức năng nào?",
+"opts": [
+"Format as Table",
+"Cell Style",
+"Format Cells",
+"Format"
+],
+"level": "Trungbình"
+},
+{
+"n": "29",
+"code": "IU08.2.1.2",
+"mod": "IU08",
+"q": "Phát biểu nào sau đây không đúng với Conditional Formatting?",
+"opts": [
+"Bạn có thể thiết lập X r điều kiện nếu là định dạng chữ đậm (Bold) thì xét định dạng cho ô đó là chữ nghiêng (Italic)",
+"Có thể chèn thêm nhiều hơn 01 điều kiện để kiểm tra",
+"Có thể định dạng ô, vùng khi ô hoặc vùng đó khớp với điều kiện đặt ra",
+"Có thể xoá các điều kiện khi không cần sử dụng"
+],
+"level": "Khó"
+},
+{
+"n": "30",
+"code": "IU08.2.1.2",
+"mod": "IU08",
+"q": "Trong Microsoft Excel, Giả sử nhập nội dung ô A1=\"TINHOC\", ô A2=\"CÔNGNGHỆ\", ô A3=\"ĐIỆNTỬ\". Sau đó, bôi đen vùng A1:A3 và sử dụng Conditional Formatting để định dạng có điều kiện là nếu nội dung của ô là \"CÔNG NGHỆ\" thì định dạng ô đó màu đỏ. Vậy ô nào sẽ có màu đỏ?",
+"opts": [
+"A2",
+"A1",
+"A3",
+"Không ô nào cả"
+],
+"level": "Dễ"
+},
+{
+"n": "31",
+"code": "IU08.2.1.2",
+"mod": "IU08",
+"q": "Vùng B1:B10 đang sử dụng định dạng có điều kiện (Conditional Formatting). Để xoá/huỷ bỏ định dạng có điều kiện cho vùng này, sử dụng chức năng nào sau đây?",
+"opts": [
+"Clear Rules from Selected Cells",
+"Clear Rules from Entire Sheet",
+"Sử dụng phím Delete.",
+"Sử dụng lệnh Cut"
+],
+"level": "Trungbình"
+},
+{
+"n": "32",
+"code": "IU08.2.1.3",
+"mod": "IU08",
+"q": "Trong Microsoft Excel, sử dụng Custon format để định dạng ngày tháng là 2016/09/30, ta phải sử dụng kiểu nào sau đây?",
+"opts": [
+"yyyy/mm/dd",
+"yyyy/dd/mm",
+"yyyy/ddd/mm",
+"yyyy/ddd/mmm"
+],
+"level": "Dễ"
+},
+{
+"n": "33",
+"code": "IU08.2.1.3",
+"mod": "IU08",
+"q": "Giả sử trong bảng tính, cột D đang lưu trữ mã vùng của Việt Nam, sử dụng Custon format để định dạng mà vùng trong cột D luôn luôn có số 0 ở đầu, ta định dạng như sau (mặc định mã vùng chỉ có 2 số)?",
+"opts": [
+"000",
+"00",
+"0",
+"011"
+],
+"level": "Khó"
+},
+{
+"n": "34",
+"code": "IU08.2.1.3",
+"mod": "IU08",
+"q": "Giả sử ô A1 chứa giá trị ngày giờ hiện tại là 08/09/2016 22:15. Sử dụng Custon formats theo định dạng là h:mm AM/PM, thì kết quả ô A1 sẽ là?",
+"opts": [
+"10:15 PM",
+"22:15",
+"10:15",
+"10:15 AM"
+],
+"level": "Khó"
+},
+{
+"n": "35",
+"code": "IU08.2.1.4",
+"mod": "IU08",
+"q": "Để đặt tên cho vùng dữ liệu trong Microsoft Excel, sử dụng chức năng gì?",
+"opts": [
+"Formulas ^Deíìne Name",
+"Formulas Apply Name",
+"Formulas Name Manager",
+"Formulas Use in Formulas"
+],
+"level": "Dễ"
+},
+{
+"n": "36",
+"code": "IU08.2.1.4",
+"mod": "IU08",
+"q": "Để xoá tên của vùng dữ liệu trong Microsoft Excel, sử dụng chức năng gì?",
+"opts": [
+"Delete trong cửa sổ Name Manager",
+"Formulas Defile Name",
+"Formulas Apply Name",
+"Phím Delete"
+],
+"level": "Trungbình"
+},
+{
+"n": "37",
+"code": "IU08.2.1.4",
+"mod": "IU08",
+"q": "Phát biểu nào sau đây là sai?",
+"opts": [
+"Khi đặt tên vùng trong Microsoft Excel, cho phép chứa dấu cách (space)",
+"Khi đặt tên vùng trong Microsoft Excel, không cho phép chứa dấu cách (space)",
+"Khi đặt tên vùng trong Microsoft Excel, có thể sử dụng ký tự '_'.",
+"Khi đặt tên vùng trong Microsoft Excel, có thể sử dụng tên không bao gồm ký tự là số."
+],
+"level": "Khó"
+},
+{
+"n": "38",
+"code": "IU08.2.2",
+"mod": "IU08",
+"q": "Giả sử ô A4 có chứa giá trị kết quả một phép tính (=10*10), để sao chép kết quả trên vào ô A8. Hãy cho biết tuỳ chọn nào sẽ được sử dụng trong Paste Special để thực hiện yêu cầu trên?",
+"opts": [
+"Value",
+"Formula",
+"Comments",
+"Validation"
+],
+"level": "Dễ"
+},
+{
+"n": "39",
+"code": "IU08.2.2",
+"mod": "IU08",
+"q": "Trong bảng tính Microsoft Excel, để bỏ chế độ lưới (Gridlines), thực hiện?",
+"opts": [
+"Page Layout Gridlines bỏ chọn View",
+"Page Layout Gridlines Print",
+"Page Layout Headings^ Print",
+"Page Layout Headings^ View"
+],
+"level": "Dễ"
+},
+{
+"n": "40",
+"code": "IU08.2.2.1",
+"mod": "IU08",
+"q": "Khi muốn chia màn hình làm việc của Microsoft Excel thành nhiều vùng khác nhau, sử dụng chức năng gì?",
+"opts": [
+"Split",
+"Scroll",
+"View",
+"Page Layout"
+],
+"level": "Trungbình"
+},
+{
+"n": "41",
+"code": "IU08.2.2.1",
+"mod": "IU08",
+"q": "Để xoá bỏ các thanh chia tách cửa sổ Microsoft Excel ?",
+"opts": [
+"Click đúp lên thanh chia tách",
+"Click lên thanh chia tách",
+"Click lên thanh chia tách, nhấn Delete",
+"View Arrange All"
+],
+"level": "Trungbình"
+},
+{
+"n": "42",
+"code": "IU08.2.2.1",
+"mod": "IU08",
+"q": "Để sao chép 01 bảng tính, sử dụng chức năng nào sau đây?",
+"opts": [
+"Move or Copy Sheet",
+"Rename Sheet",
+"Protect sheet",
+"Copy"
+],
+"level": "Dễ"
+},
+{
+"n": "43",
+"code": "IU08.2.2.1",
+"mod": "IU08",
+"q": "Để di chuyển 01 bảng tính, sử dụng chức năng nào sau đây?",
+"opts": [
+"Move or Copy Sheet",
+"Move",
+"Protect sheet",
+"Cut"
+],
+"level": "Trungbình"
+},
+{
+"n": "44",
+"code": "IU08.2.2.1",
+"mod": "IU08",
+"q": "Để chia bảng tính thành 2 phần theo chiều dọc, sử dụng chức năng?",
+"opts": [
+"Vertical Split box",
+"Horizontal Split box",
+"Conditional Formatting",
+"Split"
+],
+"level": "Khó"
+},
+{
+"n": "45",
+"code": "IU08.2.2.2",
+"mod": "IU08",
+"q": "Để ẩn/hiện 1 dòng (row) hoặc 1 cột (column), thực hiện",
+"opts": [
+"Chọn dòng hoặc cột cần ẩn Home Format Hide & Unhide",
+"Chọn dòng hoặc cột cần ẩn Home Format Move or Copy Sheet",
+"Chọn dòng hoặc cột cần ẩn Home Format Format Cells",
+"Chọn dòng hoặc cột cần ẩn Home Format Rename Sheet Cells"
+],
+"level": "Khó"
+},
+{
+"n": "46",
+"code": "IU08.2.2.3",
+"mod": "IU08",
+"q": "Mục nào dưới đây không có trong Paste Special?",
+"opts": [
+"SQRT",
+"Add",
+"Subtract",
+"Divide"
+],
+"level": "Khó"
+},
+{
+"n": "47",
+"code": "IU08.2.2.3",
+"mod": "IU08",
+"q": "Tuỳ chọn nào trong Paste Special cho phép chuyển dữ liệu cột thành dữ liệu hàng?",
+"opts": [
+"Transpose",
+"Multiply",
+"Add",
+"Subtract"
+],
+"level": "Trungbình"
+},
+{
+"n": "48",
+"code": "IU08.2.2.3",
+"mod": "IU08",
+"q": "Có thể chuyển đổi dữ liệu 1 hàng thành dữ liệu 1 cột bằng cách sử dụng tuỳ chọn nào trong Paste Special?",
+"opts": [
+"Transpose",
+"Divide",
+"Add",
+"Subtract"
+],
+"level": "Trungbình"
+},
+{
+"n": "49",
+"code": "IU08.2.2.3",
+"mod": "IU08",
+"q": "Paste Special cho phép thực hiện tuỳ chọn nào sau đây khi bạn copy dữ liệu sang một ô mới?",
+"opts": [
+"Divide",
+"Square",
+"Percentage",
+"Goal Seek"
+],
+"level": "Dễ"
+},
+{
+"n": "50",
+"code": "IU08.2.2.3",
+"mod": "IU08",
+"q": "Giả sử tại ô A1=3, ô A2=6. Copy ô A1 và Paste vào ô A2, sử dụng tuỳ chọn Multiply của Paste Special. Vậy kết quả ô A2 sẽ là bao nhiêu?",
+"opts": [
+"18",
+"9",
+"-3",
+"3"
+],
+"level": "Trungbình"
+},
+{
+"n": "51",
+"code": "IU08.2.2.3",
+"mod": "IU08",
+"q": "Giả sử ại ô C1=9, ô C2=11. Copy ô C1 và Paste vào ô C2, sử dụng tuỳ chọn Add của Paste Special. Vậy kết quả ô C2 sẽ là bao nhiêu?",
+"opts": [
+"20",
+"0:00",
+"99",
+"11-Sep"
+],
+"level": "Dễ"
+},
+{
+"n": "52",
+"code": "IU08.2.2.3",
+"mod": "IU08",
+"q": "Giả sử ô A1=50, được định dạng chữ đỏ, nền xanh lá cây. Sử dụng tuỳ chọn Formats trong Paste Special copy sang ô A2. Vậy cái gì sẽ được copy sang ô A2?",
+"opts": [
+"Định dạng chữ đỏ, nên xanh.",
+"50",
+"Không Copy gì cả",
+"Cả 50 và định dạng chữ đỏ nền xanh"
+],
+"level": "Trungbình"
+},
+{
+"n": "53",
+"code": "IU08.2.2.3",
+"mod": "IU08",
+"q": "Trong bảng tính MS Excel, tại ô D1=15, ô D2=5. Copy ô D1 và Paste và ô D2, sử dụng tuỳ chọn Divide của Paste Special. Vậy, kết quả ô D2 sẽ là bao nhiêu?",
+"opts": [
+"3",
+"5",
+"15",
+"75"
+],
+"level": "Dễ"
+},
+{
+"n": "54",
+"code": "IU08.2.3",
+"mod": "IU08",
+"q": "Phát biểu nào sau đây là đúng đối với hàm CONCATENATE?",
+"opts": [
+"Là hàm văn bản, được sử dụng để r X A • 1 «1 w 1 • A nối hai hoặc nhiều chuỗi văn bản vào một chuỗi.",
+"Là hàm văn bản, được sử dụng để loại bỏ dấu",
+"Là hàm văn bản, được sử dụng để cắt bỏ phần ký tự trắng ở đầu và cuối của chuỗi.",
+"Là hàm văn bản, được sử dụng để loại bỏ dấu và ghép các chữ lại với nhau"
+],
+"level": "Khó"
+},
+{
+"n": "55",
+"code": "IU08.2.3.1",
+"mod": "IU08",
+"q": "Giả sử tại ô C1 có chứa chữ \"XIN\", ô D1 chứa chữ \"CHÀO\". Tại ô E1, nhập công thức=CONCATENATE(C1,\" \",D1), kết quả trả về sẽ là?",
+"opts": [
+"XIN CHÀO",
+"XIN CHAO",
+"XINCHÀO",
+"XINCHO"
+],
+"level": "Trungbình"
+},
+{
+"n": "56",
+"code": "IU08.2.3.1",
+"mod": "IU08",
+"q": "Giả sử tại ô A1 có chứa chữ \"MS\", ô B1 chứa chữ \"EXCEL\". Tại ô C1, nhập công thức ==CONCATENATE( A1, \"\", B1), kết quả trả về sẽ là?",
+"opts": [
+"MSEXCEL",
+"MS EXCEL",
+"MS -EXCEL",
+"MS + EXCEL"
+],
+"level": "Dễ"
+},
+{
+"n": "57",
+"code": "IU08.2.3.1",
+"mod": "IU08",
+"q": "Hàm tài chính FV có ý nghĩa gì?",
+"opts": [
+"Dùng để xác định *? r X J A J • A X 1 tổng số tiền mà bạn nhận được khi gửi một số tiền nhất định (định kỳ) vào một ngân hàng",
+"Tính toán giá trị hiện tại ròng của một khoản đầu tư bằng cách dũng lãi suất chiết khấu và một chuỗi các khoản thanh toán (giá trị âm) và thu nhập (giá trị dương) trong tương lai",
+"Tính số tiền cố định và phải trả định kỳ đối với một khoản vay có lãi suất không đổi",
+"Trả về khấu hao của một tài sản cho một kỳ hạn cụ thể."
+],
+"level": "Khó"
+},
+{
+"n": "58",
+"code": "IU08.2.3.1",
+"mod": "IU08",
+"q": "Hàm tài chính PMT có ý nghĩa gì?",
+"opts": [
+"Tính toán giá trị hiện tại ròng của một khoản đầu tư bằng cách dùng lãi suất chiết khấu và một chuỗi các khoản thanh toán (giá trị âm) và thu nhập (giá trị dương) trong tương lai",
+"Tính số tiền cố định và phải trả định kỳ đối với một khoản vay có lãi suất không đổi",
+"Hàm FV được dùng để xác định tổng số tiền mà bạn nhận được khi gửi một số tiền nhất định (định kỳ) vào một ngân hàng có lãi suất nhất định",
+"Trả về tiền vốn luỹ tích được trả cho một khoản vay giữa hai kỳ hạn."
+],
+"level": "Khó"
+},
+{
+"n": "59",
+"code": "IU08.2.3.1",
+"mod": "IU08",
+"q": "Hàm tài chính NPV có ý nghĩa gì?",
+"opts": [
+"r X r Tính số tiền cố định và phải trả định kỳ đối với một khoản vay có lãi suất không đổi.",
+"Hàm FV được dùng để xác định tổng số tiền mà bạn nhận được khi gửi một số tiền nhất định (định kỳ) vào một ngân hàng có lãi suất nhất định",
+"Tính toán giá trị hiện tại ròng của một khoản đầu tư bằng cách dùng lãi suất chiết khấu và một chuỗi các khoản thanh toán (giá trị âm) và thu nhập (giá trị dương) trong tương lai",
+"Trả về số ngày từ lúc bắt đầu kỳ hạn phiếu lãi đến ngày thanh toán"
+],
+"level": "Khó"
+},
+{
+"n": "60",
+"code": "IU08.2.3.1",
+"mod": "IU08",
+"q": "Phát biểu nào sau đây là đúng với hàm TRIM()",
+"opts": [
+"Loại bỏ tất cả khoảng trống ra khỏi văn bản, chỉ để lại khoảng trống giữa các từ",
+"Loại bỏ tất cả khoảng trống ra khỏi văn bản, kể cả khoảng trống giữa các từ",
+"Loại bỏ tất cả khoảng trống ở đầu và cuối văn bản, sau đó thêm khoảng trống vào giữa các từ",
+"Bổ sung khoảng trống vào đầu và cuối văn bản"
+],
+"level": "Trungbình"
+},
+{
+"n": "61",
+"code": "IU08.2.3.1",
+"mod": "IU08",
+"q": "Hàm DSUM dùng để làm gì?",
+"opts": [
+"*? X rrtr ■ r ->• Tính tổng có điều kiện",
+"Tính ổng",
+"Tính tổng và sắp xếp",
+"Sắp xếp xong rồi tính tổng"
+],
+"level": "Dễ"
+},
+{
+"n": "62",
+"code": "IU08.2.3.1",
+"mod": "IU08",
+"q": "Đâu là cú pháp của hàm DCOUNT?",
+"opts": [
+"=DCOUNT (vùng dữ liệu, tên trường X A À r 1 X i • cần tính, vùng tiêu chuẩn)",
+"=DCOUNT (vùng dữ liệu, vùng tiêu chuẩn, tên trường cần tính)",
+"=DcOUNT (tên trường cần tính, vùng điều kiện, vùng dữ liệu )",
+"=DCoUNt (tên trường cần tính, vùng dữ liệu, vùng điều kiện)"
+],
+"level": "Trungbình"
+},
+{
+"n": "63",
+"code": "IU08.2.3.2",
+"mod": "IU08",
+"q": "Công cụ để thực hiện việc dò tìm lỗi trong bảng tính Excel là?",
+"opts": [
+"Error Checking",
+"Trace Error",
+"Track Changer",
+"Hightingt Changes"
+],
+"level": "Dễ"
+},
+{
+"n": "64",
+"code": "IU08.2.3.2",
+"mod": "IU08",
+"q": "Đâu là phát biểu đúng của Tracing Error?",
+"opts": [
+"Tracing Error sẽ tìm đến tất cả những ô liên quan r đến ổ chứa công thức hiện tại nhưng đang bị lỗi.",
+"Là công cụ giúp tự động sửa lỗi",
+"Tracing Error chính là Trace dependents",
+"Là công cụ để xoá dữ liệu ở các ô liên quan đến 01 công thức."
+],
+"level": "Trungbình"
+},
+{
+"n": "65",
+"code": "IU08.2.3.2",
+"mod": "IU08",
+"q": "Đâu là phát biểu đúng của Trace Precendents?",
+"opts": [
+"Trace Precendents sẽ tìm đến tất cả những ô liên quan/hợp thành công thức tính hiện tại.",
+"Là công cụ để xoá dữ liệu ở các ô liên quan đến 01 công thức.",
+"Trace Precendents chính là Trace dependents",
+"Là công cụ giúp tự động sửa lỗi."
+],
+"level": "Khó"
+},
+{
+"n": "66",
+"code": "IU08.2.3.2",
+"mod": "IU08",
+"q": "Đâu là phát biểu đúng cả Trace Dependents?",
+"opts": [
+"Trace Dependents sẽ tìm đến tất cả những ô sử dụng ô hiện tại trong công thức của những ô đố.",
+"Trace dependents chính là Trace Dependents.",
+"Là công cụ giúp tự động sửa lỗi.",
+"Là công cụ để xoá dữ liệu ở các ô liên quan đến 01 công thức."
+],
+"level": "Khó"
+},
+{
+"n": "67",
+"code": "IU08.2.3.3",
+"mod": "IU08",
+"q": "Nếu sử dụng mảng trong hàm để tính tích của các giá trị trong vùng địa chỉ A1:A5 và B1:B5 và lưu kết quả ở vùng C1:C5 thì thao tác nào là đúng?",
+"opts": [
+"Bôi đen vùng C1:C5 và nhập =A1:A5*B1:B5, sau đó nhấn tổ hợp phím Ctrl + Shift + Enter.",
+"Chọn ô C1 nhập =A1:A5*B1:B5, sau đó nhấn tổ hợp phím Ctrl + Shift + Enter.",
+"Bôi đen vùng C1:C5 và nhập =A1:A5*B1:B5.",
+"Bôi đen vùng C1:C5 và nhập =A1:A5+B1:B5, sau đó nhấn tổ hợp phím Ctrl + Shift + Enter."
+],
+"level": "Trungbình"
+},
+{
+"n": "68",
+"code": "IU08.2.3.3",
+"mod": "IU08",
+"q": "Công thức nào sử dụng mảng trong hàm?",
+"opts": [
+"=SUM(C2:C11 * D2:Dl1)",
+"=SUM(C2:C11).",
+"=SUM(D2:D11).",
+"=SUM(C2:D11)."
+],
+"level": "Trungbình"
+},
+{
+"n": "69",
+"code": "IU08.2.3.3",
+"mod": "IU08",
+"q": "Giả sử từ ô A1 đến E1 ta nhập các giá trị lần lượt là 1,2,3,4,5. Tại ô G1 nhập công thức =SUM(A1:E1*{1,2,3,4,5}) và nhấp tổ hợp phím Ctrl + Shift + Enter, kết quả sẽ là?",
+"opts": [
+"55",
+"15",
+"120",
+"25"
+],
+"level": "Dễ"
+},
+{
+"n": "70",
+"code": "IU08.2.3.3",
+"mod": "IU08",
+"q": "Để nhập mảng 2 chiều trong hàm như sau: ={1,2,3,4;5,6,7,8;9,10,11,12}, cần sử dụng bao nhiêu hàng, bao nhiêu cột trước khi nhập công thức?",
+"opts": [
+"3 hàng, 4 cột",
+"4 hàng, 3 cột",
+"1 hàng, 12 cột",
+"6 hàng, 6 cột"
+],
+"level": "Khó"
+},
+{
+"n": "71",
+"code": "IU08.2.3.4",
+"mod": "IU08",
+"q": "Trong Excel, giả sử ô D4 có công thức sau: =HLOOKUP(A4, A10 : D12, 5, TRUE) kết quả sai ở thành phần nào?",
+"opts": [
+"Thành phần 3",
+"Thành phần 4",
+"Thành phần 2",
+"Thành phần 1"
+],
+"level": "Trungbình"
+},
+{
+"n": "72",
+"code": "IU08.2.3.4",
+"mod": "IU08",
+"q": "Chọn phát biểu sai?",
+"opts": [
+"Một bài toán nếu chỉ có một bảng dữ liệu thì sẽ không sử dụng",
+"# LOI",
+"#LOI",
+""
+],
+"level": ""
+},
+{
+"n": "73",
+"code": "IU08.2.3.4",
+"mod": "IU08",
+"q": "Đâu là cú pháp đúng và đầy đủ của hàm VLOOKUP?",
+"opts": [
+"VLOOKUP (giá trị dùng để dò tìm, bảng giá trị dò, thứ tự cột cần lấy dữ liệu trên bảng giá trị dò, phạm vi tìm kiếm).",
+"VLOOKUP (giá trị dùng để dò tìm, bảng giá trị dò, phạm vi tìm kiếm, thứ tự cột cần lấy dữ liệu trên bảng giá trị dò).",
+"VLOOKUP (giá trị dùng để dò tìm, bảng giá trị dò, thứ tự cột cần lấy dữ liệu trên bảng giá trị dò).",
+"VLOOKUP (bảng giá trị dò, giá trị dùng để dò tìm, thứ tự cột cần lấy dữ liệu trên bảng giá trị dò, phạm vi tìm kiếm)."
+],
+"level": "Dễ"
+},
+{
+"n": "74",
+"code": "IU08.2.3.4",
+"mod": "IU08",
+"q": "Đâu là cú pháp của hàm HLOOKUP?",
+"opts": [
+"HLOOKUP (giá trị cần dùng để dò tìm, bảng giá trị dò, thứ tự dòng cần lấy dữ liệu trên bảng, phạm vi tìm kiếm).",
+"HLOOKUP (bảng giá trị dò, giá trị cần dùng để dò tìm, thứ tự dòng cần lấy dữ liệu trên bảng, phạm vi tìm kiếm).",
+"HLOOKUP (giá trị cần dùng để dò tìm, phạm vi tìm kiếm, bảng giá trị dò, thứ tự dòng cần lấy dữ liệu trên bảng).",
+"HLOOKUp\" (giá trị cần dùng để dò tìm, thứ tự dòng cần lấy dữ liệu trên bảng, phạm vi tìm kiếm)."
+],
+"level": "Trungbình"
+},
+{
+"n": "75",
+"code": "IU08.2.3.5",
+"mod": "IU08",
+"q": "Một hàm nằm trong 1 hàm khác, người ta gọi là?",
+"opts": [
+"Hàm lồng nhau",
+"Hàm làm tròn",
+"Hàm tính tổng",
+"Hàm ký tự"
+],
+"level": "Trungbình"
+},
+{
+"n": "76",
+"code": "IU08.2.3.5",
+"mod": "IU08",
+"q": "Giả sử ô A1=17, tại ô A2 nhập công thức =IF(A1<6,\"THIẾU NHI\",IF(A1<18,\"THIẾU NIÊN\",IF(A1<50, \"TRUNG NIÊN\", \"NGƯỜI GIÀ\"))). Kết quả sẽ là?",
+"opts": [
+"THIẾU NIÊN",
+"THANH NIÊN",
+"THIẾU NHI",
+"NGƯỜI GIÀ"
+],
+"level": "Khó"
+},
+{
+"n": "77",
+"code": "IU08.2.3.5",
+"mod": "IU08",
+"q": "Giả sử ô A1=500, ở ô B1 nhập công thức =IF(A1>=1000, IF(A1>=10000, \"Rất nặng!!\", \"Nặng\"), IF(A1<100, \"Nhỏ\", \"Không lớn\")). Hãy cho biết kết quả của công thức trên?",
+"opts": [
+"Không lớn",
+"Rất nặng",
+"Nặng",
+"Nhỏ"
+],
+"level": "Khó"
+},
+{
+"n": "78",
+"code": "IU08.2.3.5",
+"mod": "IU08",
+"q": "Nhập giá trị ô A2=45, tại ô B2 nhập công thức =IF(A2>89, \"A\", IF(A2>79, \"B\", IF(A2>69, \"C\", IF(A2>59, \"D\", \"F\")))). Cho biết kết quả của công thức trên?",
+"opts": [
+"F",
+"A",
+"B",
+"C"
+],
+"level": "Khó"
+},
+{
+"n": "79",
+"code": "IU08.2.3.6",
+"mod": "IU08",
+"q": "Giả sử cần phải tính tổng của ô B2 của 05 bảng tính tên lần lượt là (BT1, BT2, BT3, BT4, BT5), sử dụng công thức nào sau đây là đúng, tối ưu nhất?",
+"opts": [
+"=SUM(BT1:BT5! B2)",
+"=SUM(BT1!B2, BT2!B2, BT3!B2, BT4!B2, BT5!B2)",
+"=SUM(BT1, BT2, BT3, BT4,BT5!B2)",
+"=SUM(BT1- BT5!B2)"
+],
+"level": "Khó"
+},
+{
+"n": "80",
+"code": "IU08.2.3.7",
+"mod": "IU08",
+"q": "Tham chiếu ô (cell refenence) của vùng từ A2 đến A10 được biểu diễn là:",
+"opts": [
+"A2:A10",
+"A2;A10",
+"A2-A10",
+"A2.A10"
+],
+"level": "Dễ"
+},
+{
+"n": "81",
+"code": "IU08.2.3.7",
+"mod": "IU08",
+"q": "Tham chiếu hỗn hợp (mixed refenence) là sử dụng kết hợp của tham chiếu?",
+"opts": [
+"Địa chỉ ô tương đối (relative refenence) và địa chỉ ô tuyệt đối (absolute refenence).",
+"Địa chỉ ô tương đối (relative refenence) và một số nguyên.",
+"Địa chỉ ô tuyệt đối (absolute refenence) và một số nguyên.",
+"Địa chỉ ô tuyệt đối (absolute refenence) và một số hàm."
+],
+"level": "Khó"
+},
+{
+"n": "82",
+"code": "IU08.2.3.7",
+"mod": "IU08",
+"q": "Để có thể sử dụng tham chiếu hỗn hợp thì không thể thiếu ký tự nào sau dây?",
+"opts": [
+"$",
+"#",
+"@",
+"%"
+],
+"level": "Trungbình"
+},
+{
+"n": "83",
+"code": "IU08.2.4.1",
+"mod": "IU08",
+"q": "Mục đích của việc tạo ra các biểu đồ kết hợp là gì? Ví dụ: 1 biểu đồ có thể chứa 1 biểu đồ đường và biểu đồ cột bên trong",
+"opts": [
+"Để làm rõ nhiều kiểu thông tin trong 1 biểu đồ",
+"Để nhóm dữ liệu",
+"Do sở thích người dùng",
+"Để tách dữ liệu"
+],
+"level": "Dễ"
+},
+{
+"n": "84",
+"code": "IU08.2.4.2",
+"mod": "IU08",
+"q": "Để thêm mục thứ 2 vào biểu đồ:",
+"opts": [
+"Chọn Secondary Axis trong mục Series Option tại cửa sổ Format Data Series",
+"Chọn Primary Axis trong mục Series Option tại cửa sổ Format Data Series",
+"Chọn 3-D Format trong cửa sổ Format Data Series",
+"Chọn Fill Format trong cửa sổ Format Data Series"
+],
+"level": "Khó"
+},
+{
+"n": "85",
+"code": "IU08.2.4.2",
+"mod": "IU08",
+"q": "Làm thế nào để xóa trục thứ 2 (Secondary axis) của một biểu đồ trong Microsoft Exel?",
+"opts": [
+"Click chuột phải lên trục cần xóa, chọn Delete Series",
+"Chọn trục cần xóa, chọn Copy",
+"Click chuột phải lên trục cần xóa, chọn Select Data",
+"Click chuột phải lên trục cần xóa, chọn Format Data Point"
+],
+"level": "Trungbình"
+},
+{
+"n": "86",
+"code": "IU08.2.4.2",
+"mod": "IU08",
+"q": "Tại sao phải chèn thêm trục thứ 2 vào biểu đồ?",
+"opts": [
+"Khi lượng dữ liệu từ các data series nhiều, người sử dụng muốn chèn thêm data series",
+"Khi lượng dữ liệu ít",
+"Khi người sử dụng thích chèn thêm thục thứ 2",
+"Khi người dùng muốn trình bày dữ liệu rõ ràng"
+],
+"level": "Khó"
+},
+{
+"n": "87",
+"code": "IU08.2.4.3",
+"mod": "IU08",
+"q": "Để đổi kiểu biểu đồ ta sử dụng chức năng?",
+"opts": [
+"Change Chart Type",
+"Chart Title",
+"Data Labels",
+"Legend"
+],
+"level": "Dễ"
+},
+{
+"n": "88",
+"code": "IU08.2.4.3",
+"mod": "IU08",
+"q": "Muốn vẽ biểu đồ so sánh sản lượng giữa các năm, ta chọn loại biểu đồ:",
+"opts": [
+"Column",
+"Pie",
+"Area",
+"Radar Chart"
+],
+"level": "Dễ"
+},
+{
+"n": "89",
+"code": "IU08.2.4.3",
+"mod": "IU08",
+"q": "Để biểu diễn sự biến động giữa các năm hoặc quý trong một năm, loại biểu đồ nào sẽ được chọn?",
+"opts": [
+"Line",
+"Column",
+"Pie",
+"Radar Chart"
+],
+"level": "Trungbình"
+},
+{
+"n": "90",
+"code": "IU08.2.4.3",
+"mod": "IU08",
+"q": "Biểu đồ được sử dụng để biểu thị sự thay đổi theo thời gian và hướng sự chú ý đến tổng giá trị qua một khuynh hướng là:",
+"opts": [
+"Area",
+"Line",
+"Pie",
+"Column"
+],
+"level": "Dễ"
+},
+{
+"n": "91",
+"code": "IU08.2.4.3",
+"mod": "IU08",
+"q": "Khi muốn biểu diễn dữ liệu dạng cột nhưng các cột nằm ngang, chọn biểu đồ:",
+"opts": [
+"Bar",
+"Column",
+"Line",
+"Area"
+],
+"level": "Trungbình"
+},
+{
+"n": "92",
+"code": "IU08.2.4.4",
+"mod": "IU08",
+"q": "Để xóa tập dữ liệu trong một biểu đồ, thực hiện:",
+"opts": [
+"Chọn tập dữ liệu bằng cách click vào phần biểu diễn dữ r *? A 1 • /s -> A . /s 1 • -> A liệu đố trên biểu đồ nhấn phím Delete trên bàn phím",
+"Chọn biểu đồ nhấn phím Delete trên bàn phím",
+"Chọn biểu đồ nhấn phím Delete trên bàn phím",
+"Chọn biểu đồ click chuột phải và chọn Delete"
+],
+"level": "Dễ"
+},
+{
+"n": "93",
+"code": "IU08.2.4.4",
+"mod": "IU08",
+"q": "Để di thay đổi vị trí của tiêu đề biểu đồ (chart tittle), thực hiện:",
+"opts": [
+"Click chuột vào X *? X J -> A •? 1 • A -> A tiêu đề của biểu đồ r vào kéo rê đến vị trí mới",
+"Sử dụng Change Chart Type",
+"Sử dụng Select Data",
+"Data Tables"
+],
+"level": "Dễ"
+},
+{
+"n": "94",
+"code": "IU08.2.4.4",
+"mod": "IU08",
+"q": "Để di thay đổi vị trí bằng chú thích của biểu đồ (legend), thực hiện:",
+"opts": [
+"Click chuột vào bảng chú thích của *? X 1 • -> A A 1 r biểu đồ vào kéo rê đến vị trí mới",
+"Axes",
+"Sử dụng Change Chart Type",
+"Sử dụng Select Data"
+],
+"level": "Trungbình"
+},
+{
+"n": "95",
+"code": "IU08.2.4.4",
+"mod": "IU08",
+"q": "Để di thay đổi vị trí của nhãn dữ liệu của biểu đồ (data labes), thực hiện:",
+"opts": [
+"Click chuột vào nhãn dữ liệu của *? X 1 • -> A A 1 r biểu đồ vào kéo rê đến vị trí mới",
+"Sử dụng Select Data",
+"Data Labels",
+"Axes"
+],
+"level": "Trungbình"
+},
+{
+"n": "96",
+"code": "IU08.2.4.5",
+"mod": "IU08",
+"q": "Làm thế nào để thay đổi tỷ lệ trên trục dọc (Y) của biểu đồ?",
+"opts": [
+"Chọn trục dọc cần thay đổi tỷ lệ Format Format Selection Thiết lập giá trị Min, Max trong mục Bound",
+"Chọn trục dọc cần thay đổi tỷ lệ Hormat^ Format Selection Reset To Match Style",
+"Chọn trục dọc cần thay đổi tỷ lệ Kéo dãn trục theo chiều tăng hoặc giảm",
+"Chọn trục dọc cần thay đổi tỷ lệ Format Format Selection Thay đổi giá trị ở mục Axis Options"
+],
+"level": "Dễ"
+},
+{
+"n": "97",
+"code": "IU08.2.4.5",
+"mod": "IU08",
+"q": "Để đảo chiều giá trị hiển thị ở trục dọc (Y) sử dụng tùy chọn:",
+"opts": [
+"Value in reverse order",
+"Axis value",
+"Maximum Axis value",
+"Reset To Match Style"
+],
+"level": "Dễ"
+},
+{
+"n": "98",
+"code": "IU08.2.4.6",
+"mod": "IU08",
+"q": "Để hiển thị hình ảnh làm nền cho biểu đồ, thực hiện (giả sử biểu đồ đã được chọn):",
+"opts": [
+"Eormat^ Shape Fill Picture",
+"Format Shape Outline",
+"Format Shape Effects",
+"Format Format Selection"
+],
+"level": "Khó"
+},
+{
+"n": "99",
+"code": "IU08.2.4.6",
+"mod": "IU08",
+"q": "Trong biểu đồ thanh (bar), để hiển thị hình ảnh trong các thanh, thực hiện (giả sử các thanh biểu đồ đã được chọn):",
+"opts": [
+"Format Shape Fill Picture",
+"Format Shape Outline",
+"Format Format Selection",
+"FormaW Shape Effects"
+],
+"level": "Dễ"
+},
+{
+"n": "100",
+"code": "IU08.2.4.6",
+"mod": "IU08",
+"q": "Trong biểu đồ cột (column), để hiển thị hình ảnh trong các cột, thực hiện (giả sử các cột biểu đồ đã được chọn):",
+"opts": [
+"Format Shape Fill Picture",
+"Format Shape Fill^ Picture Gradient",
+"Format Shape Fill Texture",
+"Format Shape Effects"
+],
+"level": "Trungbình"
+},
+{
+"n": "101",
+"code": "IU08.2.4.7",
+"mod": "IU08",
+"q": "Để sử dụng biểu đồ nhỏ trong ô tính, biểu diễn xu hướng của dữ liệu, sử dụng biểu đồ nào?",
+"opts": [
+"Sparklines Chart",
+"Column Chart",
+"Scatter Chart",
+"Radar Chart"
+],
+"level": "Dễ"
+},
+{
+"n": "102",
+"code": "IU08.2.4.7",
+"mod": "IU08",
+"q": "Để chèn 01hyperlink, vào bảng tính, thực hiện:",
+"opts": [
+"Insert Hyperlink",
+"Insert Slicer",
+"Insert Object",
+"Insert Equation"
+],
+"level": "Dễ"
+},
+{
+"n": "103",
+"code": "IU08.2.5.2",
+"mod": "IU08",
+"q": "Để xóa hyperlink",
+"opts": [
+"Click chuột phải vào hyperlink, chọn Remove Hyperlink",
+"Click chuột phải vào hyperlink, chọn Delete",
+"Click chuột phải vào hyperlink, chọn Edit",
+"Click chuột phải vào hyperlink, chọn Cut"
+],
+"level": "Dễ"
+},
+{
+"n": "104",
+"code": "IU08.2.5.2",
+"mod": "IU08",
+"q": "Link dữ liệu giữa 2 workbook thì nếu thay đổi dữ liệu ở workbook nguồn thì dữ liệu ở workbook chứa liên kết",
+"opts": [
+"Thay đổi theo workbook nguồn",
+"Không thay đổi",
+"Thay đổi theo workbook nguồn sau khi nhấn phím F5",
+"Thay đổi theo workbook nguồn sau 2 giờ"
+],
+"level": "Dễ"
+},
+{
+"n": "105",
+"code": "IU08.2.5.3",
+"mod": "IU08",
+"q": "Để cập nhật lại liên kết của hyperlink, thực hiện:",
+"opts": [
+"Click chuột phải vào hyperlink, chọn Edit Hyperlink",
+"Click chuột phải vào hyperlink, chọn Open Hyperlink",
+"Click chuột phải vào hyperlink, chọn Define Name",
+"Click chuột phải vào hyperlink, chọn Remove Hyperlink"
+],
+"level": "Dễ"
+},
+{
+"n": "106",
+"code": "IU08.2.5.3",
+"mod": "IU08",
+"q": "Giả sử ta sử dụng hàm HYPERLINK để kết nối A1 giữa dòng chữ \"HAUI website\" tới trang web của trường ĐH Công nghiệp Hà Nội - https://haui.edu.vn Cách nào dưới đây là đúng?",
+"opts": [
+"=EHYPERLINK( \"https:// haui.edu.vn\", \"HaUI Website\")",
+"=HYPERLINK( \"HaUI Website\", \"https:// haui.edu.vn\")",
+"=HYPERLINK( \"HaUI Website\").",
+"=HYPERLINK( \"HaUI Website\")."
+],
+"level": "Dễ"
+},
+{
+"n": "107",
+"code": "IU08.2.5.4",
+"mod": "IU08",
+"q": "Trong Microsoft Excel, có thể import các file text nếu:",
+"opts": [
+"Dữ liệu trong file text được định dạng theo các cột và ngăn cách nhau bởi dấu tab, phẩy, cách,...",
+"Dữ liệu trong file text không cần định dạng",
+"Dữ liệu trong file text được định dạng theo các cột và chỉ ngăn cách nhau dấu chấm phẩy (;)",
+"Dữ liệu trong file text được định dạng theo các cột và chỉ ngăn cách nhau chấm phẩy tab."
+],
+"level": "Dễ"
+},
+{
+"n": "108",
+"code": "IU08.2.5.5",
+"mod": "IU08",
+"q": "Để xuất dữ liệu bảng tính ra file .XML, thực hiện:",
+"opts": [
+"XML Data",
+"Excel 97-2003 Workbook",
+"Excel 97-2003 Template",
+"PDF"
+],
+"level": "Dễ"
+},
+{
+"n": "109",
+"code": "IU08.2.5.5",
+"mod": "IU08",
+"q": "Để nhập dữ liệu XML, thực hiện thao tác:",
+"opts": [
+"Developer^ Import",
+"Developer^ Insert",
+"Developer Add-Ins",
+"Developer Map Properties"
+],
+"level": "Dễ"
+},
+{
+"n": "110",
+"code": "IU08.2.5.5",
+"mod": "IU08",
+"q": "Để có thể sử dụng chức năng Import file .XML vào Microsoft Excel, phải kích hoạt mở tab nào sau đây là chính xác?",
+"opts": [
+"Developer",
+"Add-Ins",
+"Fomulas",
+"View"
+],
+"level": "Dễ"
+},
+{
+"n": "111",
+"code": "IU08.2.6.1",
+"mod": "IU08",
+"q": "Microsoft Excel có cho phép kết nối giữa Pivot Table và một cơ sở dữ liệu khác ở bên ngoài như Microsoft Access hay Microsoft SQL hay không. Câu trả lời nào sau đây là chính xác?",
+"opts": [
+"Có",
+"Không",
+"Có nhưng phải chuyển đổi dữ liệu từ nguồn bên ngoài sang Excel bằng tay",
+"Không có tính năng này nhưng có thể lập trình thêm"
+],
+"level": "Trungbình"
+},
+{
+"n": "112",
+"code": "IU08.2.6.2",
+"mod": "IU08",
+"q": "Để sử dụng bảng trụ xoay (pivot table), thực hiện:",
+"opts": [
+"Insert PivotTable",
+"Insert Table",
+"Data From Other Sources",
+"Data From Access"
+],
+"level": "Dễ"
+},
+{
+"n": "113",
+"code": "IU08.2.6.2",
+"mod": "IU08",
+"q": "Để xóa 01 Pivot table, thực hiện:",
+"opts": [
+"Chọn Pivot table, sau đó vào tab Analyze Select Entire Pivot Table và nhấn phím Delete",
+"Chọn Pivot table, sau đó vào tab Analyze Clear",
+"Chọn Pivot table, sau đó vào tab Analyze Clear Clear All",
+"Chọn Pivot table, sau đó vào tab Data Refresh"
+],
+"level": "Trungbình"
+},
+{
+"n": "114",
+"code": "IU08.2.6.3",
+"mod": "IU08",
+"q": "Làm thế nào để thay đổi nguồn dữ liệu trong Pivot table?",
+"opts": [
+"Tab Data Change Data Source",
+"Tab Action Clear",
+"Tab Tools Reconmmended Pivot Tables",
+"Tab Data Refresh"
+],
+"level": "Dễ"
+},
+{
+"n": "115",
+"code": "IU08.2.6.3",
+"mod": "IU08",
+"q": "Làm thế nào để làm mới dữ liệu trong Pivot table?",
+"opts": [
+"Tab Data Refresh",
+"Tab Calculations Fields, Items and Sets",
+"Tab Action Clear",
+"Tab Data Change Data Source"
+],
+"level": "Trungbình"
+},
+{
+"n": "116",
+"code": "IU08.2.6.4",
+"mod": "IU08",
+"q": "Nếu người dùng muốn tập trung vào một phần nhỏ trong lượng lớn dữ liệu Pivot Table để phân tích chuyên sâu, họ có sử dụng lọc dữ liệu. Một trong những chức năng hỗ trợ cho việc này đólà sử dụng chức năng:",
+"opts": [
+"Insert Slicer",
+"Group Selection",
+"Refresh",
+"Change Data Source"
+],
+"level": "Trungbình"
+},
+{
+"n": "117",
+"code": "IU08.2.7",
+"mod": "IU08",
+"q": "Trong bảng tính Excel, muốn sắp xếp danh sách dữ liệu theo thứ tự tăng (giảm), ta thực hiện:",
+"opts": [
+"Data Sort",
+"File Sort",
+"Tools Sort",
+"Format Sort"
+],
+"level": "Trungbình"
+},
+{
+"n": "118",
+"code": "IU08.2.7",
+"mod": "IU08",
+"q": "Sort A To Z là gì?",
+"opts": [
+"Sắp xếp tăng dần",
+"Sắp xếp giảm dần",
+"Lọc các dòng chứa các nội dung bao gồm chữ A đứng trước chữ Z",
+"Lọc các dòng chứa các nội dung bao gồm chữ Z đứng trước chữ A"
+],
+"level": "Trungbình"
+},
+{
+"n": "119",
+"code": "IU08.2.7",
+"mod": "IU08",
+"q": "Sort Z To A là gì?",
+"opts": [
+"Sắp xếp giảm dần",
+"Sắp xếp tăng dần",
+"Lọc các dòng chứa các nội dung bao gồm chữ Z đứng trước chữ A",
+"Lọc các dòng chứa các nội dung bao gồm chữ A đứng trước chữ Z"
+],
+"level": "Dễ"
+},
+{
+"n": "120",
+"code": "IU08.2.7.1",
+"mod": "IU08",
+"q": "Trong trường hợp sắp xếp danh sách nhân viên theo các trường Ngày Ký Hợp Đồng, Họ và Đệm, Tên, trường nào sẽ được ưu tiên sắp xếp đầu tiên",
+"opts": [
+"Ngày Ký Hợp Đồng",
+"Họ và Đệm",
+"Tên",
+"Sắp xếp cả 3 trường cùng một thời điểm"
+],
+"level": "Trungbình"
+},
+{
+"n": "121",
+"code": "IU08.2.7.2",
+"mod": "IU08",
+"q": "Để tạo một danh sách tùy chọn khi thực hiện sắp xếp, sử dụng:",
+"opts": [
+"Custom",
+"A-Z",
+"Z-A",
+"Sort On"
+],
+"level": "Dễ"
+},
+{
+"n": "122",
+"code": "IU08.2.7.3",
+"mod": "IU08",
+"q": "Trong Advanced filter, để biểu diễn toán tử AND cho 1 trường điều kiện, ví dụ Mức lương > 500000 và Mức lương < 700000, thì giá trị 500000 và 700000",
+"opts": [
+"Đặt trên cùng 1 hàng",
+"Đặt ở 2 hàng khác nhau",
+"Đặt cách nhau 1 cột",
+"Đặt cách nhau 1 hàng"
+],
+"level": "Trungbình"
+},
+{
+"n": "123",
+"code": "IU08.2.7.3",
+"mod": "IU08",
+"q": "Trong Advanced filter, để biểu diễn toán tử OR cho 1 trường điều kiện, ví dụ Chức vụ là TP hoặc PP, thì giá trị TP và PP được:",
+"opts": [
+"Đặt ở 2 hàng trong cột chứa trường X -> • A 1 • điều kiện",
+"Đặt ở 1 hàng",
+"Đặt cách nhau 1 cột",
+"Đặt cách nhau 1 hàng"
+],
+"level": "Trungbình"
+},
+{
+"n": "124",
+"code": "IU08.2.7.4",
+"mod": "IU08",
+"q": "Khi sử dụng chức năng Subtotal, cần chú ý điểm nào sau đây:",
+"opts": [
+"Mỗi cột cần tính subtotal phải có một nhãn (label) ở X -> A À • •? À ô đầu tiên của cột và vùng dữ liệu cần tính không được chứa các hàng hay cột trống",
+"Dữ liệu ở cột cần tính phải định dạng chữ nghiêng",
+"Dữ liệu ở cột cần tính phải định dạng chữ đậm",
+"Dữ liệu ở cột cần tính phải định dạng chữ gạch chân"
+],
+"level": "Dễ"
+},
+{
+"n": "125",
+"code": "IU08.2.7.4",
+"mod": "IU08",
+"q": "Để xóa chức năng Subtotal, sử dụng:",
+"opts": [
+"Remove All cuar Subtotal",
+"Dùng phím Deleteq",
+"Lệnh Cut",
+"Lệnh Copy"
+],
+"level": "Dễ"
+},
+{
+"n": "126",
+"code": "IU08.2.7.4",
+"mod": "IU08",
+"q": "Giả sử vùng địa chỉ A1:A4 chứa giá trị lần lượt là 1, 2, 3, 4. Nếu sử dụng hàm subtotal để tính tổng vùng A1:A4 thì công thức sẽ là (mã hàm tính tổng là 9):",
+"opts": [
+"=SUBTOTAL(9, A1:A4)",
+"=SUBTOTAL(4, A1:A4)",
+"=SUBTOTAL(5, A1:A4)",
+"=SUBTOTAL(6, A1:A4)"
+],
+"level": "Khó"
+},
+{
+"n": "127",
+"code": "IU08.2.7.5",
+"mod": "IU08",
+"q": "Sử dụng Outline trong Microsoft Excel, mục đích để làm gì?",
+"opts": [
+"Giới hạn lượng dữ liệu có thể được nhìn thấy ở một bảng tính",
+"Định dạng bảng tính",
+"Kẻ các đường ngăn cách trong bảng tính",
+"Thiết lập khung dữ liệu cho bảng tính"
+],
+"level": "Dễ"
+},
+{
+"n": "128",
+"code": "IU08.2.7.5",
+"mod": "IU08",
+"q": "Để mở rộng Outline, sử dụng chức năng có ký hiệu gì?",
+"opts": [
+"+",
+"-",
+"X",
+"O"
+],
+"level": "Dễ"
+},
+{
+"n": "129",
+"code": "IU08.2.7.5",
+"mod": "IU08",
+"q": "Để thu gọn Outline, sử dụng chức năng có ký hiệu gì?",
+"opts": [
+"-",
+"+",
+"O",
+"X"
+],
+"level": "Dễ"
+},
+{
+"n": "130",
+"code": "IU08.2.8.1",
+"mod": "IU08",
+"q": "Chức năng Data Validation trong Microsoft Excel có ý nghĩa như thế nào?",
+"opts": [
+"Dùng để giới hạn kiểu dữ liệu, giá trị mà người sử dụng nhập vào ô trong bảng tính",
+"Dùng để định dạng dữ liệu",
+"Dùng để kiểm tra có dữ liệu trong ô hay không",
+"Dùng để hỗ trợ người dùng tăng tốc độ nhập liệu"
+],
+"level": "Dễ"
+},
+{
+"n": "131",
+"code": "IU08.2.8.2",
+"mod": "IU08",
+"q": "Để đưa thông báo và cảnh báo lỗi khi nhập dữ liệu ta sử dụng:",
+"opts": [
+"Data Validation",
+"Conditional Formatting",
+"Hàm IF",
+"Data Filter"
+],
+"level": "Dễ"
+},
+{
+"n": "132",
+"code": "IU08.2.8.2",
+"mod": "IU08",
+"q": "Trong cửa sổ Data Validation, để nhập thông báo hoặc cảnh báo lỗi, ta chọn:",
+"opts": [
+"Tab Input Message",
+"Tab Error Alert",
+"Tab Settings",
+"Tab Setting Clear All"
+],
+"level": "Dễ"
+},
+{
+"n": "133",
+"code": "IU08.2.8.2",
+"mod": "IU08",
+"q": "Để nhập biểu tượng (icon) cho thông báo, ta sử dụng tab nào trong cửa sổ Data Validation?",
+"opts": [
+"Tab Error Alert",
+"Tab Input Message",
+"Tab Setting Clear All",
+"Tab Settings"
+],
+"level": "Dễ"
+},
+{
+"n": "134",
+"code": "IU08.2.8.2",
+"mod": "IU08",
+"q": "Giả sử ô A1=3, B1=4, tại ô C1 nhập công thức =A1*B1. Để kiểm tra và dò tìm các ô thành phần trong công thức của ô C1, sử dụng chức năng:",
+"opts": [
+"Trace Precedents",
+"Trace Dependents",
+"Erro Checking",
+"Evaluate Formula"
+],
+"level": "Khó"
+},
+{
+"n": "135",
+"code": "IU08.2.8.2",
+"mod": "IU08",
+"q": "Để kiểm tra, dò tìm các ô phụ thuộc tính toán vào ô hiện tại, sử dụng chức năng:",
+"opts": [
+"Trace Dependents",
+"Trace Precedents",
+"Evaluate Formula",
+"Erro Checking"
+],
+"level": "Khó"
+},
+{
+"n": "136",
+"code": "IU08.2.8.3",
+"mod": "IU08",
+"q": "Tổ hợp phím nào cho phép hiển thị tất cả các công thức đã áp dụng trong trạng tính?",
+"opts": [
+"Ctrl+'",
+"Shift+F11",
+"Ctrl+S",
+"Ctrl+N"
+],
+"level": "Khó"
+},
+{
+"n": "137",
+"code": "IU08.2.8.3",
+"mod": "IU08",
+"q": "Làm sao để hiển thị tất cả các công thức trong trang tính?",
+"opts": [
+"Formulas Show Formulas",
+"Evaluate Formula",
+"Watch Window",
+"Trace Frecedents"
+],
+"level": "Dễ"
+},
+{
+"n": "138",
+"code": "IU08.2.8.3",
+"mod": "IU08",
+"q": "Trong tab Formulas, chức năng Show Formulas tương đương với tổ hợp phím nào sau đây?",
+"opts": [
+"Ctrl+'",
+"Shift+U",
+"Ctrl+S",
+"Shift+F11"
+],
+"level": "Dễ"
+},
+{
+"n": "139",
+"code": "IU08.3.1",
+"mod": "IU08",
+"q": "Khi 1 bảng tính được chia sẻ cho nhiều người để làm việc, chỉnh sửa. Chức năng nào trong Excel cho phép ghi lại những thay đổi so với bảng tính gốc?",
+"opts": [
+"Track Changes",
+"Share Workbook",
+"Allow Users to Edit Ranges",
+"Protect Sheet"
+],
+"level": "Khó"
+},
+{
+"n": "140",
+"code": "IU08.3.1",
+"mod": "IU08",
+"q": "Để bật chế độ Tracking (theo dõi những thay đổi), thực hiện",
+"opts": [
+"Review Track Change Highlight Changes",
+"Review Share Workbook",
+"Review Allow Users to Edit Ranges",
+"Review Protect and Share Workbook"
+],
+"level": "Khó"
+},
+{
+"n": "141",
+"code": "IU08.3.1",
+"mod": "IU08",
+"q": "Để xem lại lịch sử thay đổi ở bảng tính mới, sử dụng tùy chọn nào của chức năng Track Changes?",
+"opts": [
+"List changes on a new worksheet",
+"Highlight changes on screen",
+"Allow Users to Edit Ranges",
+"Accept/Reject Changes"
+],
+"level": "Dễ"
+},
+{
+"n": "142",
+"code": "IU08.3.1",
+"mod": "IU08",
+"q": "Trong 1 bảng tính, để tiết kiệm thời gian trong việc tìm lỗi tham chiếu (#REF), có thể sử dụng chức năng:",
+"opts": [
+"Formulas Error Checking Trace Error",
+"Formulas Error Checking Circular References",
+"Formulas Evaluate Formula",
+"Formulas Trace Precedents"
+],
+"level": "Dễ"
+},
+{
+"n": "143",
+"code": "IU08.3.1.1",
+"mod": "IU08",
+"q": "Để thêm ghi chú/ comments vào một ô (cell) trong Microsoft Excel, thực hiện:",
+"opts": [
+"Chọn ô cần thêm ghi chú/ comments, sau đó vào tab Review, chọn New Comment",
+"Chọn ô cần thêm ghi chú/ comments, sau đó vào tab Review, chọn Show/New Comment",
+"Chọn ô cần thêm ghi chú/ comments, sau đó vào tab Review, chọn Show Ink",
+"Chọn ô cần thêm ghi chú/ comments, sau đó vào tab Review, chọn Thesaurus"
+],
+"level": "Dễ"
+},
+{
+"n": "144",
+"code": "IU08.3.1.2",
+"mod": "IU08",
+"q": "Để xóa ghi chú/ comments vào một ô (cell) trong Microsoft Excel, thực hiện:",
+"opts": [
+"Chọn ô cần thêm ghi chú/ comments, sau đó vào tab Review, chọn Delete",
+"Chọn ô cần thêm ghi chú/ comments, sau đó vào tab Review, chọn Show/Hide Comment",
+"Chọn ô cần thêm ghi chú/ comments, sau đó vào tab Review, chọn Show Ink",
+"Chọn ô cần thêm ghi chú/ comments, sau đó vào tab Review, chọn New Comment"
+],
+"level": "Dễ"
+},
+{
+"n": "145",
+"code": "IU08.3.1.2",
+"mod": "IU08",
+"q": "Để hiển thị các ghi chú, thực hiện:",
+"opts": [
+"Click chuột phải vào ô có ghi chú, chọn Show Comments",
+"Click chuột phải vào ô có ghi chú, chọn Hide Comments",
+"Click chuột phải vào ô có ghi chú, chọn Edit Comments",
+"Click chuột phải vào ô có ghi chú, chọn Delete Comments"
+],
+"level": "Dễ"
+},
+{
+"n": "146",
+"code": "IU08.3.1.3",
+"mod": "IU08",
+"q": "Để chấp nhận/ từ chối các thay đổi trong trang tính, thực hiện chức năng:",
+"opts": [
+"Review Track Changes Accept/ Reject Changes",
+"Review Track Changes Accept/ Highlight Changes",
+"Review Show Ink",
+"Review Show All Comments"
+],
+"level": "Dễ"
+},
+{
+"n": "147",
+"code": "IU08.3.2.1",
+"mod": "IU08",
+"q": "Để có thể sử dụng chức năng ghi vết thay đổi/ Track Changes, cần phải thực hiện thao tác nào trước đó:",
+"opts": [
+"Share Workbook",
+"Lưu Workbook",
+"Đóng Workbook",
+"Protect Workbook"
+],
+"level": "Khó"
+},
+{
+"n": "148",
+"code": "IU08.3.2.2",
+"mod": "IU08",
+"q": "Sử dụng chức năng nào để thực hiện trộn bảng tính",
+"opts": [
+"Compare and Merge Workbooks",
+"Merge & Center",
+"Cell Styles",
+"Conditional Formatting"
+],
+"level": "Khó"
+},
+{
+"n": "149",
+"code": "IU08.3.2.3",
+"mod": "IU08",
+"q": "Làm thế nào để thay đổi vị trí của bảng chú thích của biểu đồ (legend)?",
+"opts": [
+"Click chuột vào bảng chú thích của *? X 1 • -> A A 1 r biểu đồ vào kéo rê đến vị trí mới",
+"Remove",
+"Sử dụng Change Chart Type",
+"Sử dụng Change Chart"
+],
+"level": "Trungbình"
+},
+{
+"n": "150",
+"code": "IU08.3.2.4",
+"mod": "IU08",
+"q": "Làm thế nào để xoá ghi chú/comments vào một ô (cell) trong Microsoft Excel?",
+"opts": [
+"Chọn ô cần thêm ghi chú/ comments, sau đó vào tab Review, chọn Delete",
+"Chọn ô cần thêm ghi chú/ comments, sau đó vào tab Review, chọn Show/Hide Comment",
+"Chọn ô cần thêm ghi chú/ comments, sau đó vào tab Review, chọn Show All Comment",
+"Chọn ô cần thêm ghi chú/ comments, sau đó vào tab Review, chọn Previous"
+],
+"level": "Trungbình"
+},
+{
+"n": "1",
+"code": "IU09.1.1.1",
+"mod": "IU09",
+"q": "Trong buổi báo cáo thuyết trình người thuyết trình cần có?",
+"opts": [
+"Dáng đứng chắc chắn không đi tới đi lui",
+"Cần đi tới toàn bộ các vị trí trong phòng thuyết trình",
+"Cần sử dụng nhiều vị trí trong phòng thuyết trình",
+"Vừa ngồi vừa thuyết trình tránh đi lại nhiều"
+],
+"level": "Khó"
+},
+{
+"n": "2",
+"code": "IU09.1.1.1",
+"mod": "IU09",
+"q": "Trong buổi báo cáo thuyết trình người thuyết trình cần?",
+"opts": [
+"Dùng các cử chỉ để hỗ trợ giọng nói",
+"Không được dùng cử chỉ để hỗ trợ giọng nói",
+"Sử dụng ngôn ngữ hình thể trong mọi tình huống",
+"Không được sử dụng cử chỉ trong thuyết trình"
+],
+"level": "Trungbình"
+},
+{
+"n": "3",
+"code": "IU09.1.1.1",
+"mod": "IU09",
+"q": "Yếu tố ảnh hưởng đến chất lượng bài thuyết trình (xếp theo thứ tự giảm dần) là?",
+"opts": [
+"Nội dung, cấu trúc, yếu tố con người",
+"Cấu trúc, yếu tố con người, nội dung",
+"Yếu tố con người, cấu trúc, nội dung",
+"Yếu tố con người, nội dung, cấu trúc"
+],
+"level": "Dễ"
+},
+{
+"n": "4",
+"code": "IU09.1.1.1",
+"mod": "IU09",
+"q": "Khi tạo một bài thuyết trình những lưu ý nào sau đây là đúng?",
+"opts": [
+"Nội dung một trang thuyết trình không nên nhiều chữ, màu chữ và màu nền phải có tính tương phản, cấu trúc bài thuyết trình rõ ràng",
+"Màu chữ và màu nền của trang phải có tính tương phản, cấu trúc bài thuyết trình cần xác định rõ ràng",
+"Màu chữ và màu nền của trang phải có tính tương phản",
+"Cấu trúc bài thuyết trình cần xác định rõ ràng từ đầu, nội dung một trang thuyết trình có thể chứa nhiều chữ"
+],
+"level": "Khó"
+},
+{
+"n": "5",
+"code": "IU09.1.1.1",
+"mod": "IU09",
+"q": "Khi tạo một bài thuyết trình những lưu ý nào sau đây là đúng?",
+"opts": [
+"Nội dung một trang thuyết trình không nên nhiều chữ, màu chữ và màu nền phải có tính tương phản, cấu trúc bài thuyết trình rõ ràng",
+"Màu chữ và màu nền của trang phải có tính tương phản, cấu trúc bài thuyết trình cần xác định rõ ràng",
+"Màu chữ và màu nền của trang phải có tính tương phản",
+"Cấu trúc bài thuyết trình cần xác định rõ ràng từ đầu, nội dung một trang thuyết trình có thể chứa nhiều chữ"
+],
+"level": "Trungbình"
+},
+{
+"n": "6",
+"code": "IU09.1.2.1",
+"mod": "IU09",
+"q": "Để tạo ra một bài thuyết trình tốt?",
+"opts": [
+"Hiểu mục đích của buổi thuyết trình, thông điệp truyền tải ngắn gọn, trình bày nội dung sinh động, cuốn hút.",
+"Hiểu mục đích của buổi thuyết trình, thông điệp truyền tải ngắn gọn.",
+"Hiểu mục đích của buổi thuyết trình, trình bày nội dung sinh động, cuốn hút.",
+"Thông điệp truyền tải ngắn gọn, trình bày nội dung sinh động, cuốn hút."
+],
+"level": "Khó"
+},
+{
+"n": "7",
+"code": "IU09.1.2.1",
+"mod": "IU09",
+"q": "Cấu trúc bài thuyết trình bao gồm?",
+"opts": [
+"Phần mở bài, phần thân bài, phần kết luận",
+"Phần giới thiệu, nội dung, kết luận",
+"Phần tóm tắt, triển khai",
+"Phần giới thiệu, phần trình bày, phần kết"
+],
+"level": "Dễ"
+},
+{
+"n": "8",
+"code": "IU09.1.2.1",
+"mod": "IU09",
+"q": "Sau khi hoàn tất nội dung bài thuyết trình bạn nên?",
+"opts": [
+"Đưa vào Slide một số hình ảnh minh hoạ trực quan, sử dụng tính tương phản của màu sắc chữa, nền làm nổi bật Slide",
+"Đặc lại Font chữ và cỡ chữ cho toàn bộ bài thuyết trình",
+"Thay đổi khoảng cách giữa các đoạn văn bản trong bài thuyết trình",
+"Xoá toàn bộ những phần nội dung có thể thay thế bằng hình ảnh hoặc biểu đồ minh hoạ tương ứng"
+],
+"level": "Trungbình"
+},
+{
+"n": "9",
+"code": "IU09.1.2.1",
+"mod": "IU09",
+"q": "Câu nào sau đây là sai khi phát biểu về thuyết trình?",
+"opts": [
+"Nội dung bài thuyết trình cần giữ nguyên như trong tài liệu Word",
+"Nội dung bài thuyết trình cần ngắn gọn, súc tích",
+"Nội dung bài thuyết trình nên bám theo đề mục trong file văn bản gốc",
+"Bài thuyết trình nên chứa nhiều hình ảnh, hình vẽ mô tả thay vì nhiều chữ"
+],
+"level": "Khó"
+},
+{
+"n": "10",
+"code": "IU09.1.2.1",
+"mod": "IU09",
+"q": "Báo cáo tự chạy (Self Running) là?",
+"opts": [
+"Loại báo cáo được đặt thời gian cho từng Side",
+"Báo cáo được sử dụng Film minh hoạ",
+"Báo cáo cần điều khiển khi kết thúc mỗi silde trình chiếu",
+"Là báo cáo có thể di chuyển đến silde bất kỳ trong quá trình trình chiếu"
+],
+"level": "Khó"
+},
+{
+"n": "11",
+"code": "IU09.1.2.1",
+"mod": "IU09",
+"q": "Khi thực hiện thuyết trình người thuyết trình cần?",
+"opts": [
+"Phân bố thời gian phù hợp cho mỗi nội dung hoặc mỗi trang trình chiếu",
+"Không cần phân bố thời gian cho mỗi trang trình chiếu chỉ cần chú ý đến tổng thời gian trình chiếu",
+"Chỉ tập trung thời gian trình chiếu vào những silde chứa nội dung chính",
+"Tập trung thời gian trình chiếu vào những nội dung mà người thuyết trình rõ nhất"
+],
+"level": "Khó"
+},
+{
+"n": "12",
+"code": "IU09.1.2.1",
+"mod": "IU09",
+"q": "Báo cáo tương tác (User- Interactive) là?",
+"opts": [
+"Báo cáo có thiết kế cách nút lệnh để người dùng di chuyển xuyên suốt bài trình diễn trong các slide và vì thế Ấ -»Ầ . 1 A • • vấn đề thời gian không quan trọng nữa",
+"Không cần phân bố thời gian cho mỗi trang trình chiếu chỉ cần chú ý đến tổng thời gian trình chiếu",
+"Chỉ tập trung thời gian trình chiếu vào những silde chứa nội dung chính",
+"Tập trung thời gian trình chiếu vào những nội dung mà người thuyết trình rõ nhất"
+],
+"level": ""
+},
+{
+"n": "13",
+"code": "IU09.1.2.1",
+"mod": "IU09",
+"q": "Một bài trình chiếu đạt hiệu quả cao cần được thiết kế như thế nào?",
+"opts": [
+"Phù hợp với đối tượng khán giả và hoàn cảnh trình chiếu",
+"Đồ hoạ đẹp mắt",
+"Sử dụng nhiều hiệu ứng tự động trong trình chiếu",
+"Sử dụng mỗi slide một màu nền khác nhau"
+],
+"level": "Trungbình"
+},
+{
+"n": "14",
+"code": "IU09.1.2.2",
+"mod": "IU09",
+"q": "Khi xây dựng bài thuyết trình chúng ta nên?",
+"opts": [
+"Sử dụng các SmartArt thay cho các gạch đầu dòng",
+"Sử dụng gạch đầu dòng nhiều cấp",
+"Sử dụng nhiều loại gạch đầu dòng khác nhau",
+"Không sử dụng gạch đầu dòng"
+],
+"level": "Dễ"
+},
+{
+"n": "15",
+"code": "IU09.1.2.2",
+"mod": "IU09",
+"q": "Slide Master trong Powerpoint là gì?",
+"opts": [
+"Là công cụ để định dạng chung cho toàn bộ như: Định dạng font chữ, size chữ, màu chữ, tạo hiệu ứng chuyển động ...",
+"Là hiệu ứng của các đối tượng trong slide",
+"Là hiệu ứng giữa các trang slide",
+"Là tập hợp các thiết kế có sẵn"
+],
+"level": "Khó"
+},
+{
+"n": "16",
+"code": "IU09.1.2.3",
+"mod": "IU09",
+"q": "Khi soạn thảo Slide thuyết trình?",
+"opts": [
+"Cần sử dụng các màu sắc hợp lý, tránh sử dụng các màu chói, sử dụng quá nhiều màu sắc",
+"Cần sử dụng nhiều màu sắc giúp slide nổi bật hơn",
+"Chỉ sử dụng một màu duy nhất là chữ trắng trên nền đen để có hình ảnh tốt nhất trên các loại máy chiếu",
+"Chỉ dùng một màu duy nhất, không sử dụng nhiều màu làm mất sự tập trung của khán giả"
+],
+"level": "Dễ"
+},
+{
+"n": "17",
+"code": "IU09.1.2.3",
+"mod": "IU09",
+"q": "Khi soạn thảo Slide thuyết trình cho nhiều người nghe và màn hình nhỏ?",
+"opts": [
+"Khi đó nên chọn font chữ có kích thước lớn hơn",
+"Khi đó cần in tài liệu phát kèm cho người nghe",
+"Khi đó sử dụng nhiều hình ảnh thay vì dùng văn bản",
+"Khi đó cần giảm bớt số lượng Slide"
+],
+"level": "Dễ"
+},
+{
+"n": "18",
+"code": "IU09.1.2.3",
+"mod": "IU09",
+"q": "Để đặt màu nền cho toàn bộ các Slide chúng ta vào menu?",
+"opts": [
+"Transitions",
+"Design",
+"Animations",
+"View"
+],
+"level": "Trungbình"
+},
+{
+"n": "19",
+"code": "IU09.1.2.3",
+"mod": "IU09",
+"q": "Trong MS Powerpoint, loại hiệu ứng nào sau đây dùng để nổi bật (nhấn mạnh) đối tượng khi trình chiếu?",
+"opts": [
+"Emphasis",
+"Exit",
+"Motion Paths",
+"Entrance"
+],
+"level": "Dễ"
+},
+{
+"n": "20",
+"code": "IU09.1.2.4",
+"mod": "IU09",
+"q": "Trong MS Powerpoint, loại hiệu ứng nào sau đây dùng để di chuyển đối tượng khi trình chiếu?",
+"opts": [
+"Motion Paths",
+"Emphasis",
+"Exit",
+"Entrance"
+],
+"level": "Dễ"
+},
+{
+"n": "21",
+"code": "IU09.1.2.4",
+"mod": "IU09",
+"q": "Để tạo hiệu ứng cho các đối tượng trong slide, thực hiện?",
+"opts": [
+"Slide Show / Custom Animation, sau đó chọn kiểu hiệu ứng mong muốn",
+"Slide Show / Custom Shows, sau đó chọn kiểu hiệu ứng mong muốn",
+"Slide Show /Slide Transition, sau đó chọn kiểu hiệu ứng mong muốn",
+"Tất cả các phương án trên đều sai"
+],
+"level": "Khó"
+},
+{
+"n": "22",
+"code": "IU09.1.2.4",
+"mod": "IU09",
+"q": "Layout là gì?",
+"opts": [
+"Layout là việc sắp xếp vị trí các thành phần trong một giao diện slide",
+"Layout là cửa sổ tạo ra các trình chiếu",
+"Layout giúp quản lý các trang slide",
+"Layout giúp tạo ra các hiệu ứng"
+],
+"level": "Trungbình"
+},
+{
+"n": "23",
+"code": "IU09.1.2.4",
+"mod": "IU09",
+"q": "Trong Powerpoint muốn tạo một hiệu ứng cho các đối tượng trong 1 slide, ta dùng lệnh nào sau đây?",
+"opts": [
+"Kích nút Animation",
+"Transaction",
+"Transaction/Custom Animation",
+"Transaction- >Design"
+],
+"level": "Trungbình"
+},
+{
+"n": "24",
+"code": "IU09.2",
+"mod": "IU09",
+"q": "Phần mở rộng của file template của PowerPoint là?",
+"opts": [
+"Potx",
+"ppt",
+"temp",
+"pttx"
+],
+"level": "Dễ"
+},
+{
+"n": "25",
+"code": "IU09.2.1.1",
+"mod": "IU09",
+"q": "Trong Powerpoint để sử dụng những Slide đã định dạng sẵn ta thực hiện?",
+"opts": [
+"Kích chọn File / New /From Design Template",
+"Kích chọn File / New / From Existing Presentation",
+"Kích chọn File / New / From AutoContent wizard",
+"Kích chọn File / New / Photo album"
+],
+"level": "Dễ"
+},
+{
+"n": "26",
+"code": "IU09.2.1.1",
+"mod": "IU09",
+"q": "Để chọn các chủ đề (theme) có sẵn của Powerpoint ta thực hiện?",
+"opts": [
+"Vào Design / Themes",
+"Vào Design / Layout",
+"Vào View / Layout",
+"Vào Insert / Layout"
+],
+"level": "Trungbình"
+},
+{
+"n": "27",
+"code": "IU09.2.1.1",
+"mod": "IU09",
+"q": "Trong một bài trình chiếu chúng ta chỉ được phép sử dụng?",
+"opts": [
+"Nhiều mẫu trong Slide Master",
+"Một mẫu duy nhất trong Slide Master",
+"Chỉ dùng 2 mẫu trong Slide Master",
+"Dùng 4 mẫu trong Slide Master"
+],
+"level": "Dễ"
+},
+{
+"n": "28",
+"code": "IU09.2.1.1",
+"mod": "IU09",
+"q": "Slide Master trong Powerpoint là gì?",
+"opts": [
+"Là công cụ để định dạng chung cho toàn bộ như: Định dạng font chữ, size chữ, màu chữ, tạo hiệu ứng chuyển động ...",
+"Là hiệu ứng của các đối tượng trong slide",
+"Là hiệu ứng giữa các trang slide",
+"Là tập hợp các thiết kế có sẵn"
+],
+"level": "Khó"
+},
+{
+"n": "29",
+"code": "IU09.2.1.1",
+"mod": "IU09",
+"q": "Để thiết lập một Slide Master, ta thực hiện?",
+"opts": [
+"View / Master / Slide Master",
+"File / Master / Slide Master",
+"View / Master / Handout Master",
+"View / Master / Notes Master"
+],
+"level": "Khó"
+},
+{
+"n": "30",
+"code": "IU09.2.1.1",
+"mod": "IU09",
+"q": "Khi click vào nút chức năng Slide Master thì tab nào xuất hiện trên thanh Ribbon?",
+"opts": [
+"Slide Master",
+"Không xuất hiện tab mới",
+"Format",
+"Design"
+],
+"level": "Khó"
+},
+{
+"n": "31",
+"code": "IU09.2.1.1",
+"mod": "IU09",
+"q": "Khi soạn thảo Slide có sử dụng Slide Master chúng ta thường soạn thảo?",
+"opts": [
+"Slide Master trước",
+"Slide Master sau khi hoàn thành nội dụng",
+"Slide Master khi cần định dạng",
+"Sau khi định dạng xong Font chữ"
+],
+"level": "Khó"
+},
+{
+"n": "32",
+"code": "IU09.2.1.1",
+"mod": "IU09",
+"q": "Khi cần thay đổi thiết kế của Slide người soạn thảo thường?",
+"opts": [
+"Chỉ thay đổi thiết kế trong Slide Master",
+"Thay đổi thiết kế trong từng trang Slide",
+"Thay đổi cả Slide Master và từng đối tượng trong Slide",
+"Thay đổi Slide layout"
+],
+"level": "Dễ"
+},
+{
+"n": "33",
+"code": "IU09.2.1.1",
+"mod": "IU09",
+"q": "Sau khi định dạng xong Slide, ta đóng Slide Master bằng cách?",
+"opts": [
+"Slide Master-> Close Master View",
+"View-> Close Master View",
+"File-> Close Master View",
+"Design-> Close Master View"
+],
+"level": "Trungbình"
+},
+{
+"n": "34",
+"code": "IU09.2.1.2",
+"mod": "IU09",
+"q": "Để thêm 1 Placeholder vào trong trang slide master ta thực hiện?",
+"opts": [
+"Slide Master-> Master Layout- >Insert Placeholder",
+"View -> Master Layout->Insert Placeholder",
+"File-> Master Layout->Insert Placeholder",
+"Design-> Master Layout->Insert Placeholder"
+],
+"level": "Khó"
+},
+{
+"n": "35",
+"code": "IU09.2.1.2",
+"mod": "IU09",
+"q": "Phát biểu nào sau đây là sai khi nói về Slide Master?",
+"opts": [
+"Slide Master chỉ áp dụng cho phiên bản Powerpoint 2010",
+"Khi định dạng trang Slide đầu tiên trong Slide Master thì tất cả các trang phía dưới đều có định dạng tương tự",
+"Khi sử dụng Slide Master ta có thể thay đổi toàn bộ kiểu dáng và thiết kế của bài thuyết trình nhanh chóng",
+"Slide Master tạo nên sự thống nhất trong bố cục của slide"
+],
+"level": "Trungbình"
+},
+{
+"n": "36",
+"code": "IU09.2.1.2",
+"mod": "IU09",
+"q": "Cách nào sau đây không áp dụng 1 slide master cho 1 bài Thuyết trình",
+"opts": [
+"Home->Apply Master",
+"Nếu đang ở trạng thái hiệu chỉnh slide master chọn view -> Normal",
+"Nếu đang ở trạng thái hiệu chỉnh Slide master chọn Slide master -> Close Master View",
+"Tại mỗi Slide click chuột phải để chọn layout và lựa chọn nhánh slide của slide master phù hợp"
+],
+"level": "Trungbình"
+},
+{
+"n": "37",
+"code": "IU09.2.1.2",
+"mod": "IU09",
+"q": "Để thay đổi chiều của trang trình chiếu thành chiều dọc trong slide master ta thực hiện:",
+"opts": [
+"Vào Slide Master-> Slide Orientation - >Portrait",
+"Vào Slide master - > Slide Orientation -> Landscape",
+"Không thay đổi được, Slide chỉ trình chiếu theo chiều ngang màn hình",
+"Vào Design - >Slide Orientation -> Landscape"
+],
+"level": "Khó"
+},
+{
+"n": "38",
+"code": "IU09.2.1.2",
+"mod": "IU09",
+"q": "Để thêm 1 Placeholder vào trong trang slide master ta thực hiện:",
+"opts": [
+"Slide master- >Master layout-> Insert Placeholder",
+"View ->Master layout ->Insert Placeholder",
+"File-> Master layout -> Insert Placeholder",
+"Design ->Master ->Layout ->Insert Placeholder"
+],
+"level": "Trungbình"
+},
+{
+"n": "39",
+"code": "IU09.2.1.2",
+"mod": "IU09",
+"q": "Khi click vào nút chức năng slide master thì tab nào xuất hiện trên thanh Ribbon:",
+"opts": [
+"Slide master",
+"Không xuất hiện tab mới",
+"Format",
+"Design"
+],
+"level": "Khó"
+},
+{
+"n": "40",
+"code": "IU09.2.1.2",
+"mod": "IU09",
+"q": "Sau khi định dạng xong slide, ta đóng slide master bằng cách:",
+"opts": [
+"Slide master - >Close Master View",
+"View ->Close Master View",
+"File->Close Master View",
+"Design ->Close Master View"
+],
+"level": "Trungbình"
+},
+{
+"n": "41",
+"code": "IU09.2.2.1",
+"mod": "IU09",
+"q": "Khi tạo một bài thuyết trình mới muốn sử dụng một template có sẵn ta vào",
+"opts": [
+"File/New",
+"Bấm tổ hợp phím CTRL_N",
+"Bấm tổ hợp phím CTRL_O",
+"Bấm tổ hợp phím CTRL_S"
+],
+"level": "Dễ"
+},
+{
+"n": "42",
+"code": "IU09.2.2.1",
+"mod": "IU09",
+"q": "Khi soạn thảo Slide muốn sử dụng một mẫu Slide đã có sẵn ta vào:",
+"opts": [
+"Design /Theme",
+"Transition",
+"Animation",
+"Review"
+],
+"level": "Khó"
+},
+{
+"n": "43",
+"code": "IU09.2.2.1",
+"mod": "IU09",
+"q": "Để sử dụng một template đã được download về máy tính ta vào",
+"opts": [
+"Fiel/New/Available template and Themes",
+"Mở Flie đã sử dụng mẫu đó và copy",
+"không sử dụng được các file download về, chỉ sử dụng được mẫu Online",
+"Insert /New template"
+],
+"level": "Khó"
+},
+{
+"n": "44",
+"code": "IU09.2.2.1",
+"mod": "IU09",
+"q": "Trong PowerPoint muốn chèn các slide từ một tập tin khác vào tập tin đang mở, ta dùng lệnh hay thao tác nào sau đây:",
+"opts": [
+"Insert \\ Slide from Files",
+"File\\Import",
+"Insert \\Duplicate Slide",
+"Insert /New Slide"
+],
+"level": "Trungbình"
+},
+{
+"n": "45",
+"code": "IU09.2.2.1",
+"mod": "IU09",
+"q": "Tiêu đề (title) trong Slide thường dùng để:",
+"opts": [
+"Thường trong Slide, tiêu đề sẽ ghi X , A -|Á •? • tê đề mục của nội dung cần trình bày phía dưới",
+"Tiêu đề dùng để hiển thị nội dung văn bản",
+"Tiêu đề dùng để hiển thị hình ảnh",
+"Tiêu đề dùng để hiện thị tên tác giả"
+],
+"level": "Trungbình"
+},
+{
+"n": "46",
+"code": "IU09.2.2.2",
+"mod": "IU09",
+"q": "Khi sử dụng một mẫu template có sẵn để thay đổi thiết kế nền cho mẫu đó ta vào",
+"opts": [
+"Design /BackGround",
+"Insert /Picture",
+"Design /BackGround Style",
+"Format/Shape Styles"
+],
+"level": "Dễ"
+},
+{
+"n": "47",
+"code": "IU09.2.2.2",
+"mod": "IU09",
+"q": "Một bài thuyết trình có thể sử dụng được bao nhiêu kiểu Themes",
+"opts": [
+"Không hạn chế số lượng Themes",
+"Chỉ được phép dùng một kiểu Themes",
+"Chỉ dùng được 2 kiểu Themes",
+"Chỉ được dùng 4 kiểu Themes"
+],
+"level": "Dễ"
+},
+{
+"n": "48",
+"code": "IU09.2.2.2",
+"mod": "IU09",
+"q": "Khi muốn tạo WaterMarke cho các slide?",
+"opts": [
+"Ta chọn hình muốn tạo WaterMarke và đặt lằm hình BackGround",
+"Vào Insert/ WaterMarke",
+"Không có WaterMarke trong PowerPoint",
+"Insert/SmarkArt/ WaterMarke"
+],
+"level": "Khó"
+},
+{
+"n": "49",
+"code": "IU09.3",
+"mod": "IU09",
+"q": "Thành phần của một Template bao gồm?",
+"opts": [
+"Nền slide, bộ màu, bộ Font, các layout của slide hình ảnh, video",
+"Bộ màu, bộ Font, các layout của slide hình ảnh, video",
+"Nền slide, bộ màu, bộ Font, video",
+"Nền slide, các layout của slide hình ảnh, video"
+],
+"level": "Dễ"
+},
+{
+"n": "50",
+"code": "IU09.3.1.1",
+"mod": "IU09",
+"q": "Để thay đổi cường độ màu, tông màu, hiệu ứng chuyển màu cho hình ảnh ta vào?",
+"opts": [
+"Picture Tools vào ngăn Format, chọn nhóm Adjust và chọn Color",
+"Picture Tools vào ngăn Format, chọn nhóm Adjust và chọn Design",
+"Vào Format/Picture",
+"Vào Design chọn Color"
+],
+"level": "Dễ"
+},
+{
+"n": "51",
+"code": "IU09.3.1.1",
+"mod": "IU09",
+"q": "Để tạo hiệu ứng đổ bóng, đường viền cho hình ta chọn hình cần hiệu chỉnh và vào?",
+"opts": [
+"Picture Tools vào ngăn Format, chọn nhóm Picture Effects",
+"Picture Tools vào ngăn Format, chọn nhóm Adjust và chọn Color",
+"Picture Tools vào ngăn Format, chọn nhóm Adjust và chọn Design",
+"Vào Format/Picture"
+],
+"level": "Khó"
+},
+{
+"n": "52",
+"code": "IU09.3.1.1",
+"mod": "IU09",
+"q": "Để thay đổi trình tự xuất hiện của các đối tượng trong đồ thị?",
+"opts": [
+"Chọn đối tượng trong đồ thị và chọn Animation",
+"Chọn đồ thị và chọn Animation",
+"Chọn đối tượng trong đồ thị và chọn Transition",
+"Chọn đồ thị và chọn Transition"
+],
+"level": "Trungbình"
+},
+{
+"n": "53",
+"code": "IU09.3.1.2",
+"mod": "IU09",
+"q": "Để chèn một đối tượng đồ hoạ như dạng sơ đồ khối ta vào?",
+"opts": [
+"Insert/SmartArt",
+"Insert/Shapes",
+"Insert/Chart",
+"Insert/WordArt"
+],
+"level": "Dễ"
+},
+{
+"n": "54",
+"code": "IU09.3.1.2",
+"mod": "IU09",
+"q": "Để thay đổi thuộc tính mặc định của đối tượng được chèn từ SmartArt ta?",
+"opts": [
+"Kích chuột tại đối tượng và chọn SmartArt Styles",
+"Kích phím phải chuột tại đối tượng và chọn Format Shape",
+"Kích phím phải chuột tại đối tượng và chọn Reset Graphic",
+"Kích phím phải chuột tại đối tượng và chọn Format Objects"
+],
+"level": "Khó"
+},
+{
+"n": "55",
+"code": "IU09.3.1.2",
+"mod": "IU09",
+"q": "Để khôi phục lại thuộc tính mặc định của đối tượng SmartArt ta?",
+"opts": [
+"Kích phím phải chuột tại đối tượng và chọn Format Objects",
+"Kích chuột tại đối tượng và chọn SmartArt Styles",
+"Kích phím phải chuột tại đối tượng và chọn Format Shape",
+"Kích phím phải chuột tại đối tượng và chọn Reset Graphic"
+],
+"level": "Dễ"
+},
+{
+"n": "56",
+"code": "IU09.3.1.3",
+"mod": "IU09",
+"q": "Để thay đổi độ bóng của một đối tượng hình ảnh (Picture) ta?",
+"opts": [
+"Kích chuột phải tại hình ảnh và chọn Format Picture/Shadows",
+"Kích chuột phải tại hình ảnh và chọn Format Picture/ 3D Format",
+"Kích chuột phải tại hình ảnh và chọn Format Picture/ Picture Color",
+"Kích chuột phải tại hình ảnh và chọn Format Picture/ Reflection"
+],
+"level": "Dễ"
+},
+{
+"n": "57",
+"code": "IU09.3.1.3",
+"mod": "IU09",
+"q": "Để thay đổi độ tương phản của một đối tượng hình ảnh ta?",
+"opts": [
+"Kích chuột phải tại hình ảnh và chọn Format Picture/ Reflection",
+"Kích chuột phải tại hình ảnh và chọn Format Picture/Shadows",
+"Kích chuột phải tại hình ảnh và chọn Format Picture/ 3D Format",
+"Kích chuột phải tại hình ảnh và chọn Format Picture/ Picture Color"
+],
+"level": "Khó"
+},
+{
+"n": "58",
+"code": "IU09.3.1.3",
+"mod": "IU09",
+"q": "Để thay dổi hình dáng đường viền của một đối tượng hình ảnh ta",
+"opts": [
+"Kích chuột tại đối tượng hình ảnh và chòn Picture Slyle trên thanh Ribon",
+"Kích chuột phải tại hình ảnh và chọn Format Picture/Fill",
+"Kích chuột phải tại hình ảnh và chọn Format Picture/Shadow",
+"Kích chuột phải tại hình ảnh và chọn Format Picture/Reflection"
+],
+"level": "Khó"
+},
+{
+"n": "59",
+"code": "IU09.3.1.3",
+"mod": "IU09",
+"q": "Để chuyển đổi một đối tượng hình ảnh sang dạng hình ảnh nghệ thuật ta",
+"opts": [
+"Bấm chuột tại hình ảnh và chọn Artistic trên thanh công cụ",
+"Bấm chuột tại hình ảnh và chọn Color trên thanh công cụ",
+"Bấm chuột tại hình ảnh và chọn Resert picture trên thanh công cụ",
+"Bấm chuột tại hình ảnh và chọn Corection trên thanh công cụ"
+],
+"level": "Trungbình"
+},
+{
+"n": "60",
+"code": "IU09.3.2.1",
+"mod": "IU09",
+"q": "Để căn thẳng các đối tượng vẽ theo lề tái hoặc lề phải ta",
+"opts": [
+"Ấn CTRL và bấm chuột tại các đối tượng vẽ sau đó chọn Align trên thanh công cụ",
+"Ấn CTRL vàsử dụng các phím mũi tên để căn thẳng các đối tượng",
+"Vẽ một đường thẳng và căn các đối tượng theo đường thẳng sau đó xóa đường thẳng đi.",
+"Phóng to các đối tượng cho dể căn thẳng"
+],
+"level": "Dễ"
+},
+{
+"n": "61",
+"code": "IU09.3.2.1",
+"mod": "IU09",
+"q": "Trong PowerPoint muốn chèn một đoạn âm thanh vào Slide, ta dùng lệnh hay tổ hợp phím nào sau đây:",
+"opts": [
+"Insert\\ Object",
+"Insert\\ Component",
+"Insert\\ Diagram",
+"Insert\\ Comment"
+],
+"level": "Dễ"
+},
+{
+"n": "62",
+"code": "IU09.3.2.1",
+"mod": "IU09",
+"q": "Trong PowerPoint để muốn thêm một hiệu ứng nhạc hay âm thanh, ta thực hiện:",
+"opts": [
+"Insert\\Movies and sounds",
+"Insert\\ Diagram",
+"File -> Movies And Music",
+"Hom -> Insert Movies"
+],
+"level": "Dễ"
+},
+{
+"n": "63",
+"code": "IU09.3.2.1",
+"mod": "IU09",
+"q": "Để chèn ảnh ClipArt vào trong slide ta thực hiện:",
+"opts": [
+"Insert -> Clip Art",
+"Insert -> Picture",
+"Insert -> Image",
+"Insert -> Object"
+],
+"level": "Dễ"
+},
+{
+"n": "64",
+"code": "IU09.3.2.1",
+"mod": "IU09",
+"q": "Để sao chép hình ảnh ta chọn hình ảnh và thực hiện:",
+"opts": [
+"Nhấn Ctrl+C sau đó chuyển đến vị trí mới và nhấn Ctrl+V",
+"Nhấn Ctrl+X sau đó chuyển đến vị trí mới và nhấn Ctrl+V",
+"Nhấn Ctrl+A sau đó chuyển đến vị trí mới và nhấn Ctrl+V",
+"Nhấn Ctrl+Z sau đó chuyển đến vị trí mới và nhấn Ctrl+V"
+],
+"level": "Trungbình"
+},
+{
+"n": "65",
+"code": "IU09.3.2.1",
+"mod": "IU09",
+"q": "Khi soạn thảo các Slide để căn các đối tượng hình vẽ ta thường bật lưới (Grid) bằng cách",
+"opts": [
+"Kích chuột tại đối tượng vẽ vào Align/ View Gridlines",
+"Kích phím phải chuột tại đối tượng và chọn Show Grid",
+"Vào Home\\ Show Grid",
+"Design/ GridLine"
+],
+"level": "Trungbình"
+},
+{
+"n": "66",
+"code": "IU09.3.2.1",
+"mod": "IU09",
+"q": "Để thay đổi kích thước lưới ta vào:",
+"opts": [
+"Align/ Grid Setting",
+"Align/ Distribute Horizontaly",
+"Align/ Distribute Vertically",
+"Align/ Align Top"
+],
+"level": "Dễ"
+},
+{
+"n": "67",
+"code": "IU09.3.2.1",
+"mod": "IU09",
+"q": "Để căn đều khoảng cách giữa các đối tượng hình vẽ theo chiều ngang ta đánh dấu các đối tượng đó và vào:",
+"opts": [
+"Align/ Distribute Horizontaly",
+"Align/ Grid Setting",
+"Align/ Distribute Vertically",
+"Align/ Align Top"
+],
+"level": "Khó"
+},
+{
+"n": "68",
+"code": "IU09.3.2.1",
+"mod": "IU09",
+"q": "Để căn đều khoảng cách giữa các đối tượng hình vẽ theo chiều dọc ta đánh dấu các đối tượng đó và vào:",
+"opts": [
+"Align/ Distribute Vertically",
+"Align/ Distribute Horizontaly",
+"Align/ Grid Setting",
+"Align/ Align Top"
+],
+"level": "Khó"
+},
+{
+"n": "69",
+"code": "IU09.3.2.2",
+"mod": "IU09",
+"q": "Để thu hẹp kích thước một hình ảnh ta kích chuột tại đối tượng hình ảnh và chọn:",
+"opts": [
+"Crop",
+"Resize",
+"Rotale",
+"Align"
+],
+"level": ""
+},
+{
+"n": "70",
+"code": "IU09.3.2.2",
+"mod": "IU09",
+"q": "Để thay đổi hình dạng một đối tượng hình ảnh theo một mẫu hình vẽ nào đó ta kích chuột tại hình ảnh và:",
+"opts": [
+"Bấm chuột tại Crop trên thanh công cụ và chọn Crop To Shape",
+"Bấm chuột tại Crop trên thanh công cụ và chọn Crop",
+"Bấm chuột tại Crop trên thanh công cụ và chọn Fill",
+"Bấm chuột tại Crop trên thanh công cụ và chọn Fit"
+],
+"level": "Dễ"
+},
+{
+"n": "71",
+"code": "IU09.3.2.2",
+"mod": "IU09",
+"q": "Để thay đổi kích thước một đối tượng hình ảnh theo một tỉ lệ nào đó ta kích chuột tại hình ảnh đó",
+"opts": [
+"Bấm chuột tại Crop trên thanh công cụ và chọn AspecRation",
+"Bấm chuột tại Crop trên thanh công cụ và chọn Crop To Shape",
+"Bấm chuột tại Crop trên thanh công cụ và chọn crop",
+"Bấm chuột tại Crop trên thanh công cụ và chọn Fill"
+],
+"level": "Trungbình"
+},
+{
+"n": "72",
+"code": "IU09.3.2.2",
+"mod": "IU09",
+"q": "Để chuyển đổi một đối tượng hình ảnh thành đối tượng vẽ ta kích chuột tại hình ảnh đó và chọn",
+"opts": [
+"Artistic trên thanh công cụ",
+"Change picture trên thanh công cụ",
+"Compress Picture trên thanh công cụ",
+"Corresstionstreen thanh công cụ"
+],
+"level": "Dễ"
+},
+{
+"n": "73",
+"code": "IU09.3.2.3",
+"mod": "IU09",
+"q": "Để thay đổi độ tương phản của bức ảnh ta kích đúp chuột tại bức ảnh đó và chọn",
+"opts": [
+"Corresstionstreen thanh công cụ",
+"Artistic trên thanh công cụ",
+"Change picture trên thanh công cụ",
+"Compress Picture trên thanh công cụ"
+],
+"level": "Dễ"
+},
+{
+"n": "74",
+"code": "IU09.3.3.1",
+"mod": "IU09",
+"q": "Để chèn một biểu đồ vào Slide",
+"opts": [
+"Insert/Chat",
+"Desgign/Chart",
+"Insert/Data",
+"Vẽ biểu đồ trong Excel và copy biểu đồ đó sang Power Point"
+],
+"level": "Dễ"
+},
+{
+"n": "75",
+"code": "IU09.3.3.1",
+"mod": "IU09",
+"q": "Để thay đổi độ lớn giá trị trên các trục của biểu đồ ta kích đúp chuột tại một đơn vị nào đó của trục và thay đổi giá trị tại",
+"opts": [
+"Axis Option",
+"Number",
+"Alignment",
+"Values"
+],
+"level": "Dễ"
+},
+{
+"n": "76",
+"code": "IU09.3.3.1",
+"mod": "IU09",
+"q": "Để thay đổi tiêu đề của biểu đồ, ta chọn biểu đồ rồi thực hiện:",
+"opts": [
+"Chọn biểu đồ -> Vào Chart Tools -> Layout chọn ChartTitle",
+"Chọn biểu đồ -> Vào Chart Tools -> Layout chọn ChartType",
+"Chọn biểu đồ -> Vào Home -> Layout chọn ChartType",
+"Chọn biểu đồ -> Vào Format -> Layout chọn Title"
+],
+"level": "Dễ"
+},
+{
+"n": "77",
+"code": "IU09.3.3.1",
+"mod": "IU09",
+"q": "Để thay đổi màu nền của biểu đồ, ta chọn biểu đồ rồi thực hiện:",
+"opts": [
+"Chọn biểu đồ -> Vào Chart Tools -> Format chọn ShapeFill",
+"Chọn biểu đồ -> Vào Chart Tools -> Layout chọn ShapeFill",
+"Chọn biểu đồ -> Vào Chart Tools -> Format chọn Outline",
+"Chọn biểu đồ -> Vào Home -> Format chọn ShapeFill"
+],
+"level": "Trungbình"
+},
+{
+"n": "78",
+"code": "IU09.3.3.1",
+"mod": "IU09",
+"q": "Thay đổi màu nền của các hình dạng biểu đồ (cột, thanh, đường, tròn,...) ta thực hiện chọn từng phần biểu đồ sau đó:",
+"opts": [
+"Vào Chart Tools - > Format chọn ShapeFill",
+"Vào Chart Tools - > Layout chọn ShapeFill",
+"Vào Chart Tools -> Format chọn Outline",
+"Vào Home -> Format chọn ShapeFill"
+],
+"level": "Trungbình"
+},
+{
+"n": "79",
+"code": "IU09.3.3.1",
+"mod": "IU09",
+"q": "Để thay đổi kiểu dữ liệu trên các trục của biểu đồ, ta kích đúp chuột tại một giá trị nào đó và chọn?",
+"opts": [
+"Number",
+"Axis Options",
+"Line Color",
+"Alignment"
+],
+"level": "Trungbình"
+},
+{
+"n": "80",
+"code": "IU09.3.3.2",
+"mod": "IU09",
+"q": "Để thay đổi giá trị max, min trên các trục của biểu đồ ta kích đúp chuột tại giá trị của trục và chọn?",
+"opts": [
+"Axis Option",
+"Number",
+"Alignment",
+"Values"
+],
+"level": "Dễ"
+},
+{
+"n": "81",
+"code": "IU09.3.3.2",
+"mod": "IU09",
+"q": "Để ghi các giá trị trên từng cột hoặc vùng của biểu đồ ta kích chuột tại biểu đồ và chọn?",
+"opts": [
+"Add Data Labels",
+"Edit Data",
+"Fill Data",
+"Number"
+],
+"level": "Dễ"
+},
+{
+"n": "82",
+"code": "IU09.3.3.2",
+"mod": "IU09",
+"q": "Để thay đổi giá trị của bảng dữ liệu vẽ biểu đồ, ta kích chuột phải tại biểu đồ và chọn?",
+"opts": [
+"Edit Data",
+"Axis Options",
+"Number",
+"Alignment"
+],
+"level": "Trungbình"
+},
+{
+"n": "83",
+"code": "IU09.3.3.3",
+"mod": "IU09",
+"q": "Trong Powerpoint, muốn tạo một sơ đồ tổ chức, ta dùng lệnh hay thao tác nào sau đây?",
+"opts": [
+"Insert / Smart Art / Hierachy",
+"Insert / Hierachy",
+"Smart Art / Hierachy",
+"Hierachy"
+],
+"level": "Dễ"
+},
+{
+"n": "84",
+"code": "IU09.3.3.3",
+"mod": "IU09",
+"q": "Sơ đồ tổ chức là gì?",
+"opts": [
+"Là một biểu đồ chỉ ra các mối quan hệ giữa các chức năng, bộ phân, các vị trí cá nhân trong một tổ chức",
+"Là một biểu đồ",
+"Là đồ thị biểu diễn dữ liệu",
+"Là trình tự xuất hiện của đối tượng"
+],
+"level": "Dễ"
+},
+{
+"n": "85",
+"code": "IU09.3.3.3",
+"mod": "IU09",
+"q": "Phát biểu nào sau đây về biểu đồ là sai?",
+"opts": [
+"Biểu đồ trong Powpoint chỉ có hai dạng: dạng cột và dạng hình tròn.",
+"Biểu đồ cột rất thích hợp để so sánh dữ liệu có trong nhiều cột",
+"Biểu đồ hình tròn rất thích hợp để mô tả tỉ lệ của giá trị dữ liệu so với tổng thể",
+"Biểu đồ đường gấp khúc dùng so sánh dữ liệu và dự đoán xu thế tăng hay giảm của dữ liệu"
+],
+"level": "Dễ"
+},
+{
+"n": "86",
+"code": "IU09.3.3.3",
+"mod": "IU09",
+"q": "Để thay đổi cấu trúc phân cấp của sơ đồ tổ chức, ta thực hiện:",
+"opts": [
+"Vào Design / Promote hoặc Demote",
+"Vào Home / Promote hoặc Demote",
+"Vào File / Promote hoặc Demote",
+"Vào Insert / Promote hoặc Demote"
+],
+"level": "Dễ"
+},
+{
+"n": "87",
+"code": "IU09.3.3.4",
+"mod": "IU09",
+"q": "Muốn chuyển đổi kiểu biểu đồ ta kích chuột phải tại biểu đồ và chọn:",
+"opts": [
+"Change Serie Chart Type",
+"Edit Data",
+"Add Trand Line",
+"Format Data Series"
+],
+"level": "Dễ"
+},
+{
+"n": "88",
+"code": "IU09.3.3.4",
+"mod": "IU09",
+"q": "Để thay đổi các bóng trên đồ thị, ta kích chuột phải tại đồ thị và chọn:",
+"opts": [
+"Chọn Format Data Series / Shadow",
+"Chọn 3D Rotation",
+"Chọn Add Data label",
+"Chọn Edit Data"
+],
+"level": "Dễ"
+},
+{
+"n": "89",
+"code": "IU09.3.3.4",
+"mod": "IU09",
+"q": "Để ghi giá trị trên từng biểu đồ, ta kích phím chuột phải trên biểu đồ và chọn:",
+"opts": [
+"Add Data Labels",
+"Edit Data",
+"Add Text",
+"Add Value"
+],
+"level": "Trungbình"
+},
+{
+"n": "90",
+"code": "IU09.3.4.1",
+"mod": "IU09",
+"q": "Để đánh dấu các thời điểm thú vị trên các đoạn phim hoặc âm thanh trong bài thuyết trình, ta sử dụng:",
+"opts": [
+"BookMark",
+"Tag",
+"Timer",
+"Index"
+],
+"level": "Dễ"
+},
+{
+"n": "91",
+"code": "IU09.3.4.1",
+"mod": "IU09",
+"q": "Khi chèn một tập tin âm thanh vào Slide thì Powerpoint mặc định tập tin âm thanh này hoạt động thế nào?",
+"opts": [
+"Chỉ được pháy khi bạn nhấp chuột lên nó",
+"Tự động được phát khi trình chiếu Slide đó",
+"Chỉ được phát khi tập tin âm thanh được gắn vào một đối tượng đồ họa",
+"Chỉ được phát khi bấm vào nút Play"
+],
+"level": "Dễ"
+},
+{
+"n": "92",
+"code": "IU09.3.4.1",
+"mod": "IU09",
+"q": "Khi chèn một tập tin âm thanh vào Slide thì âm lượng của âm thanh có thể điều chỉnh trong chức năng nào?",
+"opts": [
+"Trong Audio Setting",
+"Tùy thuộc vào file âm thanh lúc ghi âm",
+"Không đặt được",
+"Chỉ chỉnh được nhờ phím âm lượng trên loa"
+],
+"level": "Dễ"
+},
+{
+"n": "93",
+"code": "IU09.4.2.1",
+"mod": "IU09",
+"q": "Trong Powerpoint, thao tác nào để thiết lập cho một đối tượng chuyển động theo một đường nào đó?",
+"opts": [
+"Add Animation / Move Motion Paths",
+"Add Animation / Face",
+"Add Animation / Zoom",
+"Add Animation / Fly"
+],
+"level": "Dễ"
+},
+{
+"n": "94",
+"code": "IU09.4.2.1",
+"mod": "IU09",
+"q": "Animation là hiệu ứng áp dụng cho đối tượng nào?",
+"opts": [
+"Cho tất cả các đối tượng",
+"Slide",
+"Toàn bộ file trình chiếu",
+"Slide Master"
+],
+"level": "Dễ"
+},
+{
+"n": "95",
+"code": "IU09.4.2.1",
+"mod": "IU09",
+"q": "Khi tạo một hiệu ứng chuyển động theo mặc định, thì hiệu ứng của đối tượng chỉ chuyển động khi:",
+"opts": [
+"Kích chuột vào đối tượng đó",
+"Đối tượng xuất hiện trên Slide",
+"Khi chuyển đến Slide đó",
+"Khi kết thúc Slide đó"
+],
+"level": "Dễ"
+},
+{
+"n": "96",
+"code": "IU09.4.2.1",
+"mod": "IU09",
+"q": "Để thay đổi tốc độ chuyển động của đối tượng Animation, ta cần thay đổi thời gian tại chức năng nào?",
+"opts": [
+"Duration",
+"Start",
+"Delay",
+"Stop"
+],
+"level": "Trungbình"
+},
+{
+"n": "97",
+"code": "IU09.4.2.1",
+"mod": "IU09",
+"q": "Khi một đối tượng được đặt nhiều hiệu ứng Animation, để thay đổi các hiệu ứng đó, ta chọn:",
+"opts": [
+"Animation Panel",
+"Triger",
+"Duration",
+"Reoder Animation"
+],
+"level": "Trungbình"
+},
+{
+"n": "98",
+"code": "IU09.4.2.1",
+"mod": "IU09",
+"q": "Khi đang thiết lập Animation cho một đối tượng, để xem trước chuyển động của đối tượng, ta chọn thao tác nào?",
+"opts": [
+"Bấm chuột tại Preview trên thanh công cụ",
+"Kích đúp chuột tại đối tượng",
+"Bấm F5 để chạy từng Slide",
+"Bấm CTRL + F5 để trình chiếu Slide đó"
+],
+"level": "Dễ"
+},
+{
+"n": "99",
+"code": "IU09.4.2.2",
+"mod": "IU09",
+"q": "Khi chèn một liên kết đến một File âm thanh, ta chọn chức năng \"Link To File\" để:",
+"opts": [
+"Tạo liên kết tới File đó mà không nhúng File đó vào bài thuyết trình",
+"Nhúng File đó vào bài thuyết trình",
+"Chạy chương trình tạo ra file âm thanh đó",
+"Chạy âm thanh ở chế độ Background"
+],
+"level": "Trungbình"
+},
+{
+"n": "100",
+"code": "IU09.4",
+"mod": "IU09",
+"q": "Khi chèn Video vào Slide, nếu định dạng của Video đó không được hỗ trợ, ta cần:",
+"opts": [
+"Dùng các phần mềm để chuyển đổi kiểu của Video đó",
+"Không cần chuyển đổi dạng của Video",
+"Tìm Video khác tương tự được hỗ trợ bởi PowerPoint",
+"Powerpoint hỗ trợ mọi định dạng File Video"
+],
+"level": "Dễ"
+},
+{
+"n": "101",
+"code": "IU09.4.1",
+"mod": "IU09",
+"q": "Để chèn một Video trực tuyến vào Slide, ta thực hiện theo thao tác nào?",
+"opts": [
+"Video / Video From WebSite",
+"Video / Video From From File",
+"Video / Clip Art Video",
+"Download Video"
+],
+"level": "Dễ"
+},
+{
+"n": "102",
+"code": "IU09.4.1",
+"mod": "IU09",
+"q": "Hyper Link trong Slide có thể liên kết tới:",
+"opts": [
+"Một File, một Website, một vị trí trong văn bản, một địa chỉ Email",
+"Một Website, một vị trí trong văn bản, một địa chỉ Email",
+"Một File, một Website, một vị trí trong văn bản,",
+"Một File, một Website, một địa chỉ Email"
+],
+"level": "Dễ"
+},
+{
+"n": "103",
+"code": "IU09.4.1",
+"mod": "IU09",
+"q": "Để một Action Button dịch chuyển đến một Slide nào đó, khi thiết lập ta chọn HyperLink to:",
+"opts": [
+"Slide ...",
+"First Slide",
+"Last Slide",
+"End Show"
+],
+"level": "Dễ"
+},
+{
+"n": "104",
+"code": "IU09.4.1",
+"mod": "IU09",
+"q": "Khi chèn Action Button Home ta thường thiết lập liên kết cho Button đó tới:",
+"opts": [
+"Trang chủ",
+"Trang đầu của Slide",
+"Trang cuối của Slide",
+"Kết thúc việc trình chiếu"
+],
+"level": "Khó"
+},
+{
+"n": "105",
+"code": "IU09.4.1",
+"mod": "IU09",
+"q": "Khi thiết lập Action Button, để thiết lập hiệu ứng âm thanh cho Button đó, ta chọn:",
+"opts": [
+"Chọn Play Sound",
+"Chọn Link to",
+"Connect to",
+"Play sound"
+],
+"level": "Dễ"
+},
+{
+"n": "106",
+"code": "IU09.4.1",
+"mod": "IU09",
+"q": "Khi chèn Action Button Return ta thường thiết lập liên kết cho Button đó tới:",
+"opts": [
+"Trang trước đó",
+"Trang chủ",
+"Trang đầu của Slide",
+"Trang cuối của Slide"
+],
+"level": "Dễ"
+},
+{
+"n": "107",
+"code": "IU09.4.1.2",
+"mod": "IU09",
+"q": "Trong Powerpoint, để liên kết đến một phần mềm bên ngoài, ta chọn:",
+"opts": [
+"Insert / Object / Chọn phần mềm X r A 1 • 1 A À cần liên kết",
+"Insert / Hyperlink",
+"Insert / SmartArt",
+"Insert / Action"
+],
+"level": "Trungbình"
+},
+{
+"n": "108",
+"code": "IU09.4.1.2",
+"mod": "IU09",
+"q": "Trong Powerpoint, muốn xóa một Slide, ta dùng lệnh nào sau đây?",
+"opts": [
+"Edit / Delete Slide",
+"File / Delete Slide",
+"Home / Delete Slide",
+"Design / Delete Slide"
+],
+"level": "Trungbình"
+},
+{
+"n": "109",
+"code": "IU09.4.1.2",
+"mod": "IU09",
+"q": "Khi muốn xóa nhiều trang thuyết trình ở nhiều vị trí khác nhau, ta thực hiện theo thao tác nào?",
+"opts": [
+"Giữ phím CTRL, dùng chuột click chọn các Slide cần xóa, nhấn phím Delete",
+"Giữ phím SHIFT, dùng chuột click chọn các Slide cần xóa, nhấn phím Delete",
+"Giữ phím ALT, dùng chuột click chọn các Slide cần xóa, nhấn phím Delete",
+"Dùng chuột chọn các trang Slide, click phải chuột, chọn Delete Slide"
+],
+"level": "Trungbình"
+},
+{
+"n": "110",
+"code": "IU09.4.1.3",
+"mod": "IU09",
+"q": "Để liên kết một đối tượng với một phần mềm bên ngoài, ta thực hiện theo thao tác nào?",
+"opts": [
+"Chọn đối tượng / Chọn Insert HyperLink",
+"Không thực hiện được",
+"Chọn đối tượng / Chọn Insert / Object",
+"Chọn đối tượng / Chọn Insert / Comment"
+],
+"level": "Dễ"
+},
+{
+"n": "111",
+"code": "IU09.4.1.3",
+"mod": "IU09",
+"q": "Để nhấn mạnh một HyperLink bằng âm thanh, ta bấm chuột tại HyperLink và chọn:",
+"opts": [
+"Insert / Action",
+"Insert / Sound",
+"Insert / Video",
+"Insert / Voice"
+],
+"level": "Khó"
+},
+{
+"n": "112",
+"code": "IU09.4.1.3",
+"mod": "IU09",
+"q": "Khi muốn thay đổi nội dung của một đối tượng được chèn vào Slide (Ví dụ bảng tính Excel,...), ta thực hiện:",
+"opts": [
+"Kích đúp chuột tại đối tượng đó",
+"Copy đối tượng sang phần mềm phù hợp để chỉnh sửa",
+"Không thực hiện được",
+"Chuyển sang phần mềm phù hợp, soạn thảo lại nội dung và copy lại vào Slide"
+],
+"level": "Khó"
+},
+{
+"n": "113",
+"code": "IU09.4.2.1",
+"mod": "IU09",
+"q": "Để chuyển trang trình chiếu sang dạng handout của Word, ta thực hiện theo thao tác nào?",
+"opts": [
+"Vào File / Share / Create Handouts / Send to Microsoft Word",
+"Vào File / Save",
+"Vào File / Sava As",
+"Copy và Paste vào Word"
+],
+"level": "Dễ"
+},
+{
+"n": "114",
+"code": "IU09.4.2.1",
+"mod": "IU09",
+"q": "Trong Powerpoint, muốn thêm một Slide mới giống với một Slide đã tạo, ta dùng lệnh hay thao tác nào?",
+"opts": [
+"Insert / Duplicate Slide",
+"Insert / New Slide",
+"File / New Slide",
+"Insert / Duplicate"
+],
+"level": "Khó"
+},
+{
+"n": "115",
+"code": "IU09.4.2.1",
+"mod": "IU09",
+"q": "Ta có soạn thảo trước nội dung dàn ý một bài thuyết trình trong các phần mềm soạn thảo khác. Để nhập nội dung đó vào Powerpoint, ta thực hiện:",
+"opts": [
+"File / Open / File of Type / All OutLine",
+"File / Open / Word Document",
+"File / Open / OutLine",
+"Không thực hiện được"
+],
+"level": "Dễ"
+},
+{
+"n": "116",
+"code": "IU09.4.2.2",
+"mod": "IU09",
+"q": "Để chuyển đổi Slide sang dạng GIF, ta thực hiện thao tác nào?",
+"opts": [
+"Vào File / Chọn Save As / GIF Graphics Interchange Format",
+"Vào File / Chọn Save As a GIF file",
+"Vào File / Convert to Gif",
+"Vào File / Chọn Save and Send"
+],
+"level": "Dễ"
+},
+{
+"n": "117",
+"code": "IU09.4.2.2",
+"mod": "IU09",
+"q": "Để chuyển đổi Slide sang dạng JPEG, ta thực hiện thao tác nào?",
+"opts": [
+"Vào File / Chọn Save As / JPEG Graphics Interchange Format",
+"Vào File / Chọn Save As a Jpeg file",
+"Vào File / Convert to Jpeg",
+"Vào File / Chọn Save and Send"
+],
+"level": "Dễ"
+},
+{
+"n": "118",
+"code": "IU09.4.2.2",
+"mod": "IU09",
+"q": "Để chuyển đổi Slide sang dạng BMP, ta thực hiện thao tác nào?",
+"opts": [
+"Vào File / Chọn Save As / BMP Graphics Interchange Format",
+"Vào File / Chọn Save As a Bmp file",
+"Vào File / Convert to Bmp",
+"Vào File / Chọn Save and Send"
+],
+"level": "Dễ"
+},
+{
+"n": "119",
+"code": "IU09.5.1.1",
+"mod": "IU09",
+"q": "Trong Powerpoint, khi tạo hiệu ứng chuyển trang cho một đối tượng, ta có thể:",
+"opts": [
+"Chuyển đến một trang bất kỳ trong Slide",
+"Chỉ chuyển đến được Slide kế tiếp",
+"Chỉ chuyển được đến cuối Slide",
+"Chỉ chuyển được đến những Slide đã được BookMark"
+],
+"level": "Khó"
+},
+{
+"n": "120",
+"code": "IU09.5.1.2",
+"mod": "IU09",
+"q": "Muốn xóa Slide hiện thời, người thiết kế Slide phải thực hiện thao tác nào?",
+"opts": [
+"Kích phím phải chuột và chọn Delete Slide",
+"Kích phím phải chuột và chọn Duplicate Slide",
+"Chọn tất cả các đối tượng trên Slide và bấm Delete",
+"Chọn tất các đối tượng trên Slide và bấm phím BackSpace"
+],
+"level": "Khó"
+},
+{
+"n": "121",
+"code": "IU09.5.1.2",
+"mod": "IU09",
+"q": "Muốn tạo thêm một Slide mới giống với Slide đang soạn thảo, người thiết kế phải:",
+"opts": [
+"Kích phím phải chuột và chọn Duplicate Slide",
+"Kích phím phải chuột và chọn New Slide",
+"Kích phím phải chuột và chọn Delete Slide",
+"Kích phím phải chuột và chọn Insert Slide"
+],
+"level": "Dễ"
+},
+{
+"n": "122",
+"code": "IU09.5.1.2",
+"mod": "IU09",
+"q": "Sau khi chọn một số đối tượng trên Slid, bấm tổ hợp phím nào sau đây sẽ làm mất đối tượng đó?",
+"opts": [
+"CTRL + X",
+"CTRL + V",
+"CTRL + C",
+"CTRL + N"
+],
+"level": "Dễ"
+},
+{
+"n": "123",
+"code": "IU09.5.2",
+"mod": "IU09",
+"q": "Chức năng mới Reading View cho phép:",
+"opts": [
+"Vừa soạn thảo vừa trình chiếu, vừa chạy trình chiếu trên một màn hình",
+"Đọc trước bài thuyết trình để kiểm tra và đánh dấu các lỗi chính tả",
+"So sánh với một bản thuyết trình khác",
+"Kiểm tra hiệu ứng trước khi trình chiếu trước khán giả"
+],
+"level": "Khó"
+},
+{
+"n": "124",
+"code": "IU09.5.2.1",
+"mod": "IU09",
+"q": "Để thiết lập chuyển trang trình chiếu tự động sau một khoảng thời gian nào đó, ta thực hiện thao tác nào?",
+"opts": [
+"Transition / Duration",
+"Transition / Time",
+"Animation / Duration",
+"Animation / Delay"
+],
+"level": "Khó"
+},
+{
+"n": "125",
+"code": "IU09.5.2.1",
+"mod": "IU09",
+"q": "Hiệu ứng chuyển động \"Entrance\" được dùng khi:",
+"opts": [
+"Đối tượng xuất hiện",
+"Đối tượng biến mất",
+"Đối tượng đi vào",
+"Nhấn mạnh đối tượng"
+],
+"level": "Dễ"
+},
+{
+"n": "126",
+"code": "IU09.5.2.1",
+"mod": "IU09",
+"q": "Hiệu ứng chuyển động \"Exit\" được dùng khi:",
+"opts": [
+"Đối tượng biến mất",
+"Đối tượng xuất hiện",
+"Đối tượng đi vào",
+"Nhấn mạnh đối tượng"
+],
+"level": "Trungbình"
+},
+{
+"n": "127",
+"code": "IU09.5.2.1",
+"mod": "IU09",
+"q": "Hiệu ứng chuyển động \"Emphasis\" được dùng khi:",
+"opts": [
+"Nhấn mạnh đối tượng",
+"Đối tượng biến mất",
+"Đối tượng đi ra",
+"Đối tượng đi vào"
+],
+"level": "Trungbình"
+},
+{
+"n": "128",
+"code": "IU09.5.2.1",
+"mod": "IU09",
+"q": "Hiệu ứng chuyển động \"Motion Path\" được dùng khi:",
+"opts": [
+"Chuyển động theo một đường path",
+"Chuyển động hình tròn",
+"Chuyển động hình chữ nhật",
+"Chuyển động hình sao"
+],
+"level": "Dễ"
+},
+{
+"n": "129",
+"code": "IU09.5.2.1",
+"mod": "IU09",
+"q": "Để hiển thị thước đó trên màn hình, ta sử dụng lệnh nào?",
+"opts": [
+"View / Ruler",
+"View / Guides",
+"View / Inches",
+"View / Milimeters"
+],
+"level": "Trungbình"
+},
+{
+"n": "130",
+"code": "IU09.5.2.2",
+"mod": "IU09",
+"q": "Để thực hiện trình chiếu lặp, ta thực hiện theo thao tác nào?",
+"opts": [
+"Vào Slide Show / Set Up Slide Show / Loop Continuously until 'Esc'",
+"Vào Slide Show / Set Up Slide Show / Show Without Narration",
+"Vào Slide Show / Set Up Slide Show / Show without Animation",
+"Vào Slide Show / Set Up Slide Show / Browed at Kiosk"
+],
+"level": "Dễ"
+},
+{
+"n": "131",
+"code": "IU09.5.2.2",
+"mod": "IU09",
+"q": "Để trình chiếu Slide đang xuất hiện trên màn hình, ta bấm tổ hợp phím nào?",
+"opts": [
+"SHIFT + F5",
+"F5",
+"F12",
+"F11"
+],
+"level": "Khó"
+},
+{
+"n": "132",
+"code": "IU09.5.2.2",
+"mod": "IU09",
+"q": "Để trình chiếu Slide đang xuất hiện trên màn hình, ta chọn Slide Show trên thanh công cụ và chọn:",
+"opts": [
+"From Current Slide",
+"From Beginning",
+"Setup Slide Show",
+"Broadcast Slide Show"
+],
+"level": "Trungbình"
+},
+{
+"n": "133",
+"code": "IU09.5.2.2",
+"mod": "IU09",
+"q": "Để dừng lại bản trình chiếu, sử dụng cách nào là nhanh nhất?",
+"opts": [
+"ESC",
+"Enter",
+"Alt + F4",
+"F10"
+],
+"level": "Trungbình"
+},
+{
+"n": "134",
+"code": "IU09.5.2.2",
+"mod": "IU09",
+"q": "Trong soạn thảo Slide, chức năng Custom Animation dùng để làm gì?",
+"opts": [
+"Tạo hiệu ứng động cho một đối tượng trong Slide",
+"Tạo hiệu ứng chuyển trang cho các trang trong bài trình chiếu",
+"Đưa hình ảnh hoặc âm thanh vào bài trình chiếu",
+"Định dạng cách bố trí các khối văn bản, hình ảnh, đồ thị, ... Cho một Slide"
+],
+"level": "Dễ"
+},
+{
+"n": "135",
+"code": "IU09.5.3.1",
+"mod": "IU09",
+"q": "Khi đang trình chiếu nếu muốn làm nổi hoặc đánh dấu nhấn mạnh một nội dung ta kích phím phải chuột và chọn:",
+"opts": [
+"Pointer Option / Pen",
+"Pointer Option / Arrow",
+"Pointer Option / Ink Color",
+"Pointer Option / Eraser"
+],
+"level": "Khó"
+},
+{
+"n": "136",
+"code": "IU09.5.3.1",
+"mod": "IU09",
+"q": "Khi đang trình chiếu, nếu muốn đổi màu mực bút vẽ Pen, ta sử dụng thao tác nào?",
+"opts": [
+"Pointer Option / Ink Color",
+"Pointer Option / Pen",
+"Pointer Option / Arrow",
+"Pointer Option / Eraser"
+],
+"level": "Khó"
+},
+{
+"n": "137",
+"code": "IU09.5.3.1",
+"mod": "IU09",
+"q": "Khi đang trình chiếu, để xóa toàn bộ các đánh dấu bằng Pen, ta kích chuột phải và chọn:",
+"opts": [
+"Pointer Option /Eraser All Ink on Slide",
+"Pointer Option / Ink Color",
+"Pointer Option / Pen",
+"Pointer Option / Arrow"
+],
+"level": "Trungbình"
+},
+{
+"n": "138",
+"code": "IU09.5.3.2",
+"mod": "IU09",
+"q": "Khi đang trình chiếu, muốn chuyển sang màn hình màu đen, ta bấm phím nào?",
+"opts": [
+"Phím B hoặc",
+"Phím F",
+"Phím F5",
+"Tổ hợp phím CTRL + F5"
+],
+"level": "Trungbình"
+},
+{
+"n": "139",
+"code": "IU09.5.3.2",
+"mod": "IU09",
+"q": "Khi đang trình chiếu, muốn chuyển sang màn hình màu trắng, ta bấm phím nào?",
+"opts": [
+"Phím W hoặc \",\"",
+"Phím B hoặc \".\"",
+"Phím F",
+"Phím F5"
+],
+"level": "Trungbình"
+},
+{
+"n": "140",
+"code": "IU09.5.3.2",
+"mod": "IU09",
+"q": "Khi đang trình chiếu, muốn trở về Slide đầu tiên, ta phải thực hiện thao tác nào?",
+"opts": [
+"Bấm giữ phím trái và phải chuột trong 2 giây",
+"Ấn CTRL + Home",
+"Bấm Home",
+"Bấm BackSpace"
+],
+"level": "Dễ"
+},
+{
+"n": "141",
+"code": "IU09.5.3.2",
+"mod": "IU09",
+"q": "Khi đang trình chiếu, nếu muốn chuyển đến một Slide kế tiếp đang bị ẩn, ta bấm phím nào?",
+"opts": [
+"Phím H",
+"Phím W hoặc \",\"",
+"Phím B hoặc \".\"",
+"Phím F"
+],
+"level": "Dễ"
+},
+{
+"n": "142",
+"code": "IU09.5.3.2",
+"mod": "IU09",
+"q": "Để khóa hiệu lệnh chuột và bàn phím, chỉ cho phép người dùng nhấn lên các nút lệnh hoặc Hyperlink được tạo, ta phải thực hiện thao tác nào?",
+"opts": [
+"Slide Show / Setup/ Set up Slide Show / Browsed at a Kiosk (Full Screen)",
+"Slide Show / Setup/ Set up Slide Show / Browsed by an Individual",
+"Slide Show / Setup/ Set up Slide Show / Browsed by a Speaker",
+"Slide Show / Setup/ Set up Slide Show / Browsed by a User"
+],
+"level": "Khó"
+},
+{
+"n": "143",
+"code": "IU09.5.3.2",
+"mod": "IU09",
+"q": "Để nhấp phím phải chuột thì sẽ lùi về Slide trước trong chế độ Slide Show, ta thực hiện theo thao tác nào?",
+"opts": [
+"Vào File / Options / Advanced / Slide Show / Bỏ lựa chọn Show menu on Right mouse click",
+"Vào File / Options / Advanced / Slide Show / Bỏ lựa chọn Show menu on Left mouse click",
+"Vào File / Options / Advanced / Slide Show / Bỏ lựa chọn Show Popup Toolbar",
+"Vào File / Options / Advanced / Slide Show / Bỏ lựa chọn End with Black Slide"
+],
+"level": "Khó"
+},
+{
+"n": "144",
+"code": "IU09.5.3.2",
+"mod": "IU09",
+"q": "Sau khi kết thúc bài thuyết trình, để không xuất hiện màn hình đen, ta thực hiện theo thao tác nào?",
+"opts": [
+"Vào File / Options / Advanced / Slide Show / Bỏ lựa chọn End with Black Slide",
+"Vào File / Options / Advanced / Slide Show / Bỏ lựa chọn Show menu on Right mouse click",
+"Vào File / Options / Advanced / Slide Show / Bỏ lựa chọn Show menu on Left mouse click",
+"Vào File / Options / Advanced / Slide Show / Bỏ lựa chọn Show Popup Toolbar"
+],
+"level": "Khó"
+},
+{
+"n": "145",
+"code": "IU09.5.3.2",
+"mod": "IU09",
+"q": "Khi đang thực hiện một bài trình chiếu, muốn chuyển sang màn hình của một ứng dụng khác đã mở trước để minh họa mà không phải kết thúc phiên trình chiếu, ta bấm tổ hợp phím nào?",
+"opts": [
+"Alt + Tab",
+"Ctrl + Tab",
+"Shift + Tab",
+"Esc + Tab"
+],
+"level": "Trungbình"
+},
+{
+"n": "146",
+"code": "IU09.5.3.2",
+"mod": "IU09",
+"q": "Để hiển thị hộp thoại chứa các danh mục Slide, ta bấm tổ hợp phím nào?",
+"opts": [
+"Ctrl + S",
+"Ctrl + Tab",
+"Shift + Tab",
+"Esc + Tab"
+],
+"level": "Trungbình"
+},
+{
+"n": "147",
+"code": "IU09.5.3.2",
+"mod": "IU09",
+"q": "Để ẩn hoặc hiện con trỏ chuột hình mũi tên khi di chuyển chuột trên trang Slide Show, ta bấm tổ hợp phím nào?",
+"opts": [
+"Ctrl + H hoặc Ctrl + U",
+"Ctrl + S hoặc Ctrl + V",
+"Ctrl + Tab",
+"Shift + Tab"
+],
+"level": "Trungbình"
+},
+{
+"n": "148",
+"code": "IU09.5.3.2",
+"mod": "IU09",
+"q": "Trong chế độ Slide Show, nếu chọn chức năng Arrow Option (Mũi tên) ở chế độ Automatic thì con trỏ sẽ ở dạng nào?",
+"opts": [
+"Con trỏ sẽ ẩn đến khi bạn di chuyển chuột",
+"Tự động chạy Slide theo Timer đã đặt",
+"Ẩn con trở chuột",
+"Con trỏ luôn hiện khi trình chiếu"
+],
+"level": "Khó"
+},
+{
+"n": "149",
+"code": "IU09.5.3.2",
+"mod": "IU09",
+"q": "Trong chế độ Slide Show, nếu chọn chức năng Arrow Option (Mũi tên) ở chế độ Visible thì con trỏ sẽ ở dạng nào?",
+"opts": [
+"Con trỏ luôn hiện trong quá trình trình chiếu",
+"Con trỏ sẽ ẩn đến khi bạn di chuyển chuột",
+"Tự động chạy Slide theo Timer đã đặt",
+"Ẩn con trỏ chuột"
+],
+"level": "Khó"
+},
+{
+"n": "150",
+"code": "IU09.5.3.2",
+"mod": "IU09",
+"q": "Trong chế độ Slide Show, nếu chọn chức năng Arrow Option (Mũi tên) ở chế độ Hiden thì con trỏ sẽ ở dạng nào?",
+"opts": [
+"Con trỏ luôn bị ẩn trong quá trình trình chiếu",
+"Tự động chạy Slide theo Timer đã đặt",
+"Ẩn con trở chuột",
+"Con trỏ luôn hiện khi trình chiếu"
+],
+"level": "Khó"
+}
+]
